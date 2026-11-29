@@ -970,7 +970,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 55.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 52.5
   },
   "Akron Zips|Buffalo Bulls|2026-11-27T17:00:00Z|over": {
    "home": "Akron Zips",
@@ -2115,7 +2120,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 69.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 60.5
   },
   "Memphis Tigers|Temple Owls|2026-11-27T20:30:00Z|under": {
    "home": "Memphis Tigers",
@@ -2616,7 +2626,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 77.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 76.5
   },
   "Washington State Cougars|San Diego State Aztecs|2026-11-28T23:30:00Z|over": {
    "home": "Washington State Cougars",
@@ -2750,7 +2765,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 34.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 46.5
   },
   "Vanderbilt Commodores|Tennessee Volunteers|2026-11-29T00:00:00Z|over": {
    "home": "Vanderbilt Commodores",
@@ -2884,7 +2904,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 38.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 42.5
   },
   "California Golden Bears|Pittsburgh Panthers|2026-11-29T00:30:00Z|over": {
    "home": "California Golden Bears",
@@ -3128,7 +3153,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 58.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 58.5
   },
   "Northwestern Wildcats|Illinois Fighting Illini|2026-11-28T17:30:00Z|under": {
    "home": "Northwestern Wildcats",
@@ -3488,7 +3518,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 29.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 41.5
   },
   "Utah Utes|Texas Tech Red Raiders|2026-12-05T01:00:00Z|under": {
    "home": "Utah Utes",
@@ -3542,11 +3577,19 @@
      -3.3,
      "B",
      1
+    ],
+    [
+     "2026-11-29T19:54:28.007673+00:00",
+     61.5,
+     56.2,
+     -5.3,
+     "B",
+     1
     ]
    ],
    "weather": {
-    "temperature": 58.8,
-    "wind_speed": 9.2,
+    "temperature": 56.8,
+    "wind_speed": 11.5,
     "precipitation": 0.0,
     "game_indoors": true
    },
@@ -3605,7 +3648,67 @@
     "game_indoors": false
    },
    "book": "draftkings"
+  },
+  "Georgia Bulldogs|Texas Longhorns|2026-12-05T21:00:00Z|over": {
+   "home": "Georgia Bulldogs",
+   "away": "Texas Longhorns",
+   "home_school": "Georgia",
+   "away_school": "Texas",
+   "kickoff": "2026-12-05T21:00:00Z",
+   "side": "over",
+   "first": {
+    "at": "2026-11-29T19:54:28.007673+00:00",
+    "line": 44.5,
+    "pred": 53.7
+   },
+   "h": [
+    [
+     "2026-11-29T19:54:28.007673+00:00",
+     44.5,
+     53.7,
+     9.2,
+     "B",
+     1
+    ]
+   ],
+   "weather": {
+    "temperature": 66.6,
+    "wind_speed": 10.4,
+    "precipitation": 0.0,
+    "game_indoors": true
+   },
+   "book": "draftkings"
+  },
+  "UTSA Roadrunners|North Texas Mean Green|2026-12-06T01:00:00Z|over": {
+   "home": "UTSA Roadrunners",
+   "away": "North Texas Mean Green",
+   "home_school": "UTSA",
+   "away_school": "North Texas",
+   "kickoff": "2026-12-06T01:00:00Z",
+   "side": "over",
+   "first": {
+    "at": "2026-11-29T19:54:28.007673+00:00",
+    "line": 52.5,
+    "pred": 62.9
+   },
+   "h": [
+    [
+     "2026-11-29T19:54:28.007673+00:00",
+     52.5,
+     62.9,
+     10.4,
+     "B",
+     1
+    ]
+   ],
+   "weather": {
+    "temperature": 63.7,
+    "wind_speed": 5.0,
+    "precipitation": 0.0,
+    "game_indoors": true
+   },
+   "book": "draftkings"
   }
  },
- "updated": "2026-11-28T19:54:07.281876+00:00"
+ "updated": "2026-11-29T19:54:28.007673+00:00"
 }
