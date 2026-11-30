@@ -1,0 +1,3887 @@
+{
+  "generated_at": "2026-11-30T16:27:00.377637+00:00",
+  "seasons_graded": [
+    2024,
+    2025,
+    2026
+  ],
+  "late_games": 756,
+  "mid_games": 1118,
+  "disagree_games": 308,
+  "title_week_games": 16,
+  "disagree_closer_to": {
+    "live": 158,
+    "no_prior": 150
+  },
+  "late_cutoff_games_played": 8,
+  "min_edge": 1.9,
+  "join_strategy": "id",
+  "top_importances": {
+    "live": {
+      "2024": {
+        "ewm_adj_margin_diff": 0.307,
+        "sp_rating_diff": 0.14,
+        "ewm_off_ppa_diff": 0.083,
+        "core_overall_diff": 0.081,
+        "roll_margin_diff": 0.048,
+        "temperature": 0.042
+      },
+      "2025": {
+        "ewm_adj_margin_diff": 0.303,
+        "sp_rating_diff": 0.193,
+        "roll_ppg_for_diff": 0.086,
+        "ewm_off_ppa_diff": 0.05,
+        "roll_margin_diff": 0.044,
+        "ewm_off_sr_diff": 0.043
+      },
+      "2026": {
+        "ewm_adj_margin_diff": 0.389,
+        "sp_rating_diff": 0.21,
+        "roll_ppg_for_diff": 0.076,
+        "core_overall_diff": 0.04,
+        "pace_diff": 0.038,
+        "roll_margin_diff": 0.028
+      }
+    },
+    "no_sp": {
+      "2024": {
+        "ewm_adj_margin_diff": 0.346,
+        "core_overall_diff": 0.162,
+        "ewm_off_ppa_diff": 0.072,
+        "roll_margin_diff": 0.063,
+        "ewm_off_sr_diff": 0.055,
+        "temperature": 0.047
+      },
+      "2025": {
+        "ewm_adj_margin_diff": 0.344,
+        "core_overall_diff": 0.163,
+        "roll_ppg_for_diff": 0.07,
+        "ewm_off_ppa_diff": 0.052,
+        "pace_diff": 0.051,
+        "roll_margin_diff": 0.05
+      },
+      "2026": {
+        "ewm_adj_margin_diff": 0.437,
+        "core_overall_diff": 0.169,
+        "roll_ppg_for_diff": 0.078,
+        "roll_margin_diff": 0.041,
+        "pace_diff": 0.033,
+        "roll_ppg_against_diff": 0.03
+      }
+    },
+    "no_prior": {
+      "2024": {
+        "roll_margin_diff": 0.247,
+        "ewm_adj_margin_diff": 0.239,
+        "temperature": 0.089,
+        "pace_diff": 0.069,
+        "ewm_off_sr_diff": 0.051,
+        "ewm_off_ppa_diff": 0.046
+      },
+      "2025": {
+        "ewm_adj_margin_diff": 0.405,
+        "roll_margin_diff": 0.064,
+        "ewm_off_sr_diff": 0.06,
+        "roll_ppg_for_diff": 0.058,
+        "roll_ppg_against_diff": 0.054,
+        "temperature": 0.051
+      },
+      "2026": {
+        "ewm_adj_margin_diff": 0.503,
+        "roll_margin_diff": 0.069,
+        "roll_ppg_against_diff": 0.067,
+        "ewm_def_sr_diff": 0.054,
+        "ewm_off_ppa_diff": 0.039,
+        "roll_ppg_for_diff": 0.039
+      }
+    },
+    "late_model": {
+      "2024": {
+        "roll_margin_diff": 0.215,
+        "ewm_adj_margin_diff": 0.16,
+        "sp_rating_diff": 0.082,
+        "pace_diff": 0.077,
+        "returning_production_diff": 0.067,
+        "ewm_def_sr_diff": 0.053
+      },
+      "2025": {
+        "roll_margin_diff": 0.237,
+        "ewm_adj_margin_diff": 0.122,
+        "roll_ppg_for_diff": 0.091,
+        "ewm_def_sr_diff": 0.059,
+        "ewm_off_sr_diff": 0.058,
+        "core_overall_diff": 0.057
+      },
+      "2026": {
+        "roll_margin_diff": 0.33,
+        "ewm_adj_margin_diff": 0.175,
+        "core_overall_diff": 0.075,
+        "roll_ppg_for_diff": 0.061,
+        "ewm_def_sr_diff": 0.051,
+        "sp_rating_diff": 0.036
+      }
+    }
+  },
+  "results": {
+    "live": {
+      "late_season": {
+        "games": 756,
+        "mae": 13.21,
+        "closing": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 756,
+            "record": "389-356-11",
+            "hit_rate": 0.522,
+            "units": -2.36,
+            "roi": -0.003,
+            "z": -0.09,
+            "roi_by_period": {
+              "2024": 0.084,
+              "2025": -0.052,
+              "2026": -0.041
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 562,
+            "record": "292-260-10",
+            "hit_rate": 0.529,
+            "units": 5.45,
+            "roi": 0.01,
+            "z": 0.24,
+            "roi_by_period": {
+              "2024": 0.099,
+              "2025": -0.05,
+              "2026": -0.024
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 252,
+            "record": "132-115-5",
+            "hit_rate": 0.534,
+            "units": 5.0,
+            "roi": 0.02,
+            "z": 0.33,
+            "roi_by_period": {
+              "2024": 0.171,
+              "2025": -0.032,
+              "2026": -0.055
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 223,
+            "record": "114-106-3",
+            "hit_rate": 0.518,
+            "units": -2.36,
+            "roi": -0.011,
+            "z": -0.17,
+            "roi_by_period": {
+              "2024": 0.045,
+              "2025": -0.072,
+              "2026": -0.007
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 87,
+            "record": "46-39-2",
+            "hit_rate": 0.541,
+            "units": 2.82,
+            "roi": 0.032,
+            "z": 0.32,
+            "roi_by_period": {
+              "2024": 0.069,
+              "2025": -0.045,
+              "2026": 0.07
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 151,
+            "record": "82-66-3",
+            "hit_rate": 0.554,
+            "units": 8.55,
+            "roi": 0.057,
+            "z": 0.74,
+            "roi_by_period": {
+              "2024": 0.099,
+              "2025": 0.005,
+              "2026": 0.073
+            }
+          },
+          "cover_prob_avg_flagged": 0.648
+        },
+        "opening": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 734,
+            "record": "396-335-3",
+            "hit_rate": 0.542,
+            "units": 25.0,
+            "roi": 0.034,
+            "z": 0.97,
+            "roi_by_period": {
+              "2024": 0.143,
+              "2025": 0.019,
+              "2026": -0.057
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 545,
+            "record": "299-244-2",
+            "hit_rate": 0.551,
+            "units": 27.82,
+            "roi": 0.051,
+            "z": 1.26,
+            "roi_by_period": {
+              "2024": 0.157,
+              "2025": 0.009,
+              "2026": -0.019
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 235,
+            "record": "119-115-1",
+            "hit_rate": 0.509,
+            "units": -6.82,
+            "roi": -0.029,
+            "z": -0.47,
+            "roi_by_period": {
+              "2024": 0.049,
+              "2025": -0.034,
+              "2026": -0.093
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 215,
+            "record": "120-94-1",
+            "hit_rate": 0.561,
+            "units": 15.09,
+            "roi": 0.07,
+            "z": 1.09,
+            "roi_by_period": {
+              "2024": 0.224,
+              "2025": -0.0,
+              "2026": -0.01
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 95,
+            "record": "60-35-0",
+            "hit_rate": 0.632,
+            "units": 19.55,
+            "roi": 0.206,
+            "z": 2.17,
+            "roi_by_period": {
+              "2024": 0.219,
+              "2025": 0.159,
+              "2026": 0.241
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 142,
+            "record": "85-57-0",
+            "hit_rate": 0.599,
+            "units": 20.27,
+            "roi": 0.143,
+            "z": 1.81,
+            "roi_by_period": {
+              "2024": 0.235,
+              "2025": 0.086,
+              "2026": 0.098
+            }
+          },
+          "cover_prob_avg_flagged": 0.653,
+          "clv": {
+            "moved_toward_model": 0.633,
+            "lines_moved": 491,
+            "avg_pts_toward_model": 1.01
+          }
+        }
+      },
+      "late_by_season": {
+        "2024": {
+          "group": "live: Bet Card (top 10/wk)",
+          "n": 53,
+          "record": "30-22-1",
+          "hit_rate": 0.577,
+          "units": 5.27,
+          "roi": 0.099,
+          "z": 0.77,
+          "roi_by_period": {
+            "2024": 0.099
+          }
+        },
+        "2025": {
+          "group": "live: Bet Card (top 10/wk)",
+          "n": 57,
+          "record": "30-27-0",
+          "hit_rate": 0.526,
+          "units": 0.27,
+          "roi": 0.005,
+          "z": 0.04,
+          "roi_by_period": {
+            "2025": 0.005
+          }
+        },
+        "2026": {
+          "group": "live: Bet Card (top 10/wk)",
+          "n": 41,
+          "record": "22-17-2",
+          "hit_rate": 0.564,
+          "units": 3.0,
+          "roi": 0.073,
+          "z": 0.5,
+          "roi_by_period": {
+            "2026": 0.073
+          }
+        }
+      },
+      "weeks_before_late": {
+        "games": 1118,
+        "mae": 12.97,
+        "closing": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 1118,
+            "record": "557-535-26",
+            "hit_rate": 0.51,
+            "units": -28.64,
+            "roi": -0.026,
+            "z": -0.91,
+            "roi_by_period": {
+              "2024": -0.021,
+              "2025": -0.019,
+              "2026": -0.037
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 872,
+            "record": "433-419-20",
+            "hit_rate": 0.508,
+            "units": -25.36,
+            "roi": -0.029,
+            "z": -0.91,
+            "roi_by_period": {
+              "2024": 0.028,
+              "2025": -0.051,
+              "2026": -0.064
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 363,
+            "record": "178-177-8",
+            "hit_rate": 0.501,
+            "units": -15.18,
+            "roi": -0.042,
+            "z": -0.84,
+            "roi_by_period": {
+              "2024": 0.041,
+              "2025": -0.038,
+              "2026": -0.11
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 333,
+            "record": "176-150-7",
+            "hit_rate": 0.54,
+            "units": 10.0,
+            "roi": 0.03,
+            "z": 0.58,
+            "roi_by_period": {
+              "2024": 0.127,
+              "2025": -0.001,
+              "2026": -0.045
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 176,
+            "record": "79-92-5",
+            "hit_rate": 0.462,
+            "units": -20.18,
+            "roi": -0.115,
+            "z": -1.62,
+            "roi_by_period": {
+              "2024": -0.149,
+              "2025": -0.187,
+              "2026": 0.013
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 233,
+            "record": "111-116-6",
+            "hit_rate": 0.489,
+            "units": -15.09,
+            "roi": -0.065,
+            "z": -1.05,
+            "roi_by_period": {
+              "2024": -0.068,
+              "2025": -0.091,
+              "2026": -0.031
+            }
+          },
+          "cover_prob_avg_flagged": 0.661
+        },
+        "opening": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 1042,
+            "record": "539-484-19",
+            "hit_rate": 0.527,
+            "units": 6.0,
+            "roi": 0.006,
+            "z": 0.2,
+            "roi_by_period": {
+              "2024": 0.06,
+              "2025": -0.056,
+              "2026": 0.014
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 781,
+            "record": "408-357-16",
+            "hit_rate": 0.533,
+            "units": 13.91,
+            "roi": 0.018,
+            "z": 0.53,
+            "roi_by_period": {
+              "2024": 0.046,
+              "2025": -0.072,
+              "2026": 0.07
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 298,
+            "record": "153-140-5",
+            "hit_rate": 0.522,
+            "units": -0.91,
+            "roi": -0.003,
+            "z": -0.06,
+            "roi_by_period": {
+              "2024": 0.086,
+              "2025": -0.086,
+              "2026": -0.003
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 322,
+            "record": "165-151-6",
+            "hit_rate": 0.522,
+            "units": -1.0,
+            "roi": -0.003,
+            "z": -0.06,
+            "roi_by_period": {
+              "2024": -0.026,
+              "2025": -0.063,
+              "2026": 0.074
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 161,
+            "record": "90-66-5",
+            "hit_rate": 0.577,
+            "units": 15.82,
+            "roi": 0.098,
+            "z": 1.34,
+            "roi_by_period": {
+              "2024": 0.112,
+              "2025": -0.065,
+              "2026": 0.217
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 223,
+            "record": "115-100-8",
+            "hit_rate": 0.535,
+            "units": 4.55,
+            "roi": 0.02,
+            "z": 0.32,
+            "roi_by_period": {
+              "2024": 0.093,
+              "2025": -0.106,
+              "2026": 0.078
+            }
+          },
+          "cover_prob_avg_flagged": 0.664,
+          "clv": {
+            "moved_toward_model": 0.602,
+            "lines_moved": 660,
+            "avg_pts_toward_model": 0.75
+          }
+        }
+      },
+      "disagree_games": {
+        "games": 308,
+        "mae": 13.52,
+        "closing": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 308,
+            "record": "164-139-5",
+            "hit_rate": 0.541,
+            "units": 10.09,
+            "roi": 0.033,
+            "z": 0.61,
+            "roi_by_period": {
+              "2024": 0.129,
+              "2025": -0.094,
+              "2026": 0.034
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 244,
+            "record": "135-105-4",
+            "hit_rate": 0.562,
+            "units": 17.73,
+            "roi": 0.073,
+            "z": 1.21,
+            "roi_by_period": {
+              "2024": 0.186,
+              "2025": -0.083,
+              "2026": 0.08
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 85,
+            "record": "46-38-1",
+            "hit_rate": 0.548,
+            "units": 3.82,
+            "roi": 0.045,
+            "z": 0.44,
+            "roi_by_period": {
+              "2024": 0.312,
+              "2025": -0.134,
+              "2026": -0.091
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 98,
+            "record": "56-41-1",
+            "hit_rate": 0.577,
+            "units": 9.91,
+            "roi": 0.101,
+            "z": 1.06,
+            "roi_by_period": {
+              "2024": 0.175,
+              "2025": -0.114,
+              "2026": 0.202
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 61,
+            "record": "33-26-2",
+            "hit_rate": 0.559,
+            "units": 4.0,
+            "roi": 0.066,
+            "z": 0.54,
+            "roi_by_period": {
+              "2024": 0.058,
+              "2025": 0.074,
+              "2026": 0.07
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 139,
+            "record": "73-62-4",
+            "hit_rate": 0.541,
+            "units": 4.36,
+            "roi": 0.031,
+            "z": 0.39,
+            "roi_by_period": {
+              "2024": 0.134,
+              "2025": -0.194,
+              "2026": 0.195
+            }
+          },
+          "cover_prob_avg_flagged": 0.673
+        },
+        "opening": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 299,
+            "record": "165-132-2",
+            "hit_rate": 0.556,
+            "units": 18.0,
+            "roi": 0.06,
+            "z": 1.1,
+            "roi_by_period": {
+              "2024": 0.182,
+              "2025": -0.076,
+              "2026": 0.033
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 240,
+            "record": "142-96-2",
+            "hit_rate": 0.597,
+            "units": 33.09,
+            "roi": 0.138,
+            "z": 2.29,
+            "roi_by_period": {
+              "2024": 0.237,
+              "2025": 0.036,
+              "2026": 0.102
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 81,
+            "record": "43-37-1",
+            "hit_rate": 0.537,
+            "units": 2.09,
+            "roi": 0.026,
+            "z": 0.24,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -0.044,
+              "2026": 0.241
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 96,
+            "record": "57-38-1",
+            "hit_rate": 0.6,
+            "units": 13.82,
+            "roi": 0.144,
+            "z": 1.51,
+            "roi_by_period": {
+              "2024": 0.419,
+              "2025": 0.061,
+              "2026": -0.045
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 63,
+            "record": "42-21-0",
+            "hit_rate": 0.667,
+            "units": 17.18,
+            "roi": 0.273,
+            "z": 2.39,
+            "roi_by_period": {
+              "2024": 0.331,
+              "2025": 0.145,
+              "2026": 0.273
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 132,
+            "record": "82-50-0",
+            "hit_rate": 0.621,
+            "units": 24.55,
+            "roi": 0.186,
+            "z": 2.3,
+            "roi_by_period": {
+              "2024": 0.315,
+              "2025": 0.056,
+              "2026": 0.193
+            }
+          },
+          "cover_prob_avg_flagged": 0.678,
+          "clv": {
+            "moved_toward_model": 0.627,
+            "lines_moved": 212,
+            "avg_pts_toward_model": 1.07
+          }
+        }
+      },
+      "title_week_neutral": {
+        "games": 16,
+        "mae": 14.76,
+        "closing": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 16,
+            "record": "10-6-0",
+            "hit_rate": 0.625,
+            "units": 3.09,
+            "roi": 0.193,
+            "z": 0.81,
+            "roi_by_period": {
+              "2024": 0.091,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 9,
+            "record": "6-3-0",
+            "hit_rate": 0.667,
+            "units": 2.45,
+            "roi": 0.273,
+            "z": 0.86,
+            "roi_by_period": {
+              "2024": 0.273,
+              "2025": 0.273
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 3,
+            "record": "3-0-0",
+            "hit_rate": 1.0,
+            "units": 2.73,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2025": 0.909
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 4,
+            "record": "1-3-0",
+            "hit_rate": 0.25,
+            "units": -2.09,
+            "roi": -0.523,
+            "z": -1.1,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -1.0
+            }
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 2,
+            "record": "2-0-0",
+            "hit_rate": 1.0,
+            "units": 1.82,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": 0.909,
+              "2025": 0.909
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 9,
+            "record": "6-3-0",
+            "hit_rate": 0.667,
+            "units": 2.45,
+            "roi": 0.273,
+            "z": 0.86,
+            "roi_by_period": {
+              "2024": 0.273,
+              "2025": 0.273
+            }
+          },
+          "cover_prob_avg_flagged": 0.672
+        },
+        "opening": {
+          "every_game": {
+            "group": "live: every game, model side",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "live: flagged 1.9+",
+            "n": 4,
+            "record": "2-2-0",
+            "hit_rate": 0.5,
+            "units": -0.18,
+            "roi": -0.045,
+            "z": -0.08,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -0.045
+            }
+          },
+          "edge_1.9_5": {
+            "group": "live: edge 1.9-5",
+            "n": 2,
+            "record": "1-1-0",
+            "hit_rate": 0.5,
+            "units": -0.09,
+            "roi": -0.045,
+            "z": -0.05,
+            "roi_by_period": {
+              "2025": -0.045
+            }
+          },
+          "edge_5_10": {
+            "group": "live: edge 5-10",
+            "n": 0
+          },
+          "edge_10_plus": {
+            "group": "live: edge 10+",
+            "n": 2,
+            "record": "1-1-0",
+            "hit_rate": 0.5,
+            "units": -0.09,
+            "roi": -0.045,
+            "z": -0.05,
+            "roi_by_period": {
+              "2024": -0.045
+            }
+          },
+          "bet_card": {
+            "group": "live: Bet Card (top 10/wk)",
+            "n": 4,
+            "record": "2-2-0",
+            "hit_rate": 0.5,
+            "units": -0.18,
+            "roi": -0.045,
+            "z": -0.08,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -0.045
+            }
+          },
+          "cover_prob_avg_flagged": 0.667,
+          "clv": {
+            "moved_toward_model": 1.0,
+            "lines_moved": 2,
+            "avg_pts_toward_model": 2.62
+          }
+        }
+      }
+    },
+    "no_sp": {
+      "late_season": {
+        "games": 756,
+        "mae": 13.21,
+        "closing": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 756,
+            "record": "378-367-11",
+            "hit_rate": 0.507,
+            "units": -23.36,
+            "roi": -0.031,
+            "z": -0.9,
+            "roi_by_period": {
+              "2024": 0.008,
+              "2025": -0.082,
+              "2026": -0.018
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 553,
+            "record": "275-272-6",
+            "hit_rate": 0.503,
+            "units": -22.0,
+            "roi": -0.04,
+            "z": -0.98,
+            "roi_by_period": {
+              "2024": 0.035,
+              "2025": -0.084,
+              "2026": -0.074
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 245,
+            "record": "115-127-3",
+            "hit_rate": 0.475,
+            "units": -22.45,
+            "roi": -0.092,
+            "z": -1.51,
+            "roi_by_period": {
+              "2024": -0.004,
+              "2025": -0.181,
+              "2026": -0.09
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 228,
+            "record": "118-108-2",
+            "hit_rate": 0.522,
+            "units": -0.73,
+            "roi": -0.003,
+            "z": -0.05,
+            "roi_by_period": {
+              "2024": 0.035,
+              "2025": 0.034,
+              "2026": -0.085
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 80,
+            "record": "42-37-1",
+            "hit_rate": 0.532,
+            "units": 1.18,
+            "roi": 0.015,
+            "z": 0.14,
+            "roi_by_period": {
+              "2024": 0.105,
+              "2025": -0.152,
+              "2026": 0.085
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 152,
+            "record": "75-76-1",
+            "hit_rate": 0.497,
+            "units": -7.82,
+            "roi": -0.051,
+            "z": -0.66,
+            "roi_by_period": {
+              "2024": 0.111,
+              "2025": -0.182,
+              "2026": -0.091
+            }
+          },
+          "cover_prob_avg_flagged": 0.648
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 734,
+            "record": "394-337-3",
+            "hit_rate": 0.539,
+            "units": 21.18,
+            "roi": 0.029,
+            "z": 0.82,
+            "roi_by_period": {
+              "2024": 0.08,
+              "2025": 0.019,
+              "2026": -0.011
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 530,
+            "record": "279-248-3",
+            "hit_rate": 0.529,
+            "units": 5.64,
+            "roi": 0.011,
+            "z": 0.26,
+            "roi_by_period": {
+              "2024": 0.086,
+              "2025": -0.023,
+              "2026": -0.035
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 227,
+            "record": "115-109-3",
+            "hit_rate": 0.513,
+            "units": -4.45,
+            "roi": -0.02,
+            "z": -0.31,
+            "roi_by_period": {
+              "2024": 0.066,
+              "2025": -0.07,
+              "2026": -0.045
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 213,
+            "record": "105-108-0",
+            "hit_rate": 0.493,
+            "units": -12.55,
+            "roi": -0.059,
+            "z": -0.9,
+            "roi_by_period": {
+              "2024": -0.032,
+              "2025": -0.107,
+              "2026": -0.045
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 90,
+            "record": "59-31-0",
+            "hit_rate": 0.656,
+            "units": 22.64,
+            "roi": 0.252,
+            "z": 2.62,
+            "roi_by_period": {
+              "2024": 0.302,
+              "2025": 0.273,
+              "2026": 0.074
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 143,
+            "record": "81-62-0",
+            "hit_rate": 0.566,
+            "units": 11.64,
+            "roi": 0.081,
+            "z": 1.02,
+            "roi_by_period": {
+              "2024": 0.235,
+              "2025": 0.086,
+              "2026": -0.115
+            }
+          },
+          "cover_prob_avg_flagged": 0.653,
+          "clv": {
+            "moved_toward_model": 0.609,
+            "lines_moved": 476,
+            "avg_pts_toward_model": 1.1
+          }
+        }
+      },
+      "late_by_season": {
+        "2024": {
+          "group": "no_sp: Bet Card (top 10/wk)",
+          "n": 55,
+          "record": "32-23-0",
+          "hit_rate": 0.582,
+          "units": 6.09,
+          "roi": 0.111,
+          "z": 0.86,
+          "roi_by_period": {
+            "2024": 0.111
+          }
+        },
+        "2025": {
+          "group": "no_sp: Bet Card (top 10/wk)",
+          "n": 56,
+          "record": "24-32-0",
+          "hit_rate": 0.429,
+          "units": -10.18,
+          "roi": -0.182,
+          "z": -1.43,
+          "roi_by_period": {
+            "2025": -0.182
+          }
+        },
+        "2026": {
+          "group": "no_sp: Bet Card (top 10/wk)",
+          "n": 41,
+          "record": "19-21-1",
+          "hit_rate": 0.475,
+          "units": -3.73,
+          "roi": -0.091,
+          "z": -0.61,
+          "roi_by_period": {
+            "2026": -0.091
+          }
+        }
+      },
+      "weeks_before_late": {
+        "games": 1118,
+        "mae": 13.23,
+        "closing": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 1118,
+            "record": "548-544-26",
+            "hit_rate": 0.502,
+            "units": -45.82,
+            "roi": -0.041,
+            "z": -1.45,
+            "roi_by_period": {
+              "2024": -0.021,
+              "2025": -0.014,
+              "2026": -0.088
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 876,
+            "record": "428-427-21",
+            "hit_rate": 0.501,
+            "units": -37.91,
+            "roi": -0.043,
+            "z": -1.36,
+            "roi_by_period": {
+              "2024": 0.002,
+              "2025": -0.061,
+              "2026": -0.071
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 336,
+            "record": "165-159-12",
+            "hit_rate": 0.509,
+            "units": -9.0,
+            "roi": -0.027,
+            "z": -0.52,
+            "roi_by_period": {
+              "2024": -0.043,
+              "2025": 0.001,
+              "2026": -0.044
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 361,
+            "record": "180-177-4",
+            "hit_rate": 0.504,
+            "units": -13.36,
+            "roi": -0.037,
+            "z": -0.74,
+            "roi_by_period": {
+              "2024": 0.072,
+              "2025": -0.119,
+              "2026": -0.069
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 179,
+            "record": "83-91-5",
+            "hit_rate": 0.477,
+            "units": -15.55,
+            "roi": -0.087,
+            "z": -1.23,
+            "roi_by_period": {
+              "2024": -0.057,
+              "2025": -0.078,
+              "2026": -0.148
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 233,
+            "record": "111-116-6",
+            "hit_rate": 0.489,
+            "units": -15.09,
+            "roi": -0.065,
+            "z": -1.05,
+            "roi_by_period": {
+              "2024": -0.092,
+              "2025": -0.091,
+              "2026": -0.004
+            }
+          },
+          "cover_prob_avg_flagged": 0.664
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 1042,
+            "record": "537-486-19",
+            "hit_rate": 0.525,
+            "units": 2.18,
+            "roi": 0.002,
+            "z": 0.07,
+            "roi_by_period": {
+              "2024": 0.036,
+              "2025": -0.062,
+              "2026": 0.03
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 797,
+            "record": "416-367-14",
+            "hit_rate": 0.531,
+            "units": 11.18,
+            "roi": 0.014,
+            "z": 0.42,
+            "roi_by_period": {
+              "2024": 0.078,
+              "2025": -0.076,
+              "2026": 0.033
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 309,
+            "record": "160-145-4",
+            "hit_rate": 0.525,
+            "units": 0.45,
+            "roi": 0.001,
+            "z": 0.03,
+            "roi_by_period": {
+              "2024": 0.009,
+              "2025": -0.026,
+              "2026": 0.018
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 304,
+            "record": "154-144-6",
+            "hit_rate": 0.517,
+            "units": -4.0,
+            "roi": -0.013,
+            "z": -0.24,
+            "roi_by_period": {
+              "2024": 0.1,
+              "2025": -0.123,
+              "2026": -0.017
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 184,
+            "record": "102-78-4",
+            "hit_rate": 0.567,
+            "units": 14.73,
+            "roi": 0.08,
+            "z": 1.16,
+            "roi_by_period": {
+              "2024": 0.129,
+              "2025": -0.08,
+              "2026": 0.164
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 225,
+            "record": "119-101-5",
+            "hit_rate": 0.541,
+            "units": 7.18,
+            "roi": 0.032,
+            "z": 0.51,
+            "roi_by_period": {
+              "2024": 0.165,
+              "2025": -0.156,
+              "2026": 0.091
+            }
+          },
+          "cover_prob_avg_flagged": 0.666,
+          "clv": {
+            "moved_toward_model": 0.611,
+            "lines_moved": 671,
+            "avg_pts_toward_model": 0.84
+          }
+        }
+      },
+      "disagree_games": {
+        "games": 308,
+        "mae": 13.46,
+        "closing": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 308,
+            "record": "160-143-5",
+            "hit_rate": 0.528,
+            "units": 2.45,
+            "roi": 0.008,
+            "z": 0.15,
+            "roi_by_period": {
+              "2024": 0.069,
+              "2025": -0.133,
+              "2026": 0.079
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 237,
+            "record": "128-105-4",
+            "hit_rate": 0.549,
+            "units": 11.36,
+            "roi": 0.048,
+            "z": 0.78,
+            "roi_by_period": {
+              "2024": 0.085,
+              "2025": -0.088,
+              "2026": 0.124
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 97,
+            "record": "51-45-1",
+            "hit_rate": 0.531,
+            "units": 1.36,
+            "roi": 0.014,
+            "z": 0.15,
+            "roi_by_period": {
+              "2024": -0.073,
+              "2025": -0.078,
+              "2026": 0.179
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 90,
+            "record": "53-35-2",
+            "hit_rate": 0.602,
+            "units": 13.18,
+            "roi": 0.146,
+            "z": 1.5,
+            "roi_by_period": {
+              "2024": 0.222,
+              "2025": 0.079,
+              "2026": 0.076
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 50,
+            "record": "24-25-1",
+            "hit_rate": 0.49,
+            "units": -3.18,
+            "roi": -0.064,
+            "z": -0.47,
+            "roi_by_period": {
+              "2024": 0.069,
+              "2025": -0.364,
+              "2026": 0.055
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 139,
+            "record": "74-63-2",
+            "hit_rate": 0.54,
+            "units": 4.27,
+            "roi": 0.031,
+            "z": 0.38,
+            "roi_by_period": {
+              "2024": 0.298,
+              "2025": -0.2,
+              "2026": -0.02
+            }
+          },
+          "cover_prob_avg_flagged": 0.662
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 299,
+            "record": "167-130-2",
+            "hit_rate": 0.562,
+            "units": 21.82,
+            "roi": 0.073,
+            "z": 1.33,
+            "roi_by_period": {
+              "2024": 0.182,
+              "2025": 0.048,
+              "2026": -0.057
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 230,
+            "record": "126-102-2",
+            "hit_rate": 0.553,
+            "units": 12.55,
+            "roi": 0.055,
+            "z": 0.87,
+            "roi_by_period": {
+              "2024": 0.152,
+              "2025": -0.045,
+              "2026": 0.001
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 91,
+            "record": "44-45-2",
+            "hit_rate": 0.494,
+            "units": -5.0,
+            "roi": -0.055,
+            "z": -0.55,
+            "roi_by_period": {
+              "2024": 0.059,
+              "2025": -0.146,
+              "2026": -0.119
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 81,
+            "record": "42-39-0",
+            "hit_rate": 0.519,
+            "units": -0.82,
+            "roi": -0.01,
+            "z": -0.09,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -0.004,
+              "2026": 0.034
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 58,
+            "record": "40-18-0",
+            "hit_rate": 0.69,
+            "units": 18.36,
+            "roi": 0.317,
+            "z": 2.71,
+            "roi_by_period": {
+              "2024": 0.478,
+              "2025": 0.074,
+              "2026": 0.215
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 132,
+            "record": "73-59-0",
+            "hit_rate": 0.553,
+            "units": 7.36,
+            "roi": 0.056,
+            "z": 0.67,
+            "roi_by_period": {
+              "2024": 0.358,
+              "2025": -0.147,
+              "2026": -0.045
+            }
+          },
+          "cover_prob_avg_flagged": 0.672,
+          "clv": {
+            "moved_toward_model": 0.634,
+            "lines_moved": 205,
+            "avg_pts_toward_model": 1.46
+          }
+        }
+      },
+      "title_week_neutral": {
+        "games": 16,
+        "mae": 13.07,
+        "closing": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 16,
+            "record": "11-5-0",
+            "hit_rate": 0.688,
+            "units": 5.0,
+            "roi": 0.312,
+            "z": 1.37,
+            "roi_by_period": {
+              "2024": 0.091,
+              "2025": 0.485
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 11,
+            "record": "8-3-0",
+            "hit_rate": 0.727,
+            "units": 4.27,
+            "roi": 0.388,
+            "z": 1.44,
+            "roi_by_period": {
+              "2024": 0.145,
+              "2025": 0.591
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 2,
+            "record": "2-0-0",
+            "hit_rate": 1.0,
+            "units": 1.82,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": 0.909,
+              "2025": 0.909
+            }
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 4,
+            "record": "2-2-0",
+            "hit_rate": 0.5,
+            "units": -0.18,
+            "roi": -0.045,
+            "z": -0.08,
+            "roi_by_period": {
+              "2024": -1.0,
+              "2025": 0.909
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 5,
+            "record": "4-1-0",
+            "hit_rate": 0.8,
+            "units": 2.64,
+            "roi": 0.527,
+            "z": 1.38,
+            "roi_by_period": {
+              "2024": 0.909,
+              "2025": 0.273
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 11,
+            "record": "8-3-0",
+            "hit_rate": 0.727,
+            "units": 4.27,
+            "roi": 0.388,
+            "z": 1.44,
+            "roi_by_period": {
+              "2024": 0.145,
+              "2025": 0.591
+            }
+          },
+          "cover_prob_avg_flagged": 0.689
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_sp: every game, model side",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "no_sp: flagged 1.9+",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_sp: edge 1.9-5",
+            "n": 0
+          },
+          "edge_5_10": {
+            "group": "no_sp: edge 5-10",
+            "n": 3,
+            "record": "2-1-0",
+            "hit_rate": 0.667,
+            "units": 0.82,
+            "roi": 0.273,
+            "z": 0.43,
+            "roi_by_period": {
+              "2025": 0.273
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_sp: edge 10+",
+            "n": 2,
+            "record": "1-1-0",
+            "hit_rate": 0.5,
+            "units": -0.09,
+            "roi": -0.045,
+            "z": -0.05,
+            "roi_by_period": {
+              "2024": -0.045
+            }
+          },
+          "bet_card": {
+            "group": "no_sp: Bet Card (top 10/wk)",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "cover_prob_avg_flagged": 0.676,
+          "clv": {
+            "moved_toward_model": 0.667,
+            "lines_moved": 3,
+            "avg_pts_toward_model": 2.0
+          }
+        }
+      }
+    },
+    "no_prior": {
+      "late_season": {
+        "games": 756,
+        "mae": 13.35,
+        "closing": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 756,
+            "record": "373-372-11",
+            "hit_rate": 0.501,
+            "units": -32.91,
+            "roi": -0.044,
+            "z": -1.26,
+            "roi_by_period": {
+              "2024": -0.007,
+              "2025": -0.075,
+              "2026": -0.049
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 551,
+            "record": "271-273-7",
+            "hit_rate": 0.498,
+            "units": -26.64,
+            "roi": -0.048,
+            "z": -1.2,
+            "roi_by_period": {
+              "2024": -0.0,
+              "2025": -0.094,
+              "2026": -0.051
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 256,
+            "record": "131-122-3",
+            "hit_rate": 0.518,
+            "units": -2.91,
+            "roi": -0.011,
+            "z": -0.19,
+            "roi_by_period": {
+              "2024": 0.054,
+              "2025": -0.076,
+              "2026": -0.001
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 221,
+            "record": "98-119-4",
+            "hit_rate": 0.452,
+            "units": -29.91,
+            "roi": -0.135,
+            "z": -2.13,
+            "roi_by_period": {
+              "2024": -0.158,
+              "2025": -0.14,
+              "2026": -0.103
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 74,
+            "record": "42-32-0",
+            "hit_rate": 0.568,
+            "units": 6.18,
+            "roi": 0.084,
+            "z": 0.75,
+            "roi_by_period": {
+              "2024": 0.193,
+              "2025": -0.0,
+              "2026": -0.119
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 156,
+            "record": "74-80-2",
+            "hit_rate": 0.481,
+            "units": -12.73,
+            "roi": -0.082,
+            "z": -1.07,
+            "roi_by_period": {
+              "2024": -0.028,
+              "2025": -0.193,
+              "2026": 0.002
+            }
+          },
+          "cover_prob_avg_flagged": 0.633
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 734,
+            "record": "395-336-3",
+            "hit_rate": 0.54,
+            "units": 23.09,
+            "roi": 0.031,
+            "z": 0.9,
+            "roi_by_period": {
+              "2024": 0.065,
+              "2025": 0.043,
+              "2026": -0.011
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 540,
+            "record": "286-252-2",
+            "hit_rate": 0.532,
+            "units": 8.0,
+            "roi": 0.015,
+            "z": 0.36,
+            "roi_by_period": {
+              "2024": 0.046,
+              "2025": 0.022,
+              "2026": -0.028
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 241,
+            "record": "139-101-1",
+            "hit_rate": 0.579,
+            "units": 25.36,
+            "roi": 0.105,
+            "z": 1.73,
+            "roi_by_period": {
+              "2024": 0.173,
+              "2025": 0.141,
+              "2026": 0.019
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 216,
+            "record": "95-120-1",
+            "hit_rate": 0.442,
+            "units": -33.64,
+            "roi": -0.156,
+            "z": -2.41,
+            "roi_by_period": {
+              "2024": -0.143,
+              "2025": -0.172,
+              "2026": -0.152
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 83,
+            "record": "52-31-0",
+            "hit_rate": 0.627,
+            "units": 16.27,
+            "roi": 0.196,
+            "z": 1.92,
+            "roi_by_period": {
+              "2024": 0.193,
+              "2025": 0.202,
+              "2026": 0.193
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 143,
+            "record": "77-66-0",
+            "hit_rate": 0.538,
+            "units": 4.0,
+            "roi": 0.028,
+            "z": 0.35,
+            "roi_by_period": {
+              "2024": 0.123,
+              "2025": -0.102,
+              "2026": 0.071
+            }
+          },
+          "cover_prob_avg_flagged": 0.64,
+          "clv": {
+            "moved_toward_model": 0.613,
+            "lines_moved": 483,
+            "avg_pts_toward_model": 1.02
+          }
+        }
+      },
+      "late_by_season": {
+        "2024": {
+          "group": "no_prior: Bet Card (top 10/wk)",
+          "n": 58,
+          "record": "29-28-1",
+          "hit_rate": 0.509,
+          "units": -1.64,
+          "roi": -0.028,
+          "z": -0.23,
+          "roi_by_period": {
+            "2024": -0.028
+          }
+        },
+        "2025": {
+          "group": "no_prior: Bet Card (top 10/wk)",
+          "n": 58,
+          "record": "24-33-1",
+          "hit_rate": 0.421,
+          "units": -11.18,
+          "roi": -0.193,
+          "z": -1.56,
+          "roi_by_period": {
+            "2025": -0.193
+          }
+        },
+        "2026": {
+          "group": "no_prior: Bet Card (top 10/wk)",
+          "n": 40,
+          "record": "21-19-0",
+          "hit_rate": 0.525,
+          "units": 0.09,
+          "roi": 0.002,
+          "z": 0.01,
+          "roi_by_period": {
+            "2026": 0.002
+          }
+        }
+      },
+      "weeks_before_late": {
+        "games": 1118,
+        "mae": 13.59,
+        "closing": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 1118,
+            "record": "558-534-26",
+            "hit_rate": 0.511,
+            "units": -26.73,
+            "roi": -0.024,
+            "z": -0.85,
+            "roi_by_period": {
+              "2024": 0.005,
+              "2025": -0.024,
+              "2026": -0.052
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 905,
+            "record": "449-433-23",
+            "hit_rate": 0.509,
+            "units": -24.82,
+            "roi": -0.027,
+            "z": -0.88,
+            "roi_by_period": {
+              "2024": -0.003,
+              "2025": -0.013,
+              "2026": -0.067
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 339,
+            "record": "167-164-8",
+            "hit_rate": 0.505,
+            "units": -12.18,
+            "roi": -0.036,
+            "z": -0.7,
+            "roi_by_period": {
+              "2024": -0.074,
+              "2025": 0.028,
+              "2026": -0.068
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 328,
+            "record": "173-149-6",
+            "hit_rate": 0.537,
+            "units": 8.27,
+            "roi": 0.025,
+            "z": 0.48,
+            "roi_by_period": {
+              "2024": 0.129,
+              "2025": -0.004,
+              "2026": -0.044
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 238,
+            "record": "109-120-9",
+            "hit_rate": 0.476,
+            "units": -20.91,
+            "roi": -0.088,
+            "z": -1.45,
+            "roi_by_period": {
+              "2024": -0.07,
+              "2025": -0.1,
+              "2026": -0.103
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 233,
+            "record": "113-111-9",
+            "hit_rate": 0.504,
+            "units": -8.27,
+            "roi": -0.036,
+            "z": -0.58,
+            "roi_by_period": {
+              "2024": 0.017,
+              "2025": 0.015,
+              "2026": -0.152
+            }
+          },
+          "cover_prob_avg_flagged": 0.664
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 1042,
+            "record": "544-479-19",
+            "hit_rate": 0.532,
+            "units": 15.55,
+            "roi": 0.015,
+            "z": 0.51,
+            "roi_by_period": {
+              "2024": 0.083,
+              "2025": -0.034,
+              "2026": -0.001
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 843,
+            "record": "449-377-17",
+            "hit_rate": 0.544,
+            "units": 31.18,
+            "roi": 0.037,
+            "z": 1.14,
+            "roi_by_period": {
+              "2024": 0.079,
+              "2025": -0.01,
+              "2026": 0.042
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 301,
+            "record": "150-142-9",
+            "hit_rate": 0.514,
+            "units": -5.64,
+            "roi": -0.019,
+            "z": -0.35,
+            "roi_by_period": {
+              "2024": -0.067,
+              "2025": 0.001,
+              "2026": -0.003
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 284,
+            "record": "148-134-2",
+            "hit_rate": 0.525,
+            "units": 0.55,
+            "roi": 0.002,
+            "z": 0.03,
+            "roi_by_period": {
+              "2024": 0.115,
+              "2025": -0.095,
+              "2026": -0.006
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 258,
+            "record": "151-101-6",
+            "hit_rate": 0.599,
+            "units": 36.27,
+            "roi": 0.141,
+            "z": 2.44,
+            "roi_by_period": {
+              "2024": 0.155,
+              "2025": 0.085,
+              "2026": 0.176
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 225,
+            "record": "125-95-5",
+            "hit_rate": 0.568,
+            "units": 18.64,
+            "roi": 0.083,
+            "z": 1.33,
+            "roi_by_period": {
+              "2024": 0.24,
+              "2025": -0.057,
+              "2026": 0.064
+            }
+          },
+          "cover_prob_avg_flagged": 0.672,
+          "clv": {
+            "moved_toward_model": 0.642,
+            "lines_moved": 713,
+            "avg_pts_toward_model": 1.02
+          }
+        }
+      },
+      "disagree_games": {
+        "games": 308,
+        "mae": 13.63,
+        "closing": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 308,
+            "record": "151-152-5",
+            "hit_rate": 0.498,
+            "units": -14.73,
+            "roi": -0.048,
+            "z": -0.88,
+            "roi_by_period": {
+              "2024": -0.038,
+              "2025": -0.094,
+              "2026": -0.011
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 250,
+            "record": "125-122-3",
+            "hit_rate": 0.506,
+            "units": -8.36,
+            "roi": -0.033,
+            "z": -0.56,
+            "roi_by_period": {
+              "2024": -0.01,
+              "2025": -0.118,
+              "2026": 0.03
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 95,
+            "record": "42-52-1",
+            "hit_rate": 0.447,
+            "units": -13.82,
+            "roi": -0.145,
+            "z": -1.49,
+            "roi_by_period": {
+              "2024": -0.093,
+              "2025": -0.364,
+              "2026": -0.01
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 111,
+            "record": "57-52-2",
+            "hit_rate": 0.523,
+            "units": -0.18,
+            "roi": -0.002,
+            "z": -0.02,
+            "roi_by_period": {
+              "2024": -0.067,
+              "2025": 0.057,
+              "2026": 0.023
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 44,
+            "record": "26-18-0",
+            "hit_rate": 0.591,
+            "units": 5.64,
+            "roi": 0.128,
+            "z": 0.89,
+            "roi_by_period": {
+              "2024": 0.245,
+              "2025": -0.119,
+              "2026": 0.193
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 144,
+            "record": "75-66-3",
+            "hit_rate": 0.532,
+            "units": 2.18,
+            "roi": 0.015,
+            "z": 0.19,
+            "roi_by_period": {
+              "2024": 0.101,
+              "2025": -0.191,
+              "2026": 0.17
+            }
+          },
+          "cover_prob_avg_flagged": 0.647
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 299,
+            "record": "159-138-2",
+            "hit_rate": 0.535,
+            "units": 6.55,
+            "roi": 0.022,
+            "z": 0.4,
+            "roi_by_period": {
+              "2024": 0.041,
+              "2025": 0.048,
+              "2026": -0.034
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 237,
+            "record": "124-112-1",
+            "hit_rate": 0.525,
+            "units": 0.73,
+            "roi": 0.003,
+            "z": 0.05,
+            "roi_by_period": {
+              "2024": 0.056,
+              "2025": -0.008,
+              "2026": -0.08
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 77,
+            "record": "40-37-0",
+            "hit_rate": 0.519,
+            "units": -0.64,
+            "roi": -0.008,
+            "z": -0.08,
+            "roi_by_period": {
+              "2024": 0.099,
+              "2025": -0.004,
+              "2026": -0.182
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 106,
+            "record": "48-57-1",
+            "hit_rate": 0.457,
+            "units": -13.36,
+            "roi": -0.126,
+            "z": -1.36,
+            "roi_by_period": {
+              "2024": -0.152,
+              "2025": -0.096,
+              "2026": -0.125
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 54,
+            "record": "36-18-0",
+            "hit_rate": 0.667,
+            "units": 14.73,
+            "roi": 0.273,
+            "z": 2.21,
+            "roi_by_period": {
+              "2024": 0.375,
+              "2025": 0.167,
+              "2026": 0.215
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 137,
+            "record": "71-65-1",
+            "hit_rate": 0.522,
+            "units": -0.45,
+            "roi": -0.003,
+            "z": -0.04,
+            "roi_by_period": {
+              "2024": 0.153,
+              "2025": -0.122,
+              "2026": -0.045
+            }
+          },
+          "cover_prob_avg_flagged": 0.662,
+          "clv": {
+            "moved_toward_model": 0.599,
+            "lines_moved": 207,
+            "avg_pts_toward_model": 1.3
+          }
+        }
+      },
+      "title_week_neutral": {
+        "games": 16,
+        "mae": 13.9,
+        "closing": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 16,
+            "record": "10-6-0",
+            "hit_rate": 0.625,
+            "units": 3.09,
+            "roi": 0.193,
+            "z": 0.81,
+            "roi_by_period": {
+              "2024": 0.091,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 15,
+            "record": "10-5-0",
+            "hit_rate": 0.667,
+            "units": 4.09,
+            "roi": 0.273,
+            "z": 1.13,
+            "roi_by_period": {
+              "2024": 0.273,
+              "2025": 0.273
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 9,
+            "record": "7-2-0",
+            "hit_rate": 0.778,
+            "units": 4.36,
+            "roi": 0.485,
+            "z": 1.73,
+            "roi_by_period": {
+              "2024": 0.909,
+              "2025": 0.364
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 2,
+            "record": "1-1-0",
+            "hit_rate": 0.5,
+            "units": -0.09,
+            "roi": -0.045,
+            "z": -0.05,
+            "roi_by_period": {
+              "2024": -1.0,
+              "2025": 0.909
+            }
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 4,
+            "record": "2-2-0",
+            "hit_rate": 0.5,
+            "units": -0.18,
+            "roi": -0.045,
+            "z": -0.08,
+            "roi_by_period": {
+              "2024": 0.273,
+              "2025": -1.0
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 15,
+            "record": "10-5-0",
+            "hit_rate": 0.667,
+            "units": 4.09,
+            "roi": 0.273,
+            "z": 1.13,
+            "roi_by_period": {
+              "2024": 0.273,
+              "2025": 0.273
+            }
+          },
+          "cover_prob_avg_flagged": 0.636
+        },
+        "opening": {
+          "every_game": {
+            "group": "no_prior: every game, model side",
+            "n": 5,
+            "record": "4-1-0",
+            "hit_rate": 0.8,
+            "units": 2.64,
+            "roi": 0.527,
+            "z": 1.38,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "flagged": {
+            "group": "no_prior: flagged 1.9+",
+            "n": 5,
+            "record": "4-1-0",
+            "hit_rate": 0.8,
+            "units": 2.64,
+            "roi": 0.527,
+            "z": 1.38,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "edge_1.9_5": {
+            "group": "no_prior: edge 1.9-5",
+            "n": 4,
+            "record": "4-0-0",
+            "hit_rate": 1.0,
+            "units": 3.64,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": 0.909,
+              "2025": 0.909
+            }
+          },
+          "edge_5_10": {
+            "group": "no_prior: edge 5-10",
+            "n": 0
+          },
+          "edge_10_plus": {
+            "group": "no_prior: edge 10+",
+            "n": 1,
+            "record": "0-1-0",
+            "hit_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": -1.0
+            }
+          },
+          "bet_card": {
+            "group": "no_prior: Bet Card (top 10/wk)",
+            "n": 5,
+            "record": "4-1-0",
+            "hit_rate": 0.8,
+            "units": 2.64,
+            "roi": 0.527,
+            "z": 1.38,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "cover_prob_avg_flagged": 0.616,
+          "clv": {
+            "moved_toward_model": 0.333,
+            "lines_moved": 3,
+            "avg_pts_toward_model": 0.4
+          }
+        }
+      }
+    },
+    "blend": {
+      "late_season": {
+        "games": 756,
+        "mae": 12.94,
+        "closing": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 756,
+            "record": "396-349-11",
+            "hit_rate": 0.532,
+            "units": 11.0,
+            "roi": 0.015,
+            "z": 0.42,
+            "roi_by_period": {
+              "2024": 0.062,
+              "2025": -0.029,
+              "2026": 0.012
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 538,
+            "record": "276-253-9",
+            "hit_rate": 0.522,
+            "units": -2.09,
+            "roi": -0.004,
+            "z": -0.1,
+            "roi_by_period": {
+              "2024": 0.043,
+              "2025": -0.05,
+              "2026": -0.005
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 295,
+            "record": "157-132-6",
+            "hit_rate": 0.543,
+            "units": 10.73,
+            "roi": 0.036,
+            "z": 0.66,
+            "roi_by_period": {
+              "2024": 0.053,
+              "2025": 0.024,
+              "2026": 0.035
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 195,
+            "record": "96-96-3",
+            "hit_rate": 0.5,
+            "units": -8.73,
+            "roi": -0.045,
+            "z": -0.66,
+            "roi_by_period": {
+              "2024": 0.023,
+              "2025": -0.127,
+              "2026": -0.027
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 48,
+            "record": "23-25-0",
+            "hit_rate": 0.479,
+            "units": -4.09,
+            "roi": -0.085,
+            "z": -0.61,
+            "roi_by_period": {
+              "2024": 0.061,
+              "2025": -0.182,
+              "2026": -0.455
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 154,
+            "record": "75-77-2",
+            "hit_rate": 0.493,
+            "units": -8.82,
+            "roi": -0.057,
+            "z": -0.75,
+            "roi_by_period": {
+              "2024": 0.006,
+              "2025": -0.078,
+              "2026": -0.116
+            }
+          },
+          "cover_prob_avg_flagged": 0.622
+        },
+        "opening": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 734,
+            "record": "401-330-3",
+            "hit_rate": 0.549,
+            "units": 34.55,
+            "roi": 0.047,
+            "z": 1.34,
+            "roi_by_period": {
+              "2024": 0.135,
+              "2025": 0.051,
+              "2026": -0.041
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 525,
+            "record": "294-230-1",
+            "hit_rate": 0.561,
+            "units": 37.27,
+            "roi": 0.071,
+            "z": 1.72,
+            "roi_by_period": {
+              "2024": 0.155,
+              "2025": 0.056,
+              "2026": -0.002
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 273,
+            "record": "156-116-1",
+            "hit_rate": 0.574,
+            "units": 25.82,
+            "roi": 0.095,
+            "z": 1.65,
+            "roi_by_period": {
+              "2024": 0.153,
+              "2025": 0.124,
+              "2026": 0.027
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 184,
+            "record": "97-87-0",
+            "hit_rate": 0.527,
+            "units": 1.18,
+            "roi": 0.006,
+            "z": 0.09,
+            "roi_by_period": {
+              "2024": 0.156,
+              "2025": -0.094,
+              "2026": -0.081
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 68,
+            "record": "41-27-0",
+            "hit_rate": 0.603,
+            "units": 10.27,
+            "roi": 0.151,
+            "z": 1.32,
+            "roi_by_period": {
+              "2024": 0.157,
+              "2025": 0.182,
+              "2026": 0.091
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 142,
+            "record": "74-68-0",
+            "hit_rate": 0.521,
+            "units": -0.73,
+            "roi": -0.005,
+            "z": -0.06,
+            "roi_by_period": {
+              "2024": 0.123,
+              "2025": -0.102,
+              "2026": -0.045
+            }
+          },
+          "cover_prob_avg_flagged": 0.631,
+          "clv": {
+            "moved_toward_model": 0.659,
+            "lines_moved": 472,
+            "avg_pts_toward_model": 1.23
+          }
+        }
+      },
+      "late_by_season": {
+        "2024": {
+          "group": "blend: Bet Card (top 10/wk)",
+          "n": 56,
+          "record": "29-26-1",
+          "hit_rate": 0.527,
+          "units": 0.36,
+          "roi": 0.006,
+          "z": 0.05,
+          "roi_by_period": {
+            "2024": 0.006
+          }
+        },
+        "2025": {
+          "group": "blend: Bet Card (top 10/wk)",
+          "n": 58,
+          "record": "28-30-0",
+          "hit_rate": 0.483,
+          "units": -4.55,
+          "roi": -0.078,
+          "z": -0.62,
+          "roi_by_period": {
+            "2025": -0.078
+          }
+        },
+        "2026": {
+          "group": "blend: Bet Card (top 10/wk)",
+          "n": 40,
+          "record": "18-21-1",
+          "hit_rate": 0.462,
+          "units": -4.64,
+          "roi": -0.116,
+          "z": -0.77,
+          "roi_by_period": {
+            "2026": -0.116
+          }
+        }
+      },
+      "weeks_before_late": {
+        "games": 1118,
+        "mae": 12.96,
+        "closing": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 1118,
+            "record": "557-535-26",
+            "hit_rate": 0.51,
+            "units": -28.64,
+            "roi": -0.026,
+            "z": -0.91,
+            "roi_by_period": {
+              "2024": 0.031,
+              "2025": -0.05,
+              "2026": -0.057
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 854,
+            "record": "424-412-18",
+            "hit_rate": 0.507,
+            "units": -26.55,
+            "roi": -0.031,
+            "z": -0.96,
+            "roi_by_period": {
+              "2024": -0.001,
+              "2025": -0.032,
+              "2026": -0.062
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 363,
+            "record": "175-181-7",
+            "hit_rate": 0.492,
+            "units": -21.91,
+            "roi": -0.06,
+            "z": -1.21,
+            "roi_by_period": {
+              "2024": -0.072,
+              "2025": -0.031,
+              "2026": -0.084
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 323,
+            "record": "168-148-7",
+            "hit_rate": 0.532,
+            "units": 4.73,
+            "roi": 0.015,
+            "z": 0.28,
+            "roi_by_period": {
+              "2024": 0.089,
+              "2025": 0.026,
+              "2026": -0.08
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 168,
+            "record": "81-83-4",
+            "hit_rate": 0.494,
+            "units": -9.36,
+            "roi": -0.056,
+            "z": -0.76,
+            "roi_by_period": {
+              "2024": -0.059,
+              "2025": -0.131,
+              "2026": 0.037
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 233,
+            "record": "113-114-6",
+            "hit_rate": 0.498,
+            "units": -11.27,
+            "roi": -0.048,
+            "z": -0.78,
+            "roi_by_period": {
+              "2024": -0.068,
+              "2025": -0.044,
+              "2026": -0.031
+            }
+          },
+          "cover_prob_avg_flagged": 0.652
+        },
+        "opening": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 1042,
+            "record": "554-469-19",
+            "hit_rate": 0.542,
+            "units": 34.64,
+            "roi": 0.033,
+            "z": 1.14,
+            "roi_by_period": {
+              "2024": 0.071,
+              "2025": -0.005,
+              "2026": 0.035
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 813,
+            "record": "429-368-16",
+            "hit_rate": 0.538,
+            "units": 22.0,
+            "roi": 0.027,
+            "z": 0.82,
+            "roi_by_period": {
+              "2024": 0.085,
+              "2025": -0.045,
+              "2026": 0.039
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 346,
+            "record": "168-172-6",
+            "hit_rate": 0.494,
+            "units": -19.27,
+            "roi": -0.056,
+            "z": -1.09,
+            "roi_by_period": {
+              "2024": 0.044,
+              "2025": -0.127,
+              "2026": -0.061
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 299,
+            "record": "163-131-5",
+            "hit_rate": 0.554,
+            "units": 17.18,
+            "roi": 0.057,
+            "z": 1.05,
+            "roi_by_period": {
+              "2024": 0.077,
+              "2025": 0.073,
+              "2026": 0.023
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 168,
+            "record": "98-65-5",
+            "hit_rate": 0.601,
+            "units": 24.09,
+            "roi": 0.143,
+            "z": 2.01,
+            "roi_by_period": {
+              "2024": 0.163,
+              "2025": -0.044,
+              "2026": 0.281
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 224,
+            "record": "130-87-7",
+            "hit_rate": 0.599,
+            "units": 31.18,
+            "roi": 0.139,
+            "z": 2.26,
+            "roi_by_period": {
+              "2024": 0.256,
+              "2025": -0.007,
+              "2026": 0.173
+            }
+          },
+          "cover_prob_avg_flagged": 0.655,
+          "clv": {
+            "moved_toward_model": 0.633,
+            "lines_moved": 694,
+            "avg_pts_toward_model": 0.98
+          }
+        }
+      },
+      "disagree_games": {
+        "games": 308,
+        "mae": 12.83,
+        "closing": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 308,
+            "record": "167-136-5",
+            "hit_rate": 0.551,
+            "units": 15.82,
+            "roi": 0.051,
+            "z": 0.96,
+            "roi_by_period": {
+              "2024": 0.069,
+              "2025": -0.074,
+              "2026": 0.169
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 228,
+            "record": "124-100-4",
+            "hit_rate": 0.554,
+            "units": 12.73,
+            "roi": 0.056,
+            "z": 0.89,
+            "roi_by_period": {
+              "2024": 0.053,
+              "2025": -0.032,
+              "2026": 0.166
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 124,
+            "record": "69-53-2",
+            "hit_rate": 0.566,
+            "units": 9.73,
+            "roi": 0.078,
+            "z": 0.93,
+            "roi_by_period": {
+              "2024": -0.025,
+              "2025": 0.069,
+              "2026": 0.229
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 80,
+            "record": "42-36-2",
+            "hit_rate": 0.538,
+            "units": 2.18,
+            "roi": 0.027,
+            "z": 0.26,
+            "roi_by_period": {
+              "2024": 0.111,
+              "2025": -0.205,
+              "2026": 0.158
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 24,
+            "record": "13-11-0",
+            "hit_rate": 0.542,
+            "units": 0.82,
+            "roi": 0.034,
+            "z": 0.17,
+            "roi_by_period": {
+              "2024": 0.175,
+              "2025": -0.045,
+              "2026": -0.236
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 142,
+            "record": "81-59-2",
+            "hit_rate": 0.579,
+            "units": 14.64,
+            "roi": 0.103,
+            "z": 1.31,
+            "roi_by_period": {
+              "2024": 0.123,
+              "2025": -0.007,
+              "2026": 0.218
+            }
+          },
+          "cover_prob_avg_flagged": 0.625
+        },
+        "opening": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 299,
+            "record": "167-130-2",
+            "hit_rate": 0.562,
+            "units": 21.82,
+            "roi": 0.073,
+            "z": 1.33,
+            "roi_by_period": {
+              "2024": 0.182,
+              "2025": 0.007,
+              "2026": -0.012
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 228,
+            "record": "135-92-1",
+            "hit_rate": 0.595,
+            "units": 30.73,
+            "roi": 0.135,
+            "z": 2.17,
+            "roi_by_period": {
+              "2024": 0.222,
+              "2025": 0.091,
+              "2026": 0.057
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 112,
+            "record": "61-50-1",
+            "hit_rate": 0.55,
+            "units": 5.45,
+            "roi": 0.049,
+            "z": 0.54,
+            "roi_by_period": {
+              "2024": 0.088,
+              "2025": 0.036,
+              "2026": 0.024
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 77,
+            "record": "48-29-0",
+            "hit_rate": 0.623,
+            "units": 14.64,
+            "roi": 0.19,
+            "z": 1.79,
+            "roi_by_period": {
+              "2024": 0.256,
+              "2025": 0.079,
+              "2026": 0.193
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 39,
+            "record": "26-13-0",
+            "hit_rate": 0.667,
+            "units": 10.64,
+            "roi": 0.273,
+            "z": 1.87,
+            "roi_by_period": {
+              "2024": 0.407,
+              "2025": 0.273,
+              "2026": -0.045
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 136,
+            "record": "83-53-0",
+            "hit_rate": 0.61,
+            "units": 22.45,
+            "roi": 0.165,
+            "z": 2.06,
+            "roi_by_period": {
+              "2024": 0.233,
+              "2025": 0.114,
+              "2026": 0.145
+            }
+          },
+          "cover_prob_avg_flagged": 0.639,
+          "clv": {
+            "moved_toward_model": 0.685,
+            "lines_moved": 200,
+            "avg_pts_toward_model": 1.62
+          }
+        }
+      },
+      "title_week_neutral": {
+        "games": 16,
+        "mae": 13.17,
+        "closing": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 16,
+            "record": "11-5-0",
+            "hit_rate": 0.688,
+            "units": 5.0,
+            "roi": 0.312,
+            "z": 1.37,
+            "roi_by_period": {
+              "2024": 0.364,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 14,
+            "record": "9-5-0",
+            "hit_rate": 0.643,
+            "units": 3.18,
+            "roi": 0.227,
+            "z": 0.9,
+            "roi_by_period": {
+              "2024": 0.145,
+              "2025": 0.273
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 8,
+            "record": "6-2-0",
+            "hit_rate": 0.75,
+            "units": 3.45,
+            "roi": 0.432,
+            "z": 1.38,
+            "roi_by_period": {
+              "2025": 0.432
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 5,
+            "record": "2-3-0",
+            "hit_rate": 0.4,
+            "units": -1.18,
+            "roi": -0.236,
+            "z": -0.51,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -1.0
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 1,
+            "record": "1-0-0",
+            "hit_rate": 1.0,
+            "units": 0.91,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": 0.909
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 14,
+            "record": "9-5-0",
+            "hit_rate": 0.643,
+            "units": 3.18,
+            "roi": 0.227,
+            "z": 0.9,
+            "roi_by_period": {
+              "2024": 0.145,
+              "2025": 0.273
+            }
+          },
+          "cover_prob_avg_flagged": 0.611
+        },
+        "opening": {
+          "every_game": {
+            "group": "blend: every game, model side",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "blend: flagged 1.9+",
+            "n": 4,
+            "record": "3-1-0",
+            "hit_rate": 0.75,
+            "units": 1.73,
+            "roi": 0.432,
+            "z": 0.9,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "edge_1.9_5": {
+            "group": "blend: edge 1.9-5",
+            "n": 2,
+            "record": "2-0-0",
+            "hit_rate": 1.0,
+            "units": 1.82,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2025": 0.909
+            }
+          },
+          "edge_5_10": {
+            "group": "blend: edge 5-10",
+            "n": 1,
+            "record": "1-0-0",
+            "hit_rate": 1.0,
+            "units": 0.91,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": 0.909
+            }
+          },
+          "edge_10_plus": {
+            "group": "blend: edge 10+",
+            "n": 1,
+            "record": "0-1-0",
+            "hit_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "z": 0.0,
+            "roi_by_period": {
+              "2024": -1.0
+            }
+          },
+          "bet_card": {
+            "group": "blend: Bet Card (top 10/wk)",
+            "n": 4,
+            "record": "3-1-0",
+            "hit_rate": 0.75,
+            "units": 1.73,
+            "roi": 0.432,
+            "z": 0.9,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "cover_prob_avg_flagged": 0.644,
+          "clv": {
+            "moved_toward_model": 0.5,
+            "lines_moved": 2,
+            "avg_pts_toward_model": 1.5
+          }
+        }
+      }
+    },
+    "late_model": {
+      "late_season": {
+        "games": 756,
+        "mae": 13.88,
+        "closing": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 756,
+            "record": "360-385-11",
+            "hit_rate": 0.483,
+            "units": -57.73,
+            "roi": -0.076,
+            "z": -2.22,
+            "roi_by_period": {
+              "2024": -0.014,
+              "2025": -0.09,
+              "2026": -0.124
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 581,
+            "record": "276-295-10",
+            "hit_rate": 0.483,
+            "units": -44.09,
+            "roi": -0.076,
+            "z": -1.93,
+            "roi_by_period": {
+              "2024": -0.04,
+              "2025": -0.133,
+              "2026": -0.055
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 244,
+            "record": "118-124-2",
+            "hit_rate": 0.488,
+            "units": -16.73,
+            "roi": -0.069,
+            "z": -1.12,
+            "roi_by_period": {
+              "2024": 0.009,
+              "2025": -0.108,
+              "2026": -0.095
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 204,
+            "record": "92-105-7",
+            "hit_rate": 0.467,
+            "units": -21.36,
+            "roi": -0.105,
+            "z": -1.59,
+            "roi_by_period": {
+              "2024": -0.139,
+              "2025": -0.19,
+              "2026": 0.028
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 133,
+            "record": "66-66-1",
+            "hit_rate": 0.5,
+            "units": -6.0,
+            "roi": -0.045,
+            "z": -0.55,
+            "roi_by_period": {
+              "2024": -0.005,
+              "2025": -0.07,
+              "2026": -0.126
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 154,
+            "record": "72-80-2",
+            "hit_rate": 0.474,
+            "units": -14.55,
+            "roi": -0.094,
+            "z": -1.23,
+            "roi_by_period": {
+              "2024": -0.096,
+              "2025": -0.196,
+              "2026": 0.052
+            }
+          },
+          "cover_prob_avg_flagged": 0.657
+        },
+        "opening": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 734,
+            "record": "378-353-3",
+            "hit_rate": 0.517,
+            "units": -9.36,
+            "roi": -0.013,
+            "z": -0.36,
+            "roi_by_period": {
+              "2024": 0.073,
+              "2025": -0.013,
+              "2026": -0.095
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 569,
+            "record": "297-269-3",
+            "hit_rate": 0.525,
+            "units": 1.0,
+            "roi": 0.002,
+            "z": 0.04,
+            "roi_by_period": {
+              "2024": 0.043,
+              "2025": -0.024,
+              "2026": -0.016
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 218,
+            "record": "116-102-0",
+            "hit_rate": 0.532,
+            "units": 3.45,
+            "roi": 0.016,
+            "z": 0.25,
+            "roi_by_period": {
+              "2024": 0.045,
+              "2025": 0.028,
+              "2026": -0.013
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 216,
+            "record": "103-111-2",
+            "hit_rate": 0.481,
+            "units": -17.36,
+            "roi": -0.08,
+            "z": -1.24,
+            "roi_by_period": {
+              "2024": -0.087,
+              "2025": -0.155,
+              "2026": -0.009
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 135,
+            "record": "78-56-1",
+            "hit_rate": 0.582,
+            "units": 14.91,
+            "roi": 0.11,
+            "z": 1.36,
+            "roi_by_period": {
+              "2024": 0.161,
+              "2025": 0.134,
+              "2026": -0.044
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 142,
+            "record": "72-70-0",
+            "hit_rate": 0.507,
+            "units": -4.55,
+            "roi": -0.032,
+            "z": -0.4,
+            "roi_by_period": {
+              "2024": 0.123,
+              "2025": -0.064,
+              "2026": -0.189
+            }
+          },
+          "cover_prob_avg_flagged": 0.662,
+          "clv": {
+            "moved_toward_model": 0.622,
+            "lines_moved": 508,
+            "avg_pts_toward_model": 1.03
+          }
+        }
+      },
+      "late_by_season": {
+        "2024": {
+          "group": "late_model: Bet Card (top 10/wk)",
+          "n": 57,
+          "record": "27-30-0",
+          "hit_rate": 0.474,
+          "units": -5.45,
+          "roi": -0.096,
+          "z": -0.75,
+          "roi_by_period": {
+            "2024": -0.096
+          }
+        },
+        "2025": {
+          "group": "late_model: Bet Card (top 10/wk)",
+          "n": 57,
+          "record": "24-33-0",
+          "hit_rate": 0.421,
+          "units": -11.18,
+          "roi": -0.196,
+          "z": -1.56,
+          "roi_by_period": {
+            "2025": -0.196
+          }
+        },
+        "2026": {
+          "group": "late_model: Bet Card (top 10/wk)",
+          "n": 40,
+          "record": "21-17-2",
+          "hit_rate": 0.553,
+          "units": 2.09,
+          "roi": 0.052,
+          "z": 0.35,
+          "roi_by_period": {
+            "2026": 0.052
+          }
+        }
+      },
+      "weeks_before_late": {
+        "games": 1118,
+        "mae": 14.54,
+        "closing": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 1118,
+            "record": "533-559-26",
+            "hit_rate": 0.488,
+            "units": -74.45,
+            "roi": -0.067,
+            "z": -2.36,
+            "roi_by_period": {
+              "2024": -0.057,
+              "2025": -0.065,
+              "2026": -0.078
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 935,
+            "record": "438-475-22",
+            "hit_rate": 0.48,
+            "units": -76.82,
+            "roi": -0.082,
+            "z": -2.66,
+            "roi_by_period": {
+              "2024": -0.09,
+              "2025": -0.069,
+              "2026": -0.087
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 260,
+            "record": "131-123-6",
+            "hit_rate": 0.516,
+            "units": -3.91,
+            "roi": -0.015,
+            "z": -0.26,
+            "roi_by_period": {
+              "2024": -0.081,
+              "2025": 0.118,
+              "2026": -0.084
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 351,
+            "record": "150-191-10",
+            "hit_rate": 0.44,
+            "units": -54.64,
+            "roi": -0.156,
+            "z": -3.12,
+            "roi_by_period": {
+              "2024": -0.239,
+              "2025": -0.107,
+              "2026": -0.115
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 324,
+            "record": "157-161-6",
+            "hit_rate": 0.494,
+            "units": -18.27,
+            "roi": -0.056,
+            "z": -1.07,
+            "roi_by_period": {
+              "2024": 0.063,
+              "2025": -0.186,
+              "2026": -0.062
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 233,
+            "record": "107-120-6",
+            "hit_rate": 0.471,
+            "units": -22.73,
+            "roi": -0.098,
+            "z": -1.58,
+            "roi_by_period": {
+              "2024": 0.098,
+              "2025": -0.292,
+              "2026": -0.099
+            }
+          },
+          "cover_prob_avg_flagged": 0.694
+        },
+        "opening": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 1042,
+            "record": "515-508-19",
+            "hit_rate": 0.503,
+            "units": -39.82,
+            "roi": -0.038,
+            "z": -1.3,
+            "roi_by_period": {
+              "2024": -0.056,
+              "2025": -0.056,
+              "2026": -0.006
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 871,
+            "record": "442-416-13",
+            "hit_rate": 0.515,
+            "units": -14.18,
+            "roi": -0.016,
+            "z": -0.51,
+            "roi_by_period": {
+              "2024": -0.031,
+              "2025": -0.011,
+              "2026": -0.007
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 229,
+            "record": "119-107-3",
+            "hit_rate": 0.527,
+            "units": 1.18,
+            "roi": 0.005,
+            "z": 0.08,
+            "roi_by_period": {
+              "2024": 0.016,
+              "2025": 0.087,
+              "2026": -0.065
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 294,
+            "record": "140-149-5",
+            "hit_rate": 0.484,
+            "units": -21.73,
+            "roi": -0.074,
+            "z": -1.34,
+            "roi_by_period": {
+              "2024": -0.237,
+              "2025": 0.125,
+              "2026": -0.095
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 348,
+            "record": "183-160-5",
+            "hit_rate": 0.534,
+            "units": 6.36,
+            "roi": 0.018,
+            "z": 0.36,
+            "roi_by_period": {
+              "2024": 0.122,
+              "2025": -0.193,
+              "2026": 0.108
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 225,
+            "record": "108-113-4",
+            "hit_rate": 0.489,
+            "units": -14.82,
+            "roi": -0.066,
+            "z": -1.04,
+            "roi_by_period": {
+              "2024": 0.079,
+              "2025": -0.28,
+              "2026": 0.009
+            }
+          },
+          "cover_prob_avg_flagged": 0.7,
+          "clv": {
+            "moved_toward_model": 0.623,
+            "lines_moved": 733,
+            "avg_pts_toward_model": 0.9
+          }
+        }
+      },
+      "disagree_games": {
+        "games": 308,
+        "mae": 14.29,
+        "closing": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 308,
+            "record": "149-154-5",
+            "hit_rate": 0.492,
+            "units": -18.55,
+            "roi": -0.06,
+            "z": -1.11,
+            "roi_by_period": {
+              "2024": -0.083,
+              "2025": -0.113,
+              "2026": 0.034
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 239,
+            "record": "113-121-5",
+            "hit_rate": 0.483,
+            "units": -18.27,
+            "roi": -0.076,
+            "z": -1.25,
+            "roi_by_period": {
+              "2024": -0.138,
+              "2025": -0.162,
+              "2026": 0.123
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 83,
+            "record": "42-41-0",
+            "hit_rate": 0.506,
+            "units": -2.82,
+            "roi": -0.034,
+            "z": -0.32,
+            "roi_by_period": {
+              "2024": 0.036,
+              "2025": -0.16,
+              "2026": -0.004
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 87,
+            "record": "41-42-4",
+            "hit_rate": 0.494,
+            "units": -4.73,
+            "roi": -0.054,
+            "z": -0.54,
+            "roi_by_period": {
+              "2024": -0.29,
+              "2025": -0.077,
+              "2026": 0.219
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 69,
+            "record": "30-38-1",
+            "hit_rate": 0.441,
+            "units": -10.73,
+            "roi": -0.155,
+            "z": -1.36,
+            "roi_by_period": {
+              "2024": -0.174,
+              "2025": -0.273,
+              "2026": 0.132
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 139,
+            "record": "67-68-4",
+            "hit_rate": 0.496,
+            "units": -7.09,
+            "roi": -0.051,
+            "z": -0.64,
+            "roi_by_period": {
+              "2024": -0.165,
+              "2025": -0.137,
+              "2026": 0.195
+            }
+          },
+          "cover_prob_avg_flagged": 0.671
+        },
+        "opening": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 299,
+            "record": "156-141-2",
+            "hit_rate": 0.525,
+            "units": 0.82,
+            "roi": 0.003,
+            "z": 0.05,
+            "roi_by_period": {
+              "2024": -0.037,
+              "2025": 0.028,
+              "2026": 0.033
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 238,
+            "record": "127-109-2",
+            "hit_rate": 0.538,
+            "units": 6.45,
+            "roi": 0.027,
+            "z": 0.44,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.009,
+              "2026": 0.151
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 76,
+            "record": "46-30-0",
+            "hit_rate": 0.605,
+            "units": 11.82,
+            "roi": 0.156,
+            "z": 1.44,
+            "roi_by_period": {
+              "2024": 0.069,
+              "2025": 0.145,
+              "2026": 0.273
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 89,
+            "record": "38-49-2",
+            "hit_rate": 0.437,
+            "units": -14.45,
+            "roi": -0.162,
+            "z": -1.63,
+            "roi_by_period": {
+              "2024": -0.262,
+              "2025": -0.292,
+              "2026": 0.047
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 73,
+            "record": "43-30-0",
+            "hit_rate": 0.589,
+            "units": 9.09,
+            "roi": 0.125,
+            "z": 1.12,
+            "roi_by_period": {
+              "2024": 0.077,
+              "2025": 0.167,
+              "2026": 0.193
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 132,
+            "record": "70-61-1",
+            "hit_rate": 0.534,
+            "units": 2.64,
+            "roi": 0.02,
+            "z": 0.24,
+            "roi_by_period": {
+              "2024": 0.018,
+              "2025": -0.004,
+              "2026": 0.05
+            }
+          },
+          "cover_prob_avg_flagged": 0.677,
+          "clv": {
+            "moved_toward_model": 0.642,
+            "lines_moved": 212,
+            "avg_pts_toward_model": 1.34
+          }
+        }
+      },
+      "title_week_neutral": {
+        "games": 16,
+        "mae": 15.4,
+        "closing": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 16,
+            "record": "7-9-0",
+            "hit_rate": 0.438,
+            "units": -2.64,
+            "roi": -0.165,
+            "z": -0.67,
+            "roi_by_period": {
+              "2024": -0.182,
+              "2025": -0.152
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 14,
+            "record": "6-8-0",
+            "hit_rate": 0.429,
+            "units": -2.55,
+            "roi": -0.182,
+            "z": -0.69,
+            "roi_by_period": {
+              "2024": -0.364,
+              "2025": -0.045
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 5,
+            "record": "2-3-0",
+            "hit_rate": 0.4,
+            "units": -1.18,
+            "roi": -0.236,
+            "z": -0.51,
+            "roi_by_period": {
+              "2024": -1.0,
+              "2025": 0.273
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 6,
+            "record": "2-4-0",
+            "hit_rate": 0.333,
+            "units": -2.18,
+            "roi": -0.364,
+            "z": -0.9,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": -0.523
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 3,
+            "record": "2-1-0",
+            "hit_rate": 0.667,
+            "units": 0.82,
+            "roi": 0.273,
+            "z": 0.43,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.909
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 14,
+            "record": "6-8-0",
+            "hit_rate": 0.429,
+            "units": -2.55,
+            "roi": -0.182,
+            "z": -0.69,
+            "roi_by_period": {
+              "2024": -0.364,
+              "2025": -0.045
+            }
+          },
+          "cover_prob_avg_flagged": 0.668
+        },
+        "opening": {
+          "every_game": {
+            "group": "late_model: every game, model side",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "flagged": {
+            "group": "late_model: flagged 1.9+",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "edge_1.9_5": {
+            "group": "late_model: edge 1.9-5",
+            "n": 2,
+            "record": "2-0-0",
+            "hit_rate": 1.0,
+            "units": 1.82,
+            "roi": 0.909,
+            "z": 0.0,
+            "roi_by_period": {
+              "2025": 0.909
+            }
+          },
+          "edge_5_10": {
+            "group": "late_model: edge 5-10",
+            "n": 1,
+            "record": "0-1-0",
+            "hit_rate": 0.0,
+            "units": -1.0,
+            "roi": -1.0,
+            "z": 0.0,
+            "roi_by_period": {
+              "2025": -1.0
+            }
+          },
+          "edge_10_plus": {
+            "group": "late_model: edge 10+",
+            "n": 2,
+            "record": "1-1-0",
+            "hit_rate": 0.5,
+            "units": -0.09,
+            "roi": -0.045,
+            "z": -0.05,
+            "roi_by_period": {
+              "2024": -0.045
+            }
+          },
+          "bet_card": {
+            "group": "late_model: Bet Card (top 10/wk)",
+            "n": 5,
+            "record": "3-2-0",
+            "hit_rate": 0.6,
+            "units": 0.73,
+            "roi": 0.145,
+            "z": 0.31,
+            "roi_by_period": {
+              "2024": -0.045,
+              "2025": 0.273
+            }
+          },
+          "cover_prob_avg_flagged": 0.667,
+          "clv": {
+            "moved_toward_model": 0.667,
+            "lines_moved": 3,
+            "avg_pts_toward_model": 0.6
+          }
+        }
+      }
+    }
+  },
+  "method": "walk-forward: each season graded by models trained only on earlier seasons; -110 pricing; flagged = model side 1.9+ pts off the line; same games for every version"
+}
