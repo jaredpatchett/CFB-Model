@@ -1,0 +1,82 @@
+name: Contrarian lab (do fade-the-public angles add edge?)
+
+# Tests public-bias angles (fade hot ATS teams, back cold ones, brand-name
+# tax, letdown, look-ahead, totals unders) on every game 2022-26 at the open
+# and close, crosses them with the walk-forward Bet Card, and reports Bet Card
+# CLV. Does NOT touch the live model, the dashboard or the Bet Card. Saves
+# docs/data/contrarian_lab.json and docs/data/contrarian_lab_detail.csv.
+# Runs on demand, or when this file changes on main.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/contrarian_lab.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CFBD_API_KEY: ${{ secrets.CFBDATA_API_KEY }}
+      ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+      ODDSPAPI_API_KEY: ${{ secrets.PRIZEPICKS_API }}
+      YEARS: "2022 2023 2024 2025"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Restore only -- this run never saves a cache.
+      - name: Restore cached historical CFBD data
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: cfbd-raw-${{ env.YEARS }}-${{ github.run_id }}
+          restore-keys: |
+            cfbd-raw-${{ env.YEARS }}-
+            cfbd-raw-
+
+      - name: Fetch historical data (2022-2025, cached)
+        run: python scripts/fetch_historical_data.py --years ${{ env.YEARS }}
+
+      - name: Fetch 2026 so far (best effort)
+        run: |
+          rm -f data/raw/*_2026.csv
+          python scripts/fetch_historical_data.py --years 2026 || echo "::warning::2026 fetch failed -- grading 2024-2025 only"
+
+      - name: Build features
+        run: |
+          Y="${{ env.YEARS }}"
+          if [ -f data/raw/games_2026.csv ] && [ -f data/raw/lines_2026.csv ]; then Y="$Y 2026"; fi
+          echo "Building features for: $Y"
+          python scripts/build_features.py --years $Y
+          echo "LAB_YEARS=$Y" >> "$GITHUB_ENV"
+
+      - name: Run the contrarian lab
+        run: python scripts/contrarian_lab.py --years $LAB_YEARS 2>&1 | tee docs/data/contrarian_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/contrarian_lab.json docs/data/contrarian_lab_detail.csv docs/data/contrarian_lab_log.txt
+          git diff --cached --quiet && echo "No changes to commit" && exit 0
+          git commit -m "Contrarian lab results [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            if git merge -X ours --no-edit origin/main -m "Merge origin/main [skip ci]" && git push origin main; then
+              echo "Pushed on attempt $i"; break
+            fi
+            [ "$i" -eq 5 ] && echo "::error::Could not push results" && exit 1
+            sleep $((RANDOM % 10 + 5))
+          done
