@@ -72,6 +72,7 @@ def grade(cover):
 
 def rec(r):
     r = pd.Series(r)
+    r = r[r.isin(["W", "L", "P"])]  # drop games with no line at that point (e.g. no opener)
     if len(r) == 0:
         return {"n": 0}
     w, l, p = int((r == "W").sum()), int((r == "L").sum()), int((r == "P").sum())
@@ -89,8 +90,8 @@ def block(g):
 
 def survives(b):
     o, c = b["at_open"], b["at_close"]
-    seas = [v.get("roi", -1) for v in b["by_season_open"].values() if v.get("n", 0) >= 10]
-    return bool(o.get("n", 0) >= 75 and o.get("roi", -1) > 0 and c.get("roi", -1) > 0
+    seas = [v.get("roi", -1) for v in b["by_season_close"].values() if v.get("n", 0) >= 10]
+    return bool(c.get("n", 0) >= 75 and o.get("roi", -1) > 0 and c.get("roi", -1) > 0
                 and len(seas) >= 2 and sum(r > 0 for r in seas) >= max(2, len(seas) - 1))
 
 
@@ -350,7 +351,7 @@ def main(years):
         o, c = b["at_open"], b["at_close"]
         print(f"  {k:18s} n={o.get('n', 0):5d} open {o.get('record', '-'):>11s} {o.get('roi', 0):+6.1f}% | "
               f"close {c.get('record', '-'):>11s} {c.get('roi', 0):+6.1f}%  "
-              f"seasons(open) {[v.get('roi') for v in b['by_season_open'].values()]} {'SURVIVES' if b.get('survives') else ''}")
+              f"seasons(close) {[(k, v.get('roi')) for k, v in b['by_season_close'].items()]} {'SURVIVES' if b.get('survives') else ''}")
     print("\n== Spread angles (all games) ==")
     for k, b in res["spread_angles"].items():
         line(k, b)

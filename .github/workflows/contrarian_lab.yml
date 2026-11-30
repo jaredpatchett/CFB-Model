@@ -5,7 +5,7 @@ name: Contrarian lab (do fade-the-public angles add edge?)
 # and close, crosses them with the walk-forward Bet Card, and reports Bet Card
 # CLV. Does NOT touch the live model, the dashboard or the Bet Card. Saves
 # docs/data/contrarian_lab.json and docs/data/contrarian_lab_detail.csv.
-# Runs on demand, or when this file changes on main.
+# Runs on demand, or when this file changes on main. (rerun 2)
 
 on:
   workflow_dispatch:
