@@ -1,0 +1,44 @@
+Games with lines: 7363 ([np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)])
+AP polls loaded: 76 weeks
+  Bet Card 2024: 622 games scored
+  Bet Card 2025: 624 games scored
+  Bet Card 2026: 628 games scored
+
+== Spread angles (all games) ==
+  fade_hot           n= 1962 open  504-531-10   -3.7% | close  982-951-29   -3.0%  seasons(open) [-0.3, -3.6, -8.6, -2.6, -3.7] 
+  back_cold          n= 1974 open  513-531-13   -3.3% | close  961-983-30   -5.5%  seasons(open) [0.7, -4.1, -6.4, 0.4, -6.8] 
+  brand_tax          n= 1000 open  366-376-10   -4.3% | close  486-498-16   -5.6%  seasons(open) [0.4, -18.3, -0.1, 2.0, -5.4] 
+    primetime        n=  397 open   138-151-2   -6.4% | close   190-204-3   -7.9%  seasons(open) [-0.1, -29.9, 3.9, -8.2, -0.7] 
+    not primetime    n=  603 open   228-225-8   -2.9% | close  296-294-13   -4.1%  seasons(open) [0.8, -11.6, -3.1, 7.9, -8.3] 
+  letdown            n=  600 open   159-143-2   +0.3% | close  292-297-11   -5.3%  seasons(open) [0.0, -5.0, -0.7, -4.8, 10.9] 
+  lookahead          n=  590 open   223-209-6   -1.1% | close   301-282-7   -1.4%  seasons(open) [-0.2, 1.5, -0.8, -5.6, -0.5] 
+
+== Totals angles ==
+  under_primetime    n= 2363 open   481-436-6   +0.1% | close 1219-1130-14   -0.9%  seasons(open) [1.0, -2.4, 3.8, 3.1, -4.9] 
+  under_high         n=  287 open   155-131-1   +3.5% | close   157-129-1   +4.8%  seasons(open) [9.1, 31.2, 15.5, -8.1, -11.6] 
+  under_ranked       n=  220 open       39-22   +6.1% | close    120-99-1   +4.6%  seasons(open) [0.0, 3.3, 8.5, 7.2, 13.4] SURVIVES
+
+== Bet Card x angles ==
+  all                n=  344 open   189-147-8   +7.2% | close   174-163-7   -1.4%  seasons(open) [17.7, -4.4, 8.5] 
+  agree              n=   69 open     41-27-1  +14.9% | close     39-27-3  +12.3%  seasons(open) [46.0, -1.4, 14.5] 
+  against            n=  126 open     64-57-5   +0.9% | close     57-66-3  -11.3%  seasons(open) [18.8, -11.0, -6.7] 
+  none               n=  116 open     65-49-2   +8.7% | close     62-53-1   +2.9%  seasons(open) [10.7, -4.5, 17.0] 
+  mixed              n=   33 open       19-14   +9.9% | close       16-17   -7.4%  seasons(open) [-4.5, 14.5, 17.5] 
+  fade_hot agree     n=   32 open     19-12-1  +16.5% | close       21-11  +25.3%  seasons(open) [-18.2, 13.2, 36.4] 
+  fade_hot against   n=   73 open     44-27-2  +17.8% | close     39-32-2   +4.7%  seasons(open) [24.8, -4.3, 31.4] 
+  back_cold agree    n=   35 open     20-14-1  +11.9% | close     18-15-2   +3.9%  seasons(open) [59.1, -4.1, -20.5] 
+  back_cold against  n=   65 open     34-28-3   +4.5% | close     28-36-1  -16.2%  seasons(open) [17.5, -9.1, 1.0] 
+  brand_tax agree    n=   40 open       25-15  +19.3% | close     20-19-1   -2.0%  seasons(open) [6.1, 5.0, 56.2] 
+  brand_tax against  n=   38 open     24-13-1  +23.2% | close       21-17   +5.5%  seasons(open) [69.7, 37.5, -26.6] 
+  letdown agree      n=   10 open         7-3  +33.6% | close         7-3  +33.6%  seasons(open) [27.3, 43.2, 27.3] 
+  letdown against    n=    8 open         3-5  -28.4% | close         4-4   -4.5%  seasons(open) [-100.0, 27.3, -36.4] 
+  lookahead agree    n=   14 open         8-6   +9.1% | close         8-6   +9.1%  seasons(open) [9.1, 27.3, -4.5] 
+  lookahead against  n=   24 open       10-14  -20.5% | close      8-15-1  -32.2%  seasons(open) [9.1, -42.7, -18.2] 
+
+== CLV (Bet Card, open->close) ==
+{"n": 344, "avg_clv_pts": 1.59, "pct_beat_close": 58.7, "pct_same": 13.4, "pct_worse": 27.9} {"2024": {"n": 116, "avg_clv_pts": 1.35, "pct_beat_close": 53.4, "pct_same": 14.7, "pct_worse": 31.9}, "2025": {"n": 117, "avg_clv_pts": 1.98, "pct_beat_close": 65.0, "pct_same": 11.1, "pct_worse": 23.9}, "2026": {"n": 111, "avg_clv_pts": 1.42, "pct_beat_close": 57.7, "pct_same": 14.4, "pct_worse": 27.9}}
+  beat_close         n=  202 open    119-77-6  +15.4% | close    100-98-4   -3.5%  seasons(open) [37.1, -5.7, 19.6] 
+  same               n=   46 open     23-22-1   -2.4% | close     23-22-1   -2.4%  seasons(open) [1.1, 10.5, -16.5] 
+  worse              n=   96 open     47-48-1   -5.5% | close     51-43-2   +3.5%  seasons(open) [-7.1, -7.8, -1.5] 
+
+Saved docs/data/contrarian_lab.json in 6s

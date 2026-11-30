@@ -1,0 +1,345 @@
+id,season,week,homeTeam,awayTeam,pick_home,market_spread_open_home,market_spread_home,margin,edge_open,r_open,r_close,clv,angles_agree,angles_against,tag
+401636867,2024,3,Texas State,Arizona State,True,2.0,2.0,-3.0,25.711,L,L,0.0,,fade_hot,against
+401636863,2024,3,Kansas,UNLV,False,-10.5,-7.0,-3.0,-17.569,W,W,3.5,,fade_hot,against
+401628350,2024,3,Wisconsin,Alabama,False,9.0,15.5,-32.0,-12.305,W,W,6.5,,"brand_tax,lookahead",against
+401628358,2024,3,Oklahoma,Tulane,False,-13.5,-13.5,15.0,-8.918,L,L,0.0,"brand_tax,lookahead",back_cold,mixed
+401635548,2024,3,Old Dominion,Virginia Tech,True,14.0,14.0,-20.0,10.665,L,L,0.0,,,none
+401629030,2024,3,Duke,UConn,False,-17.0,-17.0,5.0,-7.158,W,W,0.0,,fade_hot,against
+401636866,2024,3,TCU,UCF,False,-3.0,-1.5,-1.0,-8.677,W,W,1.5,,,none
+401628356,2024,3,Mississippi State,Toledo,False,-12.5,-13.0,-24.0,-13.01,W,W,-0.5,,,none
+401636862,2024,3,Houston,Rice,False,-5.0,-5.0,26.0,-22.001,L,L,0.0,,,none
+401641033,2024,3,Fresno State,New Mexico State,False,-19.5,-20.0,48.0,-19.687,L,L,-0.5,,fade_hot,against
+401643790,2024,4,App State,South Alabama,False,-8.0,-8.0,-34.0,-20.719,W,W,0.0,,"fade_hot,lookahead",against
+401635552,2024,4,Clemson,NC State,True,-7.5,-17.0,24.0,6.4,W,W,9.5,,"brand_tax,fade_hot",against
+401628494,2024,4,Virginia Tech,Rutgers,False,-4.5,-3.0,-3.0,-10.891,W,W,1.5,lookahead,,agree
+401628489,2024,4,Michigan,USC,True,-9.0,4.0,3.0,9.379,L,W,-13.0,"brand_tax,fade_hot",,agree
+401628369,2024,4,Oklahoma,Tennessee,False,-3.0,6.0,-10.0,-11.172,W,W,9.0,,"brand_tax,fade_hot",against
+401628496,2024,5,Indiana,Maryland,True,-6.5,-7.5,14.0,10.423,W,W,1.0,,,none
+401629032,2024,5,UConn,Buffalo,True,-3.0,-6.0,44.0,8.893,W,W,3.0,letdown,,agree
+401635659,2024,5,Wake Forest,Louisiana,False,-3.0,-3.0,-3.0,-9.052,W,W,0.0,,,none
+401636885,2024,5,UCF,Colorado,False,-11.0,-12.5,-27.0,-9.151,W,W,-1.5,,,none
+401645334,2024,5,East Carolina,UTSA,False,-3.0,-2.0,10.0,-8.317,L,L,1.0,,,none
+401643796,2024,5,Troy,UL Monroe,True,-10.5,-6.0,-4.0,11.141,L,L,-4.5,,,none
+401628374,2024,5,Alabama,Georgia,True,4.5,2.0,7.0,15.395,W,W,2.5,brand_tax,"back_cold,fade_hot",mixed
+401641035,2024,5,New Mexico State,New Mexico,True,3.0,9.5,-10.0,10.931,L,L,-6.5,,,none
+401643719,2024,5,Boise State,Washington State,True,-6.0,-6.5,21.0,8.721,W,W,0.5,,,none
+401636886,2024,5,Utah,Arizona,False,-9.5,-7.5,-13.0,-9.287,W,W,2.0,"back_cold,brand_tax",,agree
+401643797,2024,6,Troy,Texas State,True,13.5,14.5,-21.0,19.391,L,L,-1.0,,,none
+401636891,2024,6,TCU,Houston,True,-17.0,-16.5,-11.0,12.164,L,L,-0.5,,,none
+401628383,2024,6,Texas A&M,Missouri,False,-4.0,-3.0,31.0,-7.942,L,L,1.0,"back_cold,brand_tax",,agree
+401643722,2024,6,Air Force,Navy,True,7.0,10.0,-27.0,9.652,L,L,-3.0,"back_cold,fade_hot",,agree
+401643724,2024,6,Oregon State,Colorado State,True,-14.0,-10.0,8.0,10.166,L,L,-4.0,,fade_hot,against
+401635569,2024,6,Florida State,Clemson,False,-4.0,16.5,-16.0,-13.295,W,L,20.5,,"back_cold,brand_tax",against
+401643801,2024,6,UL Monroe,James Madison,False,13.5,16.5,2.0,-13.387,L,L,3.0,,fade_hot,against
+401643800,2024,6,Arkansas State,South Alabama,False,4.5,2.5,2.0,-14.925,L,L,-2.0,,back_cold,against
+401628380,2024,6,Florida,UCF,True,1.0,1.0,11.0,18.322,W,W,0.0,,"back_cold,lookahead",against
+401643725,2024,6,San Diego State,Hawai'i,False,-4.0,-1.5,3.0,-14.168,W,L,2.5,,fade_hot,against
+401640982,2024,7,Liberty,Florida International,True,-19.5,-15.5,7.0,8.387,L,L,-4.0,,,none
+401643803,2024,7,James Madison,Coastal Carolina,True,-9.5,-7.0,32.0,12.819,W,W,-2.5,back_cold,,agree
+401643733,2024,7,Utah State,UNLV,True,18.5,19.0,-16.0,8.635,W,W,-0.5,,,none
+401635575,2024,7,Pittsburgh,California,True,-2.5,-3.5,2.0,8.628,L,L,1.0,,,none
+401645341,2024,7,South Florida,Memphis,False,5.0,10.0,-18.0,-9.183,W,W,5.0,,back_cold,against
+401636895,2024,7,UCF,Cincinnati,False,-7.5,-2.0,-6.0,-12.204,W,W,5.5,lookahead,,agree
+401635578,2024,7,Virginia,Louisville,False,8.0,7.0,-4.0,-7.24,L,L,-1.0,,,none
+401643807,2024,7,UL Monroe,Southern Miss,False,-4.5,-4.5,17.0,-8.78,L,L,0.0,"fade_hot,letdown",,agree
+401645344,2024,7,Rice,UTSA,True,3.5,3.5,2.0,9.59,W,W,0.0,,,none
+401628514,2024,7,UCLA,Minnesota,False,4.5,3.5,-4.0,-8.066,L,W,-1.0,,letdown,against
+401641010,2024,8,New Mexico State,Louisiana Tech,True,11.5,12.5,3.0,19.132,W,W,-1.0,"back_cold,fade_hot",,agree
+401634768,2024,8,Virginia Tech,Boston College,True,-7.0,-8.5,21.0,12.876,W,W,1.5,,fade_hot,against
+401629034,2024,8,UConn,Wake Forest,True,3.5,2.5,-3.0,12.351,W,L,1.0,,back_cold,against
+401644750,2024,8,Eastern Michigan,Central Michigan,True,-1.5,-3.5,4.0,10.968,W,W,2.0,back_cold,,agree
+401636902,2024,8,Texas Tech,Baylor,True,-7.5,-4.5,-24.0,11.204,L,L,-3.0,,,none
+401643812,2024,8,Georgia Southern,James Madison,False,6.5,9.5,14.0,-14.27,L,L,3.0,,fade_hot,against
+401645349,2024,8,Memphis,North Texas,False,-12.5,-10.5,8.0,-14.337,W,W,2.0,,,none
+401635590,2024,8,Stanford,SMU,False,14.0,16.5,-30.0,-13.5,W,W,2.5,,back_cold,against
+401643734,2024,8,Air Force,Colorado State,True,8.0,6.0,-8.0,14.562,P,L,2.0,,,none
+401636903,2024,8,Utah,TCU,False,-7.5,-3.0,-6.0,-17.261,W,W,4.5,,,none
+401635597,2024,9,Virginia Tech,Georgia Tech,False,-7.5,-11.0,15.0,-7.597,L,L,-3.5,,lookahead,against
+401628526,2024,9,Indiana,Washington,True,-7.0,-5.5,14.0,7.251,W,W,-1.5,,"back_cold,fade_hot",against
+401645353,2024,9,Memphis,Charlotte,True,-19.5,-17.0,5.0,11.697,L,L,-2.5,,back_cold,against
+401628983,2024,9,Navy,Notre Dame,True,17.0,11.5,-37.0,15.445,L,L,5.5,brand_tax,fade_hot,mixed
+401628528,2024,9,Minnesota,Maryland,True,-3.0,-6.0,25.0,12.437,W,W,3.0,lookahead,,agree
+401643741,2024,9,Colorado State,New Mexico,False,-7.0,-4.0,11.0,-10.949,L,L,3.0,,,none
+401643819,2024,9,South Alabama,UL Monroe,True,-8.5,-7.0,29.0,15.231,W,W,-1.5,,,none
+401643818,2024,9,Arkansas State,Troy,False,-8.5,-8.5,3.0,-8.247,W,W,0.0,,,none
+401636905,2024,9,Arizona,West Virginia,False,-1.0,-5.5,-5.0,-14.449,W,W,-4.5,,,none
+401643742,2024,9,Fresno State,San José State,False,-7.0,-6.5,23.0,-11.824,L,L,0.5,,,none
+401643820,2024,10,Texas State,Louisiana,False,-4.0,-4.0,-6.0,-9.161,W,W,0.0,,back_cold,against
+401645356,2024,10,Charlotte,Tulane,False,15.5,14.5,-31.0,-7.661,W,W,-1.0,,,none
+401635604,2024,10,Syracuse,Virginia Tech,False,1.0,3.5,7.0,-10.012,L,L,2.5,,back_cold,against
+401635602,2024,10,Florida State,North Carolina,True,2.5,2.5,-24.0,9.7,L,L,0.0,fade_hot,lookahead,mixed
+401636915,2024,10,Oklahoma State,Arizona State,True,-1.5,5.0,-21.0,7.682,L,L,-6.5,,,none
+401628534,2024,10,Michigan State,Indiana,False,7.0,7.5,-37.0,-8.023,W,W,0.5,,,none
+401645360,2024,10,Rice,Navy,True,14.5,12.5,14.0,18.807,W,W,2.0,,back_cold,against
+401643824,2024,10,Troy,Coastal Carolina,True,5.0,4.0,14.0,12.124,W,W,1.0,,,none
+401643823,2024,10,South Alabama,Georgia Southern,True,-5.5,-5.5,-4.0,15.715,L,L,0.0,,"back_cold,fade_hot",against
+401643748,2024,10,Nevada,Colorado State,False,1.0,2.0,-17.0,-15.82,W,W,1.0,lookahead,back_cold,mixed
+401645363,2024,11,South Florida,Navy,True,4.5,4.5,-21.0,12.025,L,L,0.0,,"back_cold,fade_hot",against
+401636918,2024,11,Cincinnati,West Virginia,False,-3.5,-5.5,-7.0,-7.171,W,W,-2.0,,,none
+401635609,2024,11,Georgia Tech,Miami,True,13.0,9.5,5.0,8.455,W,W,3.5,brand_tax,,agree
+401643829,2024,11,Southern Miss,Marshall,True,13.0,13.5,-34.0,8.361,L,L,-0.5,,,none
+401628414,2024,11,Ole Miss,Georgia,True,7.0,2.5,18.0,15.002,W,W,4.5,brand_tax,fade_hot,mixed
+401635607,2024,11,Virginia Tech,Clemson,False,4.5,5.5,-10.0,-7.163,W,W,1.0,back_cold,brand_tax,mixed
+401643827,2024,11,Louisiana,Arkansas State,True,-13.0,-14.0,36.0,9.862,W,W,1.0,,,none
+401641036,2024,11,New Mexico State,Western Kentucky,True,19.5,18.0,-13.0,14.522,W,W,1.5,back_cold,lookahead,mixed
+401628984,2024,11,Notre Dame,Florida State,True,-3.5,-25.5,49.0,13.435,W,W,22.0,,"back_cold,brand_tax,fade_hot",against
+401636922,2024,11,Utah,BYU,False,-16.5,3.0,-1.0,-13.584,W,L,19.5,,"brand_tax,fade_hot",against
+401644767,2024,12,Ohio,Eastern Michigan,True,-9.0,-10.5,25.0,9.72,W,W,1.5,,fade_hot,against
+401645365,2024,12,Tulsa,East Carolina,True,11.0,16.0,-7.0,11.57,W,W,-5.0,"back_cold,fade_hot",,agree
+401628553,2024,12,Washington,UCLA,False,-8.0,-4.5,12.0,-14.462,L,L,3.5,lookahead,back_cold,mixed
+401636923,2024,12,Arizona,Houston,True,-2.0,-1.0,24.0,19.611,W,W,-1.0,"back_cold,fade_hot,letdown",,agree
+401628419,2024,12,Arkansas,Texas,True,16.5,13.0,-10.0,13.987,W,W,3.5,"back_cold,brand_tax",,agree
+401636925,2024,12,Colorado,Utah,True,8.0,-13.5,25.0,21.599,W,W,21.5,,,none
+401628547,2024,12,Illinois,Michigan State,True,-3.5,-2.0,22.0,13.378,W,W,-1.5,,back_cold,against
+401643831,2024,12,Georgia State,Arkansas State,False,0.0,-2.5,-7.0,-10.244,W,W,-2.5,,,none
+401635583,2024,12,North Carolina,Wake Forest,True,-10.0,-10.5,7.0,10.124,L,L,0.5,lookahead,fade_hot,mixed
+401636926,2024,12,Iowa State,Cincinnati,True,-7.5,-7.0,17.0,15.776,W,W,-0.5,,,none
+401645374,2024,13,UTSA,Temple,True,-15.5,-16.5,24.0,10.761,W,W,1.0,,fade_hot,against
+401628429,2024,13,Florida,Ole Miss,False,6.5,13.0,7.0,-11.351,L,L,6.5,,brand_tax,against
+401628555,2024,13,Ohio State,Indiana,True,-11.5,-10.5,23.0,9.004,W,W,-1.0,,brand_tax,against
+401643836,2024,13,App State,James Madison,False,7.0,7.5,14.0,-17.706,L,L,0.5,,back_cold,against
+401645371,2024,13,Florida Atlantic,Charlotte,True,0.0,3.0,-12.0,10.653,L,L,-3.0,,back_cold,against
+401643839,2024,13,Arkansas State,UL Monroe,True,-4.0,-3.0,7.0,9.346,W,W,-1.0,,,none
+401643766,2024,13,Utah State,San Diego State,True,-4.5,-5.0,21.0,10.603,W,W,0.5,,fade_hot,against
+401628432,2024,13,Mississippi State,Missouri,True,6.5,9.5,-19.0,9.099,L,L,-3.0,,lookahead,against
+401628572,2024,13,Oregon State,Washington State,True,12.5,11.0,3.0,11.188,W,W,1.5,back_cold,,agree
+401636936,2024,13,Utah,Iowa State,False,-9.0,6.5,-3.0,-23.825,W,L,15.5,,,none
+401643770,2024,14,Colorado State,Utah State,False,-7.0,-5.0,5.0,-13.267,W,P,2.0,,fade_hot,against
+401636939,2024,14,UCF,Utah,True,-4.5,-10.0,-14.0,16.129,L,L,5.5,,,none
+401635622,2024,14,Wake Forest,Duke,False,3.0,3.5,-6.0,-11.349,W,W,0.5,,,none
+401628563,2024,14,Northwestern,Illinois,False,9.0,9.0,-10.0,-11.163,W,W,0.0,,back_cold,against
+401643849,2024,14,Troy,Southern Miss,True,-15.5,-17.5,32.0,11.345,W,W,2.0,,,none
+401635620,2024,14,Boston College,Pittsburgh,True,-3.5,-3.5,11.0,21.469,W,W,0.0,,"back_cold,fade_hot",against
+401636940,2024,14,Arizona,Arizona State,True,8.5,7.5,-42.0,14.794,L,L,1.0,,,none
+401635640,2024,14,Virginia Tech,Virginia,True,-7.0,-4.5,20.0,15.673,W,W,-2.5,,back_cold,against
+401643768,2024,14,San Diego State,Air Force,False,2.5,6.0,-11.0,-13.446,W,W,3.5,,back_cold,against
+401643771,2024,14,Hawai'i,New Mexico,False,2.5,6.5,8.0,-12.481,L,L,4.0,,"back_cold,letdown",against
+401645383,2024,16,Army,Navy,True,0.0,-6.5,-18.0,12.158,L,L,6.5,,,none
+401757230,2025,2,Hawai'i,Sam Houston,False,-10.0,-7.0,17.0,-9.485,L,L,3.0,,"back_cold,lookahead",against
+401754623,2025,3,Georgia Tech,Clemson,True,8.5,3.0,3.0,19.163,W,W,5.5,brand_tax,back_cold,mixed
+401754638,2025,3,West Virginia,Pittsburgh,False,2.5,7.0,7.0,-6.338,L,L,4.5,,,none
+401752705,2025,3,Tennessee,Georgia,True,7.5,3.5,-3.0,20.502,W,W,4.0,brand_tax,"back_cold,fade_hot",mixed
+401757234,2025,3,Georgia Southern,Jacksonville State,False,-4.0,-3.0,7.0,-14.876,L,L,1.0,,fade_hot,against
+401754533,2025,3,Stanford,Boston College,True,12.5,14.0,10.0,9.687,W,W,-1.5,,,none
+401752844,2025,4,Rutgers,Iowa,True,3.0,2.5,-10.0,26.668,L,L,0.5,lookahead,,agree
+401754537,2025,4,Clemson,Syracuse,False,-17.5,-17.5,-13.0,-19.796,W,W,0.0,brand_tax,,agree
+401752846,2025,4,Nebraska,Michigan,True,3.5,1.5,-3.0,20.331,W,L,2.0,"brand_tax,fade_hot",,agree
+401754640,2025,4,UCF,North Carolina,True,-3.5,-7.0,25.0,15.346,W,W,3.5,,fade_hot,against
+401757268,2025,4,Western Kentucky,Nevada,True,-12.5,-8.5,15.0,14.592,W,W,-4.0,back_cold,,agree
+401757264,2025,4,Middle Tennessee,Marshall,False,4.5,2.5,-14.0,-10.939,W,W,-2.0,letdown,fade_hot,mixed
+401757263,2025,4,Louisiana Tech,Southern Miss,True,-3.0,-3.0,10.0,9.282,W,W,0.0,,,none
+401752843,2025,4,Indiana,Illinois,True,-2.5,-7.0,53.0,14.132,W,W,4.5,,fade_hot,against
+401752709,2025,4,Miami,Florida,True,-3.5,-8.5,19.0,22.779,W,W,5.0,,"brand_tax,fade_hot",against
+401757267,2025,4,UTEP,UL Monroe,True,-1.5,-5.5,-6.0,9.133,L,L,4.0,,"back_cold,fade_hot",against
+401756902,2025,5,Arizona State,TCU,False,-1.5,-3.0,3.0,-9.168,L,P,-1.5,,,none
+401756906,2025,5,Kansas State,UCF,False,-6.5,-6.0,14.0,-14.838,L,L,0.5,,fade_hot,against
+401754545,2025,5,Syracuse,Duke,True,6.5,4.0,-35.0,21.689,L,L,2.5,,"fade_hot,letdown",against
+401754547,2025,5,Pittsburgh,Louisville,True,5.5,3.0,-7.0,9.69,L,L,2.5,back_cold,,agree
+401752717,2025,5,Arkansas,Notre Dame,True,10.5,5.5,-43.0,13.134,L,L,5.0,brand_tax,,agree
+401754546,2025,5,Wake Forest,Georgia Tech,True,17.0,13.5,-1.0,12.417,W,W,3.5,,,none
+401752852,2025,5,Washington,Ohio State,True,13.5,9.5,-18.0,9.865,L,L,4.0,brand_tax,fade_hot,mixed
+401752719,2025,5,Ole Miss,LSU,True,2.5,-2.5,5.0,9.491,W,W,5.0,,fade_hot,against
+401757269,2025,5,Southern Miss,Jacksonville State,False,-2.5,-4.5,17.0,-15.492,L,L,-2.0,,,none
+401756903,2025,5,Colorado,BYU,False,4.0,6.5,-3.0,-9.714,L,L,2.5,,fade_hot,against
+401760384,2025,6,San José State,New Mexico,False,-3.5,-1.5,7.0,-6.108,L,L,2.0,,,none
+401760381,2025,6,Navy,Air Force,True,-11.5,-13.5,3.0,6.474,L,L,2.0,,back_cold,against
+401754552,2025,6,North Carolina,Clemson,True,13.5,15.5,-28.0,12.694,L,L,-2.0,brand_tax,,agree
+401756912,2025,6,Cincinnati,Iowa State,True,3.5,-1.5,8.0,11.183,W,W,5.0,fade_hot,,agree
+401762476,2025,6,UAB,Army,True,9.5,6.5,-18.0,10.324,L,L,3.0,,back_cold,against
+401762830,2025,6,Ball State,Ohio,True,17.5,14.0,6.0,7.904,W,W,3.5,,fade_hot,against
+401752726,2025,6,Alabama,Vanderbilt,False,-13.5,-13.5,16.0,-8.238,L,L,0.0,brand_tax,,agree
+401761620,2025,6,Arkansas State,Texas State,False,8.5,14.0,1.0,-9.518,L,L,5.5,,,none
+401760385,2025,6,Wyoming,UNLV,False,4.5,4.5,-14.0,-6.405,W,W,0.0,,,none
+401752730,2025,6,Texas A&M,Mississippi State,False,-13.5,-17.5,22.0,-9.35,L,L,-4.0,brand_tax,,agree
+401762480,2025,7,Tulane,East Carolina,False,-7.0,-7.0,7.0,-14.155,P,P,0.0,,fade_hot,against
+401762481,2025,7,North Texas,South Florida,True,-2.5,-2.5,-27.0,13.909,L,L,0.0,,,none
+401756920,2025,7,Oklahoma State,Houston,True,14.0,14.5,-22.0,7.138,L,L,-0.5,,,none
+401761625,2025,7,James Madison,Louisiana,False,-17.5,-18.5,10.0,-12.871,W,W,-1.0,,,none
+401752734,2025,7,Missouri,Alabama,True,6.5,3.0,-3.0,20.917,W,P,3.5,brand_tax,,agree
+401762837,2025,7,Kent State,Massachusetts,False,-3.0,-1.5,36.0,-15.991,L,L,1.5,,,none
+401752870,2025,7,Oregon,Indiana,False,-14.5,-7.0,-10.0,-16.623,W,W,7.5,brand_tax,,agree
+401752869,2025,7,Wisconsin,Iowa,False,2.5,5.5,-37.0,-7.247,W,W,3.0,lookahead,,agree
+401754558,2025,7,Boston College,Clemson,True,12.5,14.0,-31.0,13.789,L,L,-1.5,"back_cold,brand_tax",,agree
+401756922,2025,7,Utah,Arizona State,False,-2.5,-9.5,32.0,-10.135,L,L,-7.0,fade_hot,lookahead,mixed
+401754569,2025,8,Boston College,UConn,False,-2.5,2.5,-15.0,-14.22,W,W,5.0,,"back_cold,fade_hot",against
+401752873,2025,8,Michigan,Washington,False,-10.5,-4.0,17.0,-16.509,L,L,6.5,brand_tax,back_cold,mixed
+401752739,2025,8,Arkansas,Texas A&M,True,8.5,7.5,-3.0,8.478,W,W,1.0,brand_tax,,agree
+401754565,2025,8,Clemson,SMU,False,-11.5,-3.5,-11.0,-13.824,W,W,8.0,"brand_tax,fade_hot",,agree
+401762838,2025,8,Ball State,Akron,False,-1.5,2.5,14.0,-9.015,L,L,4.0,,back_cold,against
+401762489,2025,8,Charlotte,Temple,True,12.5,10.0,-35.0,9.947,L,L,2.5,,,none
+401752742,2025,8,Georgia,Ole Miss,False,-10.5,-7.5,8.0,-8.711,W,L,3.0,"back_cold,brand_tax",,agree
+401756923,2025,8,Arizona State,Texas Tech,False,-4.0,7.5,4.0,-11.913,P,L,11.5,,"back_cold,brand_tax",against
+401761630,2025,8,Georgia Southern,Georgia State,True,-6.0,-6.5,17.0,12.644,W,W,0.5,,back_cold,against
+401752738,2025,8,Alabama,Tennessee,False,-12.5,-8.5,17.0,-10.291,L,L,4.0,brand_tax,,agree
+401757286,2025,9,Louisiana Tech,Western Kentucky,False,-3.0,-5.5,-1.0,-7.24,W,W,-2.5,,,none
+401752942,2025,9,Wake Forest,SMU,False,4.5,5.5,1.0,-7.059,L,L,1.0,,lookahead,against
+401754571,2025,9,Georgia Tech,Syracuse,False,-18.5,-17.5,25.0,-7.252,L,L,1.0,brand_tax,,agree
+401762494,2025,9,Memphis,South Florida,True,-3.0,3.5,3.0,6.906,P,W,-6.5,"back_cold,fade_hot",,agree
+401752746,2025,9,Arkansas,Auburn,True,-1.5,-2.5,-9.0,8.203,L,L,1.0,,,none
+401762844,2025,9,Buffalo,Akron,True,-10.0,-10.0,-8.0,10.149,L,L,0.0,,back_cold,against
+401756930,2025,9,Cincinnati,Baylor,True,-3.5,-3.5,21.0,7.146,W,W,0.0,,,none
+401756935,2025,9,West Virginia,TCU,True,14.5,16.5,-6.0,6.348,W,W,-2.0,back_cold,,agree
+401752748,2025,9,LSU,Texas A&M,False,-5.5,1.5,-24.0,-9.033,W,W,7.0,,brand_tax,against
+401756934,2025,9,Utah,Colorado,False,-14.5,-14.0,46.0,-10.693,L,L,0.5,,,none
+401761639,2025,10,Texas State,James Madison,True,6.5,7.0,-32.0,9.678,L,L,-0.5,fade_hot,,agree
+401756938,2025,10,Houston,West Virginia,False,-15.5,-13.5,-10.0,-15.769,W,W,2.0,"fade_hot,letdown",,agree
+401752889,2025,10,Ohio State,Penn State,True,-4.0,-17.5,24.0,9.099,W,W,13.5,,brand_tax,against
+401754581,2025,10,SMU,Miami,False,1.5,8.5,6.0,-8.447,L,L,7.0,,brand_tax,against
+401756939,2025,10,Iowa State,Arizona State,True,-3.0,-7.5,-5.0,9.782,L,L,4.5,,,none
+401754580,2025,10,Virginia Tech,Louisville,True,11.5,10.5,-12.0,7.82,L,L,1.0,,,none
+401757294,2025,10,Western Kentucky,New Mexico State,True,-9.5,-7.5,19.0,7.761,W,W,-2.0,,,none
+401756941,2025,10,Kansas State,Texas Tech,False,-4.5,7.5,-23.0,-9.636,W,W,12.0,fade_hot,lookahead,mixed
+401752888,2025,10,Minnesota,Michigan State,True,-5.5,-4.5,3.0,8.47,L,L,-1.0,back_cold,lookahead,mixed
+401752757,2025,10,Tennessee,Oklahoma,True,-2.5,-3.0,-6.0,14.484,L,L,0.5,,"brand_tax,fade_hot",against
+401756946,2025,11,UCF,Houston,True,2.5,-1.5,-3.0,17.296,L,L,4.0,,lookahead,against
+401762855,2025,11,Eastern Michigan,Bowling Green,True,-1.5,-3.0,6.0,9.507,W,W,1.5,,back_cold,against
+401762505,2025,11,Florida Atlantic,Tulsa,True,-5.5,-4.5,19.0,10.071,W,W,-1.0,,,none
+401757297,2025,11,UTEP,Jacksonville State,False,1.5,1.5,-3.0,-12.119,W,W,0.0,,,none
+401754590,2025,11,UConn,Duke,True,10.5,7.5,3.0,9.951,W,W,3.0,,,none
+401756944,2025,11,TCU,Iowa State,True,-3.0,-7.5,-3.0,10.463,L,L,4.5,,lookahead,against
+401754588,2025,11,North Carolina,Stanford,True,-7.5,-8.5,5.0,8.455,L,L,1.0,,fade_hot,against
+401754586,2025,11,Clemson,Florida State,False,-16.5,-1.5,14.0,-10.09,W,L,15.0,brand_tax,fade_hot,mixed
+401754589,2025,11,Virginia,Wake Forest,True,-6.5,-7.0,-7.0,7.652,L,L,0.5,,back_cold,against
+401752759,2025,11,Alabama,LSU,True,-5.5,-10.0,11.0,11.73,W,W,4.5,,"back_cold,brand_tax,lookahead",against
+401762856,2025,12,Akron,Kent State,True,-4.5,-7.5,-7.0,20.304,L,L,3.0,,fade_hot,against
+401754591,2025,12,Louisville,Clemson,True,6.5,-1.5,-1.0,17.992,W,L,8.0,back_cold,,agree
+401762507,2025,12,Charlotte,UTSA,True,18.5,16.5,-21.0,8.294,L,L,2.0,,"back_cold,lookahead",against
+401762506,2025,12,UAB,North Texas,True,19.5,17.5,-29.0,11.445,L,L,2.0,,,none
+401752907,2025,12,USC,Iowa,False,-6.5,-6.5,5.0,-13.158,W,W,0.0,"brand_tax,lookahead",,agree
+401761654,2025,12,Southern Miss,Texas State,False,-6.5,-3.0,-27.0,-20.865,W,W,3.5,,,none
+401752769,2025,12,Ole Miss,Florida,True,-7.5,-10.5,10.0,10.07,W,L,3.0,,"back_cold,brand_tax",against
+401752766,2025,12,Georgia,Texas,True,-2.5,-3.5,25.0,9.212,W,W,1.0,,brand_tax,against
+401760410,2025,12,San Diego State,Boise State,False,-1.5,-1.5,10.0,-13.89,L,L,0.0,,,none
+401760412,2025,12,Fresno State,Wyoming,True,-4.5,-3.0,21.0,11.468,W,W,-1.5,,"fade_hot,letdown",against
+401761655,2025,13,Arkansas State,Louisiana,False,-3.5,-2.5,-4.0,-12.544,W,W,1.0,,,none
+401762512,2025,13,Army,Tulsa,True,-10.5,-10.0,-1.0,8.181,L,L,-0.5,fade_hot,,agree
+401752909,2025,13,Northwestern,Minnesota,False,-4.0,-4.0,3.0,-8.479,W,W,0.0,,,none
+401761657,2025,13,Georgia Southern,Old Dominion,True,10.0,10.0,-35.0,11.772,L,L,0.0,fade_hot,,agree
+401760419,2025,13,Wyoming,Nevada,False,-10.0,-6.0,-6.0,-11.696,W,W,4.0,,"back_cold,fade_hot,letdown",against
+401754600,2025,13,North Carolina,Duke,False,-1.5,7.0,-7.0,-7.678,W,P,8.5,back_cold,,agree
+401752908,2025,13,Penn State,Nebraska,True,-7.5,-7.0,27.0,8.316,W,W,-0.5,,brand_tax,against
+401762514,2025,13,Rice,North Texas,True,17.5,18.5,-32.0,11.627,L,L,-1.0,,,none
+401752775,2025,13,Florida,Tennessee,False,-4.0,3.5,-20.0,-10.755,W,W,7.5,,"brand_tax,lookahead",against
+401760420,2025,13,San Diego State,San José State,False,-12.5,-10.0,22.0,-11.616,L,L,2.5,back_cold,,agree
+401762516,2025,14,Memphis,Navy,True,-4.5,-4.0,-11.0,7.373,L,L,-0.5,letdown,,agree
+401752788,2025,14,Mississippi State,Ole Miss,False,9.5,7.5,-19.0,-10.758,W,W,-2.0,,"back_cold,brand_tax",against
+401760426,2025,14,New Mexico,San Diego State,True,3.0,1.5,6.0,7.749,W,W,1.5,,,none
+401754611,2025,14,Pittsburgh,Miami,False,7.5,6.5,-31.0,-9.434,W,W,-1.0,fade_hot,brand_tax,mixed
+401752921,2025,14,Michigan,Ohio State,False,5.5,9.5,-18.0,-14.332,W,W,4.0,,brand_tax,against
+401762517,2025,14,Tulsa,UAB,False,-7.5,-9.5,-7.0,-12.279,W,W,-2.0,letdown,,agree
+401757315,2025,14,New Mexico State,Middle Tennessee,False,-4.5,-3.0,-7.0,-7.731,W,W,1.5,,,none
+401752920,2025,14,Rutgers,Penn State,False,11.5,14.0,-4.0,-8.931,L,L,2.5,,"brand_tax,fade_hot",against
+401752946,2025,14,Washington State,Oregon State,False,-12.5,-14.0,24.0,-9.417,L,L,-1.5,back_cold,,agree
+401752919,2025,14,USC,UCLA,True,-19.5,-21.5,19.0,9.001,L,L,2.0,,"back_cold,brand_tax",against
+401777326,2025,15,Boise State,UNLV,False,-3.0,-6.0,17.0,-6.664,L,L,-3.0,,fade_hot,against
+401864578,2026,2,Hawai'i,New Mexico State,False,-11.5,-7.5,10.0,-8.88,W,L,4.0,,,none
+401856811,2026,3,Texas Tech,Houston,False,-13.5,-7.5,2.0,-10.808,W,W,6.0,,"back_cold,fade_hot",against
+401860889,2026,3,Texas State,North Texas,False,-3.0,-3.0,14.0,-16.282,L,L,0.0,,fade_hot,against
+401858229,2026,3,Clemson,North Carolina,False,-9.5,-3.0,8.0,-17.116,W,L,6.5,brand_tax,lookahead,mixed
+401862774,2026,3,Toledo,Temple,True,-4.0,-4.5,1.0,17.064,L,L,0.5,,fade_hot,against
+401856694,2026,3,Texas A&M,Kentucky,True,-15.5,-16.5,-10.0,13.936,L,L,1.0,,"back_cold,brand_tax,lookahead",against
+401867804,2026,3,Baylor,Louisiana Tech,False,-17.5,-20.5,17.0,-14.407,W,W,-3.0,,,none
+401858231,2026,3,Duke,Stanford,True,-10.0,-9.5,28.0,12.386,W,W,-0.5,,back_cold,against
+401864574,2026,3,App State,Charlotte,True,-19.5,-16.5,5.0,14.209,L,L,-3.0,,,none
+401864443,2026,3,Middle Tennessee,Nevada,True,6.5,3.5,7.0,20.633,W,W,3.0,,,none
+401856802,2026,3,Virginia,West Virginia,True,-8.5,-10.5,-11.0,14.027,L,L,2.0,,,none
+401858234,2026,4,California,Clemson,True,1.5,2.5,-14.0,12.3,L,L,-1.0,"back_cold,brand_tax,lookahead",,agree
+401864512,2026,4,Akron,UNLV,True,14.0,13.5,-28.0,13.733,L,L,0.5,,back_cold,against
+401861970,2026,4,Miami (OH),UConn,False,-3.0,-2.5,3.0,-14.481,P,L,0.5,,fade_hot,against
+401858463,2026,4,Michigan,Iowa,False,-4.5,-4.5,-1.0,-14.451,W,W,0.0,brand_tax,fade_hot,mixed
+401862785,2026,4,Bowling Green,South Florida,False,15.5,17.5,-8.0,-10.403,L,L,2.0,,back_cold,against
+401869961,2026,4,Old Dominion,James Madison,False,4.5,7.0,-26.0,-10.343,W,W,2.5,,fade_hot,against
+401856804,2026,4,Washington State,Arizona,True,13.5,11.5,-10.0,11.857,W,W,2.0,,,none
+401860891,2026,4,Fresno State,Rice,True,-13.5,-12.5,14.0,10.469,W,W,-1.0,,,none
+401864509,2026,4,Nevada,Air Force,True,4.5,4.5,-3.0,12.381,W,W,0.0,,,none
+401858240,2026,4,Stanford,Georgia Tech,False,4.5,3.0,7.0,-10.404,L,L,-1.5,,back_cold,against
+401858245,2026,5,Virginia Tech,Pittsburgh,False,-5.5,-1.5,-2.0,-13.491,W,W,4.0,,,none
+401856822,2026,5,Iowa State,West Virginia,True,-1.5,-3.0,3.0,12.062,W,P,1.5,,"back_cold,lookahead",against
+401858474,2026,5,Minnesota,Michigan,True,8.5,6.5,6.0,11.121,W,W,2.0,brand_tax,"fade_hot,letdown",mixed
+401858252,2026,5,UConn,Syracuse,True,6.5,6.5,-1.0,13.126,W,W,0.0,,,none
+401858473,2026,5,Iowa,Ohio State,True,14.0,14.5,-17.0,9.913,L,L,-0.5,brand_tax,,agree
+401869956,2026,5,Georgia State,Old Dominion,False,1.5,-1.5,32.0,-23.469,L,L,-3.0,back_cold,,agree
+401869962,2026,5,James Madison,Marshall,True,-13.5,-14.5,28.0,23.052,W,W,1.0,,"back_cold,fade_hot",against
+401862788,2026,5,Rice,UTSA,True,12.5,11.5,-2.0,11.071,W,W,1.0,,,none
+401862792,2026,5,South Florida,Temple,True,-6.5,-5.5,-4.0,16.462,L,L,-1.0,,,none
+401858249,2026,5,Clemson,Miami,False,7.0,14.0,-28.0,-21.87,W,W,7.0,,brand_tax,against
+401862794,2026,6,UTSA,South Florida,False,-7.0,-5.5,7.0,-11.239,P,L,1.5,,,none
+401858256,2026,6,Pittsburgh,North Carolina,True,-3.5,-3.5,-4.0,9.298,L,L,0.0,,,none
+401862795,2026,6,Army,Tulane,True,-3.0,-5.5,3.0,8.491,P,L,2.5,,back_cold,against
+401862797,2026,6,East Carolina,Rice,True,-10.0,-10.0,16.0,15.584,W,W,0.0,,,none
+401858484,2026,6,Oregon,UCLA,True,-12.5,-10.0,-2.0,14.137,L,L,-2.5,fade_hot,brand_tax,mixed
+401858480,2026,6,Michigan State,Illinois,False,2.5,2.5,-1.0,-7.76,L,L,0.0,,,none
+401860902,2026,6,Oregon State,San Diego State,False,-14.5,-14.5,52.0,-7.925,L,L,0.0,fade_hot,letdown,mixed
+401862798,2026,6,Memphis,UAB,True,-14.0,-15.5,25.0,9.059,W,W,1.5,,fade_hot,against
+401869949,2026,6,Georgia Southern,James Madison,False,7.5,7.0,-3.0,-12.623,L,L,-0.5,,,none
+401858486,2026,6,Purdue,Minnesota,False,2.5,2.5,28.0,-8.769,L,L,0.0,"fade_hot,letdown",lookahead,mixed
+401871068,2026,7,Sam Houston,Western Kentucky,False,1.5,1.5,-13.0,-7.665,W,W,0.0,,"back_cold,fade_hot",against
+401860923,2026,7,Texas State,Colorado State,True,-12.5,-15.5,39.0,6.448,W,W,3.0,,back_cold,against
+401858267,2026,7,Boston College,Pittsburgh,False,7.0,6.5,6.0,-6.334,L,L,-0.5,,lookahead,against
+401869957,2026,7,James Madison,Georgia State,True,-12.5,-7.5,27.0,14.935,W,W,-5.0,fade_hot,,agree
+401858489,2026,7,Maryland,Rutgers,False,-4.5,-5.5,-7.0,-6.563,W,W,-1.0,,,none
+401864524,2026,7,Air Force,UNLV,True,3.0,-1.5,10.0,7.005,W,W,4.5,,fade_hot,against
+401858264,2026,7,Virginia Tech,Georgia Tech,False,-10.0,-8.5,10.0,-9.269,P,L,1.5,,back_cold,against
+401858266,2026,7,Duke,North Carolina,True,-4.5,-3.0,-4.0,9.97,L,L,-1.5,,,none
+401860903,2026,7,Oregon State,Washington State,False,-17.5,-18.5,18.0,-14.248,L,W,-1.0,fade_hot,,agree
+401864521,2026,7,Hawai'i,New Mexico,True,15.5,14.5,-11.0,6.376,W,W,1.0,fade_hot,,agree
+401861965,2026,8,UConn,Massachusetts,True,-15.5,-12.5,19.0,25.691,W,W,-3.0,,fade_hot,against
+401862808,2026,8,Tulsa,Army,False,-1.5,1.5,-3.0,-7.063,W,W,3.0,,,none
+401866450,2026,8,Toledo,Western Michigan,True,-1.5,-2.5,7.0,8.843,W,W,1.0,,,none
+401858497,2026,8,Minnesota,Iowa,False,4.5,7.5,3.0,-6.892,L,L,3.0,,"back_cold,fade_hot",against
+401869967,2026,8,Southern Miss,Louisiana,True,10.5,11.5,4.0,9.102,W,W,-1.0,fade_hot,,agree
+401860907,2026,8,Washington State,Boise State,True,14.0,14.5,-21.0,8.037,L,L,-0.5,,,none
+401858276,2026,8,Clemson,Virginia Tech,True,1.5,-3.0,-4.0,8.25,L,L,4.5,,brand_tax,against
+401856732,2026,8,Texas,Ole Miss,False,-8.5,-3.0,7.0,-11.939,W,L,5.5,brand_tax,"back_cold,fade_hot",mixed
+401860906,2026,8,Texas State,Utah State,True,-9.5,-14.5,3.0,8.016,L,L,5.0,,fade_hot,against
+401858500,2026,8,Wisconsin,USC,False,1.5,1.5,17.0,-10.018,L,L,0.0,,"brand_tax,lookahead",against
+401862812,2026,9,North Texas,Florida Atlantic,True,-12.5,-15.5,7.0,8.874,L,L,3.0,,,none
+401869963,2026,9,James Madison,Troy,True,-17.5,-17.5,-3.0,6.649,L,L,0.0,,,none
+401858279,2026,9,Duke,Boston College,True,-7.0,-7.0,45.0,7.262,W,W,0.0,fade_hot,,agree
+401858502,2026,9,Iowa,Wisconsin,True,-4.5,-2.5,30.0,10.419,W,W,-2.0,fade_hot,,agree
+401858507,2026,9,Rutgers,Michigan,True,14.0,16.5,-7.0,6.638,W,W,-2.5,brand_tax,,agree
+401856734,2026,9,Georgia,Florida,True,-12.5,-11.5,19.0,8.366,W,W,-1.0,"back_cold,fade_hot,letdown",brand_tax,mixed
+401858280,2026,9,Florida State,Clemson,True,1.5,-4.5,-12.0,13.621,L,L,6.0,,brand_tax,against
+401856847,2026,9,Iowa State,Oklahoma State,True,9.5,10.0,2.0,17.747,W,W,-0.5,"back_cold,fade_hot",,agree
+401858504,2026,9,Nebraska,Washington,False,-9.5,-7.5,-7.0,-12.58,W,W,2.0,brand_tax,fade_hot,mixed
+401860924,2026,9,Fresno State,Oregon State,True,7.0,6.0,16.0,10.881,W,W,1.0,,,none
+401856849,2026,10,Utah,BYU,True,-3.0,-4.0,8.0,10.057,W,W,1.0,,"brand_tax,fade_hot",against
+401858292,2026,10,UConn,North Carolina,True,8.5,7.5,-17.0,17.597,L,L,1.0,,,none
+401869945,2026,10,Coastal Carolina,Old Dominion,False,-7.0,-6.5,-13.0,-10.629,W,W,0.5,fade_hot,,agree
+401856854,2026,10,Kansas State,Oklahoma State,True,6.5,7.0,-38.0,12.479,L,L,-0.5,lookahead,,agree
+401858514,2026,10,Ohio State,Oregon,True,-6.0,-7.5,-13.0,8.212,L,L,1.5,back_cold,brand_tax,mixed
+401856850,2026,10,Kansas,UCF,True,-2.5,-6.0,-1.0,8.482,L,L,3.5,,back_cold,against
+401862821,2026,10,North Texas,Rice,True,-16.5,-14.5,29.0,7.06,W,W,-2.0,,,none
+401871075,2026,10,Jacksonville State,Sam Houston,True,-14.0,-17.5,33.0,8.436,W,W,3.5,,"back_cold,fade_hot",against
+401862823,2026,10,Army,Air Force,True,-6.0,-3.5,-3.0,7.612,L,L,-2.5,back_cold,,agree
+401856852,2026,10,Arizona State,Colorado,True,-4.0,-3.0,10.0,6.559,W,W,-1.0,lookahead,,agree
+401866463,2026,11,Toledo,Massachusetts,True,-14.0,-14.0,24.0,34.017,W,W,0.0,back_cold,,agree
+401858526,2026,11,UCLA,Illinois,False,-12.5,-10.5,8.0,-11.894,W,W,2.0,brand_tax,fade_hot,mixed
+401858300,2026,11,NC State,Syracuse,True,1.5,3.0,-3.0,9.16,L,P,-1.5,back_cold,,agree
+401858520,2026,11,Maryland,Wisconsin,True,7.5,8.5,3.0,10.988,W,W,-1.0,,,none
+401858522,2026,11,Ohio State,Northwestern,True,-9.5,-14.5,9.0,10.435,L,L,5.0,back_cold,brand_tax,mixed
+401856889,2026,11,Vanderbilt,Alabama,True,19.5,15.5,-15.0,16.353,W,W,4.0,"brand_tax,fade_hot",,agree
+401862829,2026,11,Temple,UAB,True,-2.5,-2.5,-26.0,9.139,L,L,0.0,,,none
+401856888,2026,11,Texas A&M,Tennessee,False,-8.5,1.5,-15.0,-9.181,W,W,10.0,,"brand_tax,fade_hot",against
+401860914,2026,11,Boise State,Oregon State,True,-4.5,-17.5,5.0,14.25,W,L,13.0,,back_cold,against
+401858524,2026,11,Penn State,Minnesota,True,-7.0,-12.5,28.0,11.582,W,W,5.5,,brand_tax,against
+401866465,2026,12,Western Michigan,Eastern Michigan,True,-14.5,-18.5,7.0,6.855,L,L,4.0,,back_cold,against
+401866464,2026,12,Ohio,Ball State,True,-9.5,-10.0,7.0,8.204,L,L,0.5,,,none
+401866468,2026,12,Toledo,Bowling Green,True,-15.5,-16.5,19.0,9.478,W,W,1.0,,,none
+401856867,2026,12,Cincinnati,Colorado,True,-2.5,-3.0,7.0,12.605,W,W,0.5,"back_cold,fade_hot,letdown",lookahead,mixed
+401858309,2026,12,Boston College,Syracuse,True,3.5,3.0,12.0,8.177,W,W,0.5,,,none
+401858528,2026,12,Michigan,UCLA,True,5.5,3.5,2.0,13.026,W,W,2.0,"back_cold,brand_tax,lookahead",,agree
+401860920,2026,12,Texas State,Washington State,False,-14.5,-14.0,28.0,-7.911,L,L,0.5,,fade_hot,against
+401864544,2026,12,San José State,UNLV,False,3.0,6.5,-2.0,-7.179,L,L,3.5,,"fade_hot,letdown",against
+401858302,2026,12,Miami,Virginia Tech,True,-16.5,-21.5,8.0,6.998,L,L,5.0,,"back_cold,brand_tax",against
+401860925,2026,12,Boise State,San Diego State,False,-18.5,-20.5,-2.0,-7.145,W,W,-2.0,,fade_hot,against
+401861969,2026,13,Wyoming,UConn,False,2.5,3.5,-7.0,-7.902,W,W,1.0,,,none
+401869954,2026,13,Georgia Southern,Louisiana Tech,False,-1.5,-1.5,38.0,-7.259,L,L,0.0,,,none
+401856761,2026,13,Kentucky,Louisville,False,-1.5,3.0,3.0,-13.429,L,L,4.5,,fade_hot,against
+401858537,2026,13,Northwestern,Illinois,True,3.5,-5.5,14.0,9.467,W,W,9.0,,,none
+401871082,2026,13,Florida International,Sam Houston,True,-10.5,-12.5,12.0,12.414,W,L,2.0,,,none
+401866475,2026,13,Bowling Green,Massachusetts,True,-1.5,-4.0,-3.0,9.67,L,L,2.5,,,none
+401862843,2026,13,North Texas,UAB,True,-4.5,-3.0,15.0,7.047,W,W,-1.5,,,none
+401856877,2026,13,Oklahoma State,Kansas,False,-6.5,-6.0,2.0,-9.062,W,W,0.5,,,none
+401858315,2026,13,California,Pittsburgh,False,-7.5,10.0,24.0,-22.596,L,L,17.5,back_cold,,agree
+401856873,2026,13,Arizona,Arizona State,True,-4.5,-9.5,21.0,10.054,W,W,5.0,,,none
