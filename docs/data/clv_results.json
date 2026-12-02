@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:40:57.266006+00:00",
+  "generated_at": "2026-12-02T10:14:22.033988+00:00",
   "n_games": 658,
   "avg_clv_points": 0.121,
   "median_clv_points": 0.0,
@@ -3712,19 +3712,6 @@
       "commence_time": "2026-10-17T00:00:00Z"
     },
     {
-      "game_id": 401858268,
-      "season": 2026,
-      "week": 7,
-      "home_team": "SMU Mustangs",
-      "away_team": "Virginia Cavaliers",
-      "side": "away",
-      "recommended_spread_home": -8.5,
-      "closing_spread_home": -10.0,
-      "clv_points": -1.5,
-      "captured_at": "2026-10-12T02:44:22.215225+00:00",
-      "commence_time": "2026-10-17T16:00:00Z"
-    },
-    {
       "game_id": 401858494,
       "season": 2026,
       "week": 7,
@@ -3842,6 +3829,19 @@
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
+      "game_id": 401858264,
+      "season": 2026,
+      "week": 7,
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "side": "away",
+      "recommended_spread_home": -9.5,
+      "closing_spread_home": -8.5,
+      "clv_points": 1.0,
+      "captured_at": "2026-10-11T17:20:33.128097+00:00",
+      "commence_time": "2026-10-17T16:00:00Z"
+    },
+    {
       "game_id": 401866443,
       "season": 2026,
       "week": 7,
@@ -3855,16 +3855,29 @@
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
-      "game_id": 401869957,
+      "game_id": 401858489,
       "season": 2026,
       "week": 7,
-      "home_team": "James Madison Dukes",
-      "away_team": "Georgia State Panthers",
-      "side": "home",
-      "recommended_spread_home": -11.5,
-      "closing_spread_home": -7.5,
-      "clv_points": -4.0,
+      "home_team": "Maryland Terrapins",
+      "away_team": "Rutgers Scarlet Knights",
+      "side": "away",
+      "recommended_spread_home": -4.5,
+      "closing_spread_home": -5.5,
+      "clv_points": -1.0,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
+      "commence_time": "2026-10-17T16:00:00Z"
+    },
+    {
+      "game_id": 401858268,
+      "season": 2026,
+      "week": 7,
+      "home_team": "SMU Mustangs",
+      "away_team": "Virginia Cavaliers",
+      "side": "away",
+      "recommended_spread_home": -8.5,
+      "closing_spread_home": -10.0,
+      "clv_points": -1.5,
+      "captured_at": "2026-10-12T02:44:22.215225+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
@@ -3907,28 +3920,15 @@
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
-      "game_id": 401856719,
+      "game_id": 401869957,
       "season": 2026,
       "week": 7,
-      "home_team": "Georgia Bulldogs",
-      "away_team": "Auburn Tigers",
-      "side": "away",
-      "recommended_spread_home": -16.5,
-      "closing_spread_home": -19.5,
-      "clv_points": -3.0,
-      "captured_at": "2026-09-02T16:06:18.929477+00:00",
-      "commence_time": "2026-10-17T16:00:00Z"
-    },
-    {
-      "game_id": 401858264,
-      "season": 2026,
-      "week": 7,
-      "home_team": "Virginia Tech Hokies",
-      "away_team": "Georgia Tech Yellow Jackets",
-      "side": "away",
-      "recommended_spread_home": -9.5,
-      "closing_spread_home": -8.5,
-      "clv_points": 1.0,
+      "home_team": "James Madison Dukes",
+      "away_team": "Georgia State Panthers",
+      "side": "home",
+      "recommended_spread_home": -11.5,
+      "closing_spread_home": -7.5,
+      "clv_points": -4.0,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
@@ -3943,6 +3943,19 @@
       "closing_spread_home": -6.0,
       "clv_points": -1.0,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
+      "commence_time": "2026-10-17T16:00:00Z"
+    },
+    {
+      "game_id": 401856719,
+      "season": 2026,
+      "week": 7,
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Auburn Tigers",
+      "side": "away",
+      "recommended_spread_home": -16.5,
+      "closing_spread_home": -19.5,
+      "clv_points": -3.0,
+      "captured_at": "2026-09-02T16:06:18.929477+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
@@ -3994,19 +4007,6 @@
       "recommended_spread_home": 12.5,
       "closing_spread_home": 14.5,
       "clv_points": -2.0,
-      "captured_at": "2026-10-11T17:20:33.128097+00:00",
-      "commence_time": "2026-10-17T16:00:00Z"
-    },
-    {
-      "game_id": 401858489,
-      "season": 2026,
-      "week": 7,
-      "home_team": "Maryland Terrapins",
-      "away_team": "Rutgers Scarlet Knights",
-      "side": "away",
-      "recommended_spread_home": -4.5,
-      "closing_spread_home": -5.5,
-      "clv_points": -1.0,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
