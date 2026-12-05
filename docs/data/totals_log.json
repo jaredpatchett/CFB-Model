@@ -3649,7 +3649,12 @@
     "precipitation": 0.0,
     "game_indoors": true
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 67.0,
+   "result": "L",
+   "units": -1.0,
+   "final_grade": "B",
+   "final_line": 62.5
   },
   "Houston Cougars|Baylor Bears|2026-11-29T02:30:00Z|under": {
    "home": "Houston Cougars",
@@ -3781,6 +3786,14 @@
      10.2,
      "B",
      1
+    ],
+    [
+     "2026-12-05T14:53:59.338674+00:00",
+     43.5,
+     53.7,
+     10.2,
+     "B",
+     1
     ]
    ],
    "weather": {
@@ -3867,6 +3880,14 @@
      5.4,
      "B",
      0
+    ],
+    [
+     "2026-12-05T14:53:59.338674+00:00",
+     57.5,
+     62.9,
+     5.4,
+     "B",
+     0
     ]
    ],
    "weather": {
@@ -3878,5 +3899,5 @@
    "book": "draftkings"
   }
  },
- "updated": "2026-12-04T20:16:49.264658+00:00"
+ "updated": "2026-12-05T14:53:59.338674+00:00"
 }

@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-04T20:16:48.511490+00:00",
+"as_of": "2026-12-05T14:53:58.399331+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -55,7 +55,7 @@
 "returning_production": 0.602
 },
 "Boise State": {
-"pace": 6.458015267175573,
+"pace": 6.539007092198582,
 "returning_production": 0.663
 },
 "Boston College": {
@@ -143,7 +143,7 @@
 "returning_production": 0.687
 },
 "Georgia Southern": {
-"pace": 5.992592592592593,
+"pace": 5.993103448275862,
 "returning_production": 0.058
 },
 "Georgia State": {
@@ -179,7 +179,7 @@
 "returning_production": 0.017
 },
 "Jacksonville State": {
-"pace": 6.024193548387097,
+"pace": 6.181818181818182,
 "returning_production": 0.495
 },
 "James Madison": {
@@ -211,7 +211,7 @@
 "returning_production": 0.212
 },
 "Liberty": {
-"pace": 5.814814814814815,
+"pace": 5.866197183098592,
 "returning_production": 0.383
 },
 "Louisiana": {
@@ -219,7 +219,7 @@
 "returning_production": 0.919
 },
 "Louisiana Tech": {
-"pace": 5.342281879194631,
+"pace": 5.38125,
 "returning_production": 0.639
 },
 "Louisville": {
@@ -295,7 +295,7 @@
 "returning_production": 0.355
 },
 "New Mexico": {
-"pace": 5.659420289855072,
+"pace": 5.564935064935065,
 "returning_production": 0.582
 },
 "New Mexico State": {
@@ -307,7 +307,7 @@
 "returning_production": 0.278
 },
 "North Dakota State": {
-"pace": 5.762962962962963,
+"pace": 5.6466666666666665,
 "returning_production": null
 },
 "North Texas": {
@@ -391,7 +391,7 @@
 "returning_production": 0.577
 },
 "San Diego State": {
-"pace": 5.387323943661972,
+"pace": 5.4144736842105265,
 "returning_production": 0.987
 },
 "San Jos\u00e9 State": {
@@ -447,7 +447,7 @@
 "returning_production": 0.76
 },
 "Texas Tech": {
-"pace": 5.24203821656051,
+"pace": 5.272189349112426,
 "returning_production": 0.534
 },
 "Toledo": {
@@ -503,7 +503,7 @@
 "returning_production": 0.669
 },
 "Utah": {
-"pace": 5.691780821917808,
+"pace": 5.7421383647798745,
 "returning_production": 0.679
 },
 "Utah State": {
