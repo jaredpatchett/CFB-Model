@@ -3810,7 +3810,12 @@
     "precipitation": 0.0,
     "game_indoors": true
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 51.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 44.5
   },
   "UTSA Roadrunners|North Texas Mean Green|2026-12-06T01:00:00Z|over": {
    "home": "UTSA Roadrunners",
@@ -3913,7 +3918,32 @@
     "game_indoors": true
    },
    "book": "draftkings"
+  },
+  "Miami Hurricanes|Texas Tech Red Raiders|2026-12-20T00:30:00Z|under": {
+   "home": "Miami Hurricanes",
+   "away": "Texas Tech Red Raiders",
+   "home_school": "Miami",
+   "away_school": "Texas Tech",
+   "kickoff": "2026-12-20T00:30:00Z",
+   "side": "under",
+   "first": {
+    "at": "2026-12-06T19:51:20.694576+00:00",
+    "line": 64.5,
+    "pred": 58.6
+   },
+   "h": [
+    [
+     "2026-12-06T19:51:20.694576+00:00",
+     64.5,
+     58.6,
+     -5.9,
+     "B",
+     1
+    ]
+   ],
+   "weather": null,
+   "book": "draftkings"
   }
  },
- "updated": "2026-12-05T19:51:43.981917+00:00"
+ "updated": "2026-12-06T19:51:20.694576+00:00"
 }

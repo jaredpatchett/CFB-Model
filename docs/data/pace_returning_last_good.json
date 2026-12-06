@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-05T19:51:43.282736+00:00",
+"as_of": "2026-12-06T19:51:19.802783+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -67,7 +67,7 @@
 "returning_production": -0.062
 },
 "Buffalo": {
-"pace": 5.733333333333333,
+"pace": 5.607361963190184,
 "returning_production": -0.008
 },
 "California": {
@@ -139,7 +139,7 @@
 "returning_production": 0.383
 },
 "Georgia": {
-"pace": 5.791044776119403,
+"pace": 5.787671232876712,
 "returning_production": 0.687
 },
 "Georgia Southern": {
@@ -167,7 +167,7 @@
 "returning_production": 0.211
 },
 "Indiana": {
-"pace": 5.232394366197183,
+"pace": 5.193548387096774,
 "returning_production": 0.166
 },
 "Iowa": {
@@ -243,7 +243,7 @@
 "returning_production": 0.056
 },
 "Miami": {
-"pace": 6.272058823529412,
+"pace": 6.381944444444445,
 "returning_production": 0.369
 },
 "Miami (OH)": {
@@ -307,11 +307,11 @@
 "returning_production": 0.278
 },
 "North Dakota State": {
-"pace": 5.6466666666666665,
+"pace": 5.653333333333333,
 "returning_production": null
 },
 "North Texas": {
-"pace": 5.98639455782313,
+"pace": 5.8625,
 "returning_production": 0.025
 },
 "Northern Illinois": {
@@ -435,7 +435,7 @@
 "returning_production": 0.353
 },
 "Texas": {
-"pace": 5.685714285714286,
+"pace": 5.671052631578948,
 "returning_production": 0.721
 },
 "Texas A&M": {
@@ -451,7 +451,7 @@
 "returning_production": 0.534
 },
 "Toledo": {
-"pace": 5.675675675675675,
+"pace": 5.7875,
 "returning_production": 0.663
 },
 "Troy": {
@@ -475,7 +475,7 @@
 "returning_production": 0.248
 },
 "UCLA": {
-"pace": 5.3624161073825505,
+"pace": 5.366459627329193,
 "returning_production": 0.57
 },
 "UConn": {
@@ -499,7 +499,7 @@
 "returning_production": -0.011
 },
 "UTSA": {
-"pace": 5.655172413793103,
+"pace": 5.616352201257862,
 "returning_production": 0.669
 },
 "Utah": {
@@ -523,7 +523,7 @@
 "returning_production": 0.367
 },
 "Wake Forest": {
-"pace": 6.029850746268656,
+"pace": 6.091549295774648,
 "returning_production": 0.142
 },
 "Washington": {
