@@ -4,11 +4,6 @@ name: Bowl lab (does the edge carry over to bowls?)
 # playoff games. Does NOT touch the live model, the dashboard or the Bet Card.
 
 on:
-# walk-forward on 2023-2025 (+2026 so far), late-season games only, closing
-# and opening spreads. Does NOT touch the live model, the dashboard or the
-# Bet Card. Saves docs/data/preseason_lab.json and preseason_lab_detail.csv.
-
-on:
   workflow_dispatch:
 
 permissions:
