@@ -121,6 +121,9 @@ def main(years):
     wx = pd.concat([pwx, raw("weather", years)], ignore_index=True).drop_duplicates("id")
     adv = pd.concat([raw("game_advanced", years), padv], ignore_index=True).drop_duplicates(["gameId", "team"])
     ps = pd.concat([raw("player_game_stats", years), pps], ignore_index=True)
+    # Saved files hold ids as numbers, the API as text: without this no QB matches.
+    ps["athleteId"] = ps["athleteId"].astype(str).str.replace(r"\.0$", "", regex=True)
+    ps["gameId"] = pd.to_numeric(ps["gameId"])
     sp = raw("sp_ratings", years)
     pr = build_pace_returning_features(raw("adv_stats", years), raw("returning_production", years))
     f = build_game_team_features(games, sp, pr, core_ratings=raw("core_ratings", years), weather=wx)
@@ -172,6 +175,7 @@ def main(years):
     for seg, d in (("bowls", a[a.post]), ("late_regular", a[~a.post])):
         res[seg] = {"games": int(d.m_qb_known.notna().sum()),
                     "model_avg_miss": round(float((d.m_qb_known - d.margin).abs().mean()), 2),
+                    "model_avg_miss_blind": round(float((d.m_qb_blind - d.margin).abs().mean()), 2),
                     "line_avg_miss": round(float((d.market_spread_home + d.margin).abs().mean()), 2),
                     "games_with_qb_out": int(((d.home_qb_out.fillna(0) + d.away_qb_out.fillna(0)) > 0).sum())}
         for tag in ("qb_known", "qb_blind"):
