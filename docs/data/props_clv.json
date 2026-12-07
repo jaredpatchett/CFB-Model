@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:18:21.975012+00:00",
+  "generated_at": "2026-12-07T12:29:07.203223+00:00",
   "summary": {
     "official": {
       "tracked": 265,
@@ -68,7 +68,7 @@
       "avg_value_at_close_pct": -6.6
     },
     "rush_under_play": {
-      "tracked": 517,
+      "tracked": 519,
       "games_started": 517,
       "with_a_later_look": 457,
       "moved_our_way": 251,
@@ -380,7 +380,7 @@
           "record": "31-22",
           "units": 4.34,
           "roi": 8.2,
-          "pending": 0
+          "pending": 2
         },
         "C": {
           "graded": 36,
@@ -410,14 +410,14 @@
           "record": "400-318",
           "units": 2.66,
           "roi": 0.4,
-          "pending": 3
+          "pending": 8
         },
         "B": {
           "graded": 643,
           "record": "360-283",
           "units": 9.05,
           "roi": 1.4,
-          "pending": 7
+          "pending": 9
         },
         "C": {
           "graded": 610,
@@ -438,7 +438,7 @@
           "record": "430-389",
           "units": -37.43,
           "roi": -4.6,
-          "pending": 7
+          "pending": 8
         }
       }
     },
@@ -490,6 +490,38 @@
     }
   },
   "official_plays": [
+    {
+      "tag": "rush_under_play",
+      "player": "Godspower Nwawuihe",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "line": 64.5,
+      "price": -114.0,
+      "model_ev": 28.1,
+      "start_time": "2026-12-12T20:00:00Z",
+      "result": null,
+      "units": null,
+      "actual": null,
+      "mu_grade": "B"
+    },
+    {
+      "tag": "rush_under_play",
+      "player": "Cale Hellums",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "line": 84.5,
+      "price": -114.0,
+      "model_ev": 22.8,
+      "start_time": "2026-12-12T20:00:00Z",
+      "result": null,
+      "units": null,
+      "actual": null,
+      "mu_grade": "B"
+    },
     {
       "tag": "rec_yds_play",
       "player": "Justin Stevenson",
@@ -5952,14 +5984,14 @@
     "record": "1369-1173",
     "units": -25.23,
     "roi": -1.0,
-    "logged": 2624
+    "logged": 2628
   },
   "groups_not_up_in_backtest": {
     "graded": 4311,
     "record": "2348-1963",
     "units": -80.92,
     "roi": -1.9,
-    "logged": 4477
+    "logged": 4481
   },
   "groups": [
     {
@@ -6019,7 +6051,7 @@
     {
       "group": "Rush Yards under 20-29.9%",
       "up_in_backtest": true,
-      "logged": 156,
+      "logged": 159,
       "graded": 148,
       "record": "83-65",
       "units": 6.97,
@@ -6100,7 +6132,7 @@
     {
       "group": "Pass Yards over 20-29.9%",
       "up_in_backtest": true,
-      "logged": 56,
+      "logged": 57,
       "graded": 55,
       "record": "26-29",
       "units": -6.1,
@@ -6388,7 +6420,7 @@
     {
       "group": "Pass Touchdowns over 20-29.9%",
       "up_in_backtest": false,
-      "logged": 92,
+      "logged": 93,
       "graded": 88,
       "record": "54-34",
       "units": 0.79,
@@ -6442,7 +6474,7 @@
     {
       "group": "Pass Yards over 30%+",
       "up_in_backtest": false,
-      "logged": 35,
+      "logged": 36,
       "graded": 33,
       "record": "17-16",
       "units": -0.99,
@@ -6595,7 +6627,7 @@
     {
       "group": "Pass Touchdowns over 30%+",
       "up_in_backtest": false,
-      "logged": 64,
+      "logged": 65,
       "graded": 61,
       "record": "31-30",
       "units": -3.27,
@@ -6757,7 +6789,7 @@
     {
       "group": "Rush Yards over 10-14.9%",
       "up_in_backtest": false,
-      "logged": 53,
+      "logged": 54,
       "graded": 52,
       "record": "22-30",
       "units": -10.3,
@@ -126907,6 +126939,144 @@
       "price_move_pts": 0.0,
       "direction": "unchanged",
       "value_at_close_pct": -6.6
+    },
+    {
+      "tag": "rush_under_play",
+      "player": "Godspower Nwawuihe",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "group": null,
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 64.5,
+      "price": -114.0,
+      "model_ev": 28.1,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 64.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
+    },
+    {
+      "tag": "rush_under_play",
+      "player": "Cale Hellums",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "group": null,
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 84.5,
+      "price": -114.0,
+      "model_ev": 22.8,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 84.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
+    },
+    {
+      "tag": "group",
+      "player": "Jackson Gutierrez",
+      "team": "Navy",
+      "opponent": "Army",
+      "market": "Pass Yards",
+      "side": "over",
+      "group": "Pass Yards over 20-29.9%",
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 89.5,
+      "price": -114.0,
+      "model_ev": 22.0,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 89.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
+    },
+    {
+      "tag": "group",
+      "player": "Godspower Nwawuihe",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "group": "Rush Yards under 20-29.9%",
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 64.5,
+      "price": -114.0,
+      "model_ev": 28.1,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 64.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
+    },
+    {
+      "tag": "group",
+      "player": "Jackson Gutierrez",
+      "team": "Navy",
+      "opponent": "Army",
+      "market": "Rush Yards",
+      "side": "under",
+      "group": "Rush Yards under 20-29.9%",
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 132.5,
+      "price": -114.0,
+      "model_ev": 21.2,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 132.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
+    },
+    {
+      "tag": "group",
+      "player": "Cale Hellums",
+      "team": "Army",
+      "opponent": "Navy",
+      "market": "Rush Yards",
+      "side": "under",
+      "group": "Rush Yards under 20-29.9%",
+      "start_time": "2026-12-12T20:00:00Z",
+      "started": false,
+      "book": "fanduel",
+      "flagged_at": "2026-12-07T12:29:07.203223+00:00",
+      "line": 84.5,
+      "price": -114.0,
+      "model_ev": 22.8,
+      "last_seen_at": "2026-12-07T12:29:07.203223+00:00",
+      "last_line": 84.5,
+      "last_price": -114.0,
+      "actual": null,
+      "result": null,
+      "units": null,
+      "later_look": false
     }
   ],
   "note": "Each prop is followed at the book it was flagged at. Results are graded from box scores at the logged price; NA means the player had no box-score line. 'group' plays are every 0%+ edge the model showed, filed by backtest group."
