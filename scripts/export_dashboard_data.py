@@ -861,7 +861,10 @@ def main(year: int):
     # edge the bowl doesn't have) and no bowl tag on the dashboard. Used
     # only for a game matched to a postseason game at the same kickoff
     # (match_bowl); regular-season games never touch these rows.
+    from src.analysis import bowls
     bowl_lookup, bowl_weather_lookup = {}, {}
+    post_df = pd.DataFrame()
+    bowl_qb = bowls.load_qb_status()
     try:
         post_df = cfbd.get_games(season_year, season_type="postseason")
         if post_df is not None and not post_df.empty:
@@ -869,6 +872,11 @@ def main(year: int):
             print(f"  {len(bowl_lookup)} postseason (bowl/playoff) matchup(s) on CFBD's schedule")
     except Exception as e:
         print(f"  [note] no postseason schedule yet ({e})")
+        post_df = pd.DataFrame()
+    # 12/2026: regular season + bowls, for form (playoff teams play again),
+    # grading and each team's next opponent.
+    full_schedule_df = bowls.with_postseason(schedule_df, post_df)
+    opponent_schedule_df = bowls.upcoming_only(full_schedule_df)
 
     print("Loading manual injury/starter-availability overrides (config/injury_overrides.csv)...")
     injury_overrides = load_injury_overrides()
@@ -945,7 +953,7 @@ def main(year: int):
     if os.path.exists(model_path):
         try:
             trained_model = GameMarginModel.load(model_path)
-            current_season_form = build_current_season_form(schedule_df, sp_lookup=sp_lookup)
+            current_season_form = build_current_season_form(full_schedule_df, sp_lookup=sp_lookup)
             n_ready = sum(1 for f in current_season_form.values() if f["games_played_prior"] >= MIN_GAMES_FOR_TRAINED_MODEL)
             print(f"  loaded; {len(current_season_form)} team(s) have played a {season_year} game so far, "
                   f"{n_ready} of them already clear the {MIN_GAMES_FOR_TRAINED_MODEL}-game threshold")
@@ -975,7 +983,12 @@ def main(year: int):
         except Exception as e:
             print(f"  [warn] per-game efficiency fetch failed: {e} -- games will use the backup model")
             game_adv_current = pd.DataFrame()
-        v2_lookup = build_current_v2(schedule_df, game_adv_current, sp_lookup)
+        if not post_df.empty and "completed" in post_df.columns and (post_df["completed"] == True).any():  # noqa: E712
+            try:
+                game_adv_current = pd.concat([game_adv_current, cfbd.get_game_advanced_stats(season_year, "postseason")], ignore_index=True)
+            except Exception as e:
+                print(f"  [note] no postseason efficiency stats ({e})")
+        v2_lookup = build_current_v2(full_schedule_df, game_adv_current, sp_lookup)
         n_eff = sum(1 for v in v2_lookup.values() if v.get("ewm_net_ppa") is not None)
         print(f"  {len(v2_lookup)} team(s) with recent form, {n_eff} with per-play efficiency")
         # Starting QB out: a QB listed Out/Doubtful/IR on the injury report who
@@ -993,6 +1006,10 @@ def main(year: int):
             print(f"  starting QB listed out for: {', '.join(sorted(qb_out)) or 'none'}")
         except Exception as e:
             print(f"  [warn] passing leaders unavailable ({e}) -- no starting-QB-out flags this run")
+
+    for _school, _r in bowl_qb.items():     # 12/2026: confirmed out for the bowl
+        if _r.get("status") == "out":
+            qb_out[_school] = 1
 
     PACE_LAST_GOOD_PATH = "docs/data/pace_returning_last_good.json"
     print(f"Fetching {season_year} pace (plays/drive) and returning-production for Power Ratings "
@@ -1081,6 +1098,13 @@ def main(year: int):
         except pd.errors.EmptyDataError:
             print(f"  [note] {game_lines_path} is empty -- no posted game lines right now")
             lines = pd.DataFrame()
+        if bowl_lookup:
+            def _on_cfbd(x):
+                return match_bowl(match_team(x.get("home_team"), team_lookup).get("school"),
+                                  match_team(x.get("away_team"), team_lookup).get("school"), x.get("commence_time"), bowl_lookup)
+            lines, n_unset = bowls.drop_unset_playoff_games(lines, _on_cfbd)
+            if n_unset:
+                print(f"  {n_unset} possible playoff matchup(s) not set yet -- left off the board")
         for _, g in lines.iterrows():
             home_meta = match_team(g.get("home_team"), team_lookup)
             away_meta = match_team(g.get("away_team"), team_lookup)
@@ -1127,6 +1151,8 @@ def main(year: int):
             # on CFBD's postseason schedule (see match_bowl).
             bowl = match_bowl(home_meta.get("school"), away_meta.get("school"), g.get("commence_time"), bowl_lookup)
             game_out["bowl"] = bowl["name"] if bowl else None
+            is_post = bowls.is_postseason(g.get("commence_time"))
+            game_out["bowl_hold"] = bowls.hold_reason(home_meta.get("school"), away_meta.get("school"), g.get("commence_time"), bowl_qb)
             # 11/2026: the game's forecast, for the weather chip on props (the
             # props weather lab found no rule change worth making; it's info).
             game_out["weather"] = match_weather(home_meta.get("school"), away_meta.get("school"),
@@ -1138,10 +1164,19 @@ def main(year: int):
                 neutral = match_neutral_site(home_meta.get("school"), away_meta.get("school"), neutral_site_lookup)
                 if bowl:
                     neutral = bowl["neutral"]
+                elif is_post:
+                    neutral = True
                 home_ov = get_team_override(home_meta.get("school"), injury_overrides)
                 away_ov = get_team_override(away_meta.get("school"), injury_overrides)
                 game_weather = match_weather(home_meta.get("school"), away_meta.get("school"),
                                              bowl_weather_lookup if bowl else weather_lookup)
+                # 12/2026: no bowl forecast until about a week out; score on a
+                # neutral day until then instead of waiting for it.
+                if is_post and any((game_weather or {}).get(c) is None for c in bowls.NEUTRAL_WEATHER):
+                    game_weather = {**bowls.NEUTRAL_WEATHER, **(game_weather or {})}
+                    if game_weather.get("game_indoors"):
+                        game_weather.update({"wind_speed": 0.0, "precipitation": 0.0})
+                    game_out["weather_assumed"] = True
                 score_args = dict(pace_returning=pace_returning_lookup, core_ratings=core_ratings_lookup,
                                   weather=game_weather, v2_lookup=v2_lookup, qb_out=qb_out,
                                   kickoff=g.get("commence_time"))
@@ -1208,7 +1243,7 @@ def main(year: int):
 
     # ---- Game totals (11/2026): official overs/unders + play grade + weather.
     # See src/analysis/totals_live.py for the rules. Never blocks the export.
-    totals_out, totals_record, totals_backtest = [], None, None
+    totals_out, totals_record, totals_backtest, totals_watch = [], None, None, []
     try:
         from src.analysis import totals_live as tl
         from src.models.totals_model import TotalsModel
@@ -1247,12 +1282,14 @@ def main(year: int):
                   f"({sum(1 for r in totals_out if r['grade'] == 'A')} A)")
         else:
             print(f"  [note] no totals model at {tpath} -- no totals this run")
-        n_tg = tl.grade_results(tlog, schedule_df, _normalize_team_name)
+        n_tg = tl.grade_results(tlog, full_schedule_df, _normalize_team_name)
         if n_tg:
             print(f"  Totals: graded {n_tg} finished play(s)")
         tl.save_log(tlog)
         totals_record = tl.record(tlog)
         totals_backtest = tl.backtest_by_grade()
+        totals_watch = [r for r in totals_out if bowls.held(r["kickoff"])]
+        totals_out = [r for r in totals_out if not bowls.held(r["kickoff"])]
     except Exception as e:
         print(f"  [warn] totals skipped ({type(e).__name__}: {e})")
 
@@ -1399,8 +1436,10 @@ def main(year: int):
     # Game environment for each team's upcoming game, from its posted spread
     # and total (10/2026 props rebuild): team_spread (negative = favored) and
     # the points the market expects that team to score.
+    # 12/2026: soonest game first and the first one wins -- a team with two
+    # games posted (Army: Navy, then a bowl) was getting the LATER game's line.
     env_lookup = {}
-    for g in games_out:
+    for g in sorted(games_out, key=lambda x: str(x.get("commence_time"))):
         sp, tot = g.get("spread_home"), g.get("total_over")
         try:
             sp, tot = float(sp), float(tot)
@@ -1408,9 +1447,9 @@ def main(year: int):
             continue
         if pd.isna(sp) or pd.isna(tot):
             continue
-        if g.get("home_school"):
+        if g.get("home_school") and g["home_school"] not in env_lookup:
             env_lookup[g["home_school"]] = {"team_spread": sp, "team_implied_total": tot / 2 - sp / 2}
-        if g.get("away_school"):
+        if g.get("away_school") and g["away_school"] not in env_lookup:
             env_lookup[g["away_school"]] = {"team_spread": -sp, "team_implied_total": tot / 2 + sp / 2}
 
     opp_defense_lookup = {}
@@ -1532,7 +1571,7 @@ def main(year: int):
             raw_projection.pop("features", None)
             result = score_prop(
                 p.get("player_name"), p.get("market_name"), p.get("line"),
-                player_form, schedule_df, opp_defense_lookup, prop_models,
+                player_form, opponent_schedule_df, opp_defense_lookup, prop_models,
                 env_lookup=env_lookup, opp_allowed_lookup=opp_allowed_lookup,
             )
             if result:
@@ -1755,6 +1794,16 @@ def main(year: int):
                       f"{' (with PFF numbers)' if getattr(config, 'PUBLISH_PFF_NUMBERS', False) else ''}")
         except Exception as e:
             print(f"  [warn] matchup grades skipped ({type(e).__name__}: {e})")
+        # 12/2026: bowl props are watch only (src/analysis/bowls.py). The kind
+        # changes too, so they never enter the official prop record.
+        n_bowl_props = 0
+        for p in props_out:
+            if bowls.held(p.get("start_time")) and (p.get("is_official_play") or p.get("play_kind") in ("rec_under", "rec_under_lean")):
+                n_bowl_props += bool(p.get("is_official_play"))
+                p["is_official_play"], p["is_watch_play"], p["bowl_watch"] = False, True, True
+                p["play_kind"] = str(p.get("play_kind")) + "_bowl"
+        if n_bowl_props:
+            print(f"  {n_bowl_props} bowl prop(s) moved from Official to Watch")
         official_keys = {(p.get("fixture_id"), p.get("player_name"), p.get("market_name"))
                          for p in props_out if p.get("is_official_play")}
         watch = _best_per([p for p in props_out if _eligible(p) and not p.get("is_official_play")
@@ -1802,7 +1851,7 @@ def main(year: int):
         for name_key, entry in player_form.items():
             if entry["games_played_prior"] < MIN_GAMES_FOR_FANTASY:
                 continue
-            result = project_player_fantasy(entry, schedule_df, opp_defense_lookup, prop_models,
+            result = project_player_fantasy(entry, opponent_schedule_df, opp_defense_lookup, prop_models,
                                             env_lookup=env_lookup, opp_allowed_lookup=opp_allowed_lookup)
             if result:
                 fantasy_out.append({
@@ -1823,10 +1872,17 @@ def main(year: int):
         print(f"  [warn] could not load prop market catalog: {e}")
         prop_market_catalog = []
 
+    bowl_watch = {}
+    try:
+        bowl_watch = bowls.update_log(games_out, full_schedule_df, _normalize_team_name, datetime.now(timezone.utc).isoformat())
+        print(f"  Bowl watch: {len(bowl_watch.get('plays', {}))} spread(s) logged")
+    except Exception as e:
+        print(f"  [warn] bowl watch skipped ({type(e).__name__}: {e})")
+
     print("Snapshotting today's line for any game that qualifies as a flagged spread play "
           "(CLV tracking — see src/analysis/clv.py)...")
     try:
-        n_snapshotted = clv_tracking.append_line_snapshots(games_out, schedule_df, config.CLV_SNAPSHOTS_PATH)
+        n_snapshotted = clv_tracking.append_line_snapshots(games_out, full_schedule_df, config.CLV_SNAPSHOTS_PATH)
         print(f"  {n_snapshotted} qualifying game(s) snapshotted to {config.CLV_SNAPSHOTS_PATH} "
               f"(threshold: {clv_tracking.SPREAD_EDGE_THRESHOLD_POINTS}+ point edge, same as the "
               f"dashboard's own flagged-play filter). Run scripts/compute_clv.py separately to grade "
@@ -1851,7 +1907,7 @@ def main(year: int):
         if _raw_td is None and prop_models:
             _raw_td = capture_raw_projections(prop_models)
         anytime_td_out, anytime_td_note = _atd.build(
-            player_form, schedule_df, opp_defense_lookup, prop_models, score_prop, _normalize_name,
+            player_form, opponent_schedule_df, opp_defense_lookup, prop_models, score_prop, _normalize_name,
             env_lookup=env_lookup, opp_allowed_lookup=opp_allowed_lookup,
             injury_lookup=lambda team, player: match_player(injury_index, team, player), raw=_raw_td)
     except Exception as e:
@@ -1889,6 +1945,8 @@ def main(year: int):
         "team_directory": build_team_directory(team_lookup),
         "games": games_out,
         "totals": totals_out,
+        "totals_watch": totals_watch,
+        "bowl_watch": {"spreads": list((bowl_watch.get("plays") or {}).values()), "record": bowls.record((bowl_watch.get("plays") or {}).values())},
         "totals_record": totals_record,
         "totals_backtest": totals_backtest,
         "props": props_out,

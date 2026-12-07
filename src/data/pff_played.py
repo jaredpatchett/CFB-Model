@@ -60,7 +60,7 @@ def played_status(season, items):
     try:
         kicks = [i["kick"] for i in items]
         weeks = {}
-        for w in pff.MODEL_WEEKS:
+        for w in list(pff.MODEL_WEEKS) + list(range(18, 34)):   # 12/2026: + bowls
             try:
                 g = pff.get_games(season, w)
             except Exception:

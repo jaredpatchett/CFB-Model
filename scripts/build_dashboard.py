@@ -859,6 +859,7 @@ def build_model_data(data: dict, backtest: dict = None, clv: dict = None) -> dic
             "evAwayPct": g.get("ev_away_pct"),
             "modelVersion": g.get("model_version"),
             "bowl": g.get("bowl"),
+            "bowlHold": g.get("bowl_hold"),
             "weather": g.get("weather"),
             "flagLine": line_hist.get((g.get("home_team"), g.get("away_team"), g.get("commence_time"))),
             "injHome": inj_home,
@@ -3199,7 +3200,9 @@ MATH_JS = """<script>
     // have no weather forecast until a few days out -- and that prior throws
     // 20+ point "edges" that were crowding real plays off the Bet Card.
     var waitingModel = edgeClears && priceInRange && isPositiveEV && !bigSpread && !isTrainedGame;
-    var qualifies = edgeClears && priceInRange && isPositiveEV && !bigSpread && isTrainedGame;
+    // 12/2026: bowls on hold (watch only / a QB not confirmed) are never plays.
+    var bowlWatch = !!game.bowlHold && edgeClears && priceInRange && isPositiveEV && !bigSpread && isTrainedGame;
+    var qualifies = edgeClears && priceInRange && isPositiveEV && !bigSpread && isTrainedGame && !game.bowlHold;
     // A moneyline pick that clears the probability-edge bar and passes the
     // price sanity check, but comes out negative on real dollar EV (or is
     // an underdog read the preseason-only model hasn't earned trust for
@@ -3236,6 +3239,7 @@ MATH_JS = """<script>
       sideEV: market === 'Moneyline' ? sideEV : null,
       qualifies: qualifies,
       waitingModel: waitingModel,
+      bowlWatch: bowlWatch,
       isFade: isFade,
       bigSpread: bigSpread,
       bigDogWatch: bigDogWatch,
@@ -4447,6 +4451,8 @@ RENDERER_JS = """<script>
     } else if (p.waitingModel) {
       s.kind = 'waiting'; s.label = 'WAITING ON MODEL'; s.color = 'var(--muted-3)';
       s.note = 'priced by preseason ratings only; becomes a play only if the in-season model still shows an edge once it can score this game';
+    } else if (p.bowlWatch) {
+      s.kind = 'bowlwatch'; s.label = 'WATCH · BOWL'; s.color = 'var(--blue-light)'; s.note = 'not a bet: ' + p.game.bowlHold;
     } else if (isNearEvenTarget(p)) {
       s.kind = 'target'; s.label = 'TARGET · NEAR-EVEN ML'; s.color = 'var(--green)'; s.note = 'model 65%+ at +100 to +150 — small stake';
     } else if (p.qualifies && bigDogML) {
@@ -5856,7 +5862,7 @@ RENDERER_JS = """<script>
       (nRemove ? ' &nbsp;&middot;&nbsp; <span class="bc-sum-rm">' + nRemove + ' in your tracker to take off</span>' : '') + '</div>' : '';
     return '' +
       '<div class="section-head mt-md"><div class="section-title"><div class="section-flag is-green"></div>' +
-      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() +
+      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() + renderBowlWatch() +
       (chg && chg.dropped.length ? '<div class="bc-dropped"><div class="bc-note-h">Dropped off since the last run (' + esc(chg.since) + ') &mdash; not a bet now</div>' +
         chg.dropped.map(function (x) {
           var t = bcDroppedTracked(x.p);
@@ -6063,7 +6069,7 @@ RENDERER_JS = """<script>
       _wxTeams = {};
       ((window.MODEL_DATA || {}).games || []).forEach(function (g) {
         if (!g || !g.weather) return;
-        [g.home, g.away, g.homeSchool, g.awaySchool].forEach(function (t) { if (t) _wxTeams[t] = g.weather; });
+        [g.home, g.away, g.homeSchool, g.awaySchool].forEach(function (t) { if (t && !_wxTeams[t]) _wxTeams[t] = g.weather; });
       });
     }
     var w = _wxTeams[r.team];
@@ -6085,8 +6091,8 @@ RENDERER_JS = """<script>
     if (!_bowlTeams) {
       _bowlTeams = {};
       ((window.MODEL_DATA || {}).games || []).forEach(function (g) {
-        if (!g || !g.bowl) return;
-        [g.home, g.away, g.homeSchool, g.awaySchool].forEach(function (t) { if (t) _bowlTeams[t] = g.bowl; });
+        if (!g) return;      // a team's NEXT game only (Army has Navy, then a bowl)
+        [g.home, g.away, g.homeSchool, g.awaySchool].forEach(function (t) { if (t && !(t in _bowlTeams)) _bowlTeams[t] = g.bowl || null; });
       });
     }
     return _bowlTeams[team] || null;
@@ -6491,6 +6497,23 @@ RENDERER_JS = """<script>
   function totOpenAttr(r) {
     var gi = totGameIndex(r);
     return gi < 0 ? '' : ' onclick="window.__cfbGoBreakdown(' + gi + ')" style="cursor:pointer" title="Open the game breakdown" ';
+  }
+  // 12/2026 (Rod): bowls are tracked, not bet, until the backtest says so.
+  function renderBowlWatch() {
+    var B = D.bowlWatch || {}, now = Date.now();
+    var rows = (D.games || []).map(function (g) { return M.priceGame(g, { market: 'Spread', minEdge: D.meta.minEdge, abbrOf: abbrOf }); })
+      .filter(function (p) { return p.bowlWatch && Date.parse(p.game.kickoffIso || '') > now; });
+    var tots = (D.totalsWatch || []).filter(function (r) { return Date.parse(r.kickoff) > now; });
+    if (!rows.length && !tots.length) return '';
+    var rec = B.record || {}, tr = (D.totalsRecord || {}).bowl || {};
+    var row = function (play, game, why) {
+      return '<div class="bc-drop-row"><span class="bc-pill is-pass">WATCH</span> <b>' + esc(play) + '</b> <span>' + esc(game) + '</span><div class="bc-note-s">' + esc(why) + '</div></div>';
+    };
+    return '<details class="bc-note" open><summary class="bc-note-h">&#127944; Bowl watch: tracked, not bets (' + (rows.length + tots.length) + ')</summary>' +
+      '<p class="bc-note-s">So far: spreads ' + (rec.w || 0) + '-' + (rec.l || 0) + ', totals ' + (tr.w || 0) + '-' + (tr.l || 0) + '. None count toward your record.</p>' +
+      rows.map(function (p) { return row(p.playLabel, abbrOf(p.game.away) + ' at ' + abbrOf(p.game.home) + ' \u00b7 ' + edgeKickoff(p.game), 'Edge ' + p.sideEdge.toFixed(1) + ' pts. ' + p.game.bowlHold); }).join('') +
+      tots.map(function (r) { return row((r.side === 'under' ? 'UNDER ' : 'OVER ') + r.line, abbrOf(r.away) + ' at ' + abbrOf(r.home) + ' \u00b7 ' + propKickoff(r.kickoff), 'Grade ' + r.grade + ', edge ' + Math.abs(r.edge).toFixed(1) + ' pts'); }).join('') +
+      '</details>';
   }
   function renderBetCardTotals() {
     var rows = D.totals || [];
@@ -9796,6 +9819,8 @@ def main():
     model_data["playGradeRecord"] = build_play_grade_record()
     # Game totals (11/2026): official overs/unders, their record, and the backtest.
     model_data["totals"] = data.get("totals") or []
+    model_data["totalsWatch"] = data.get("totals_watch") or []
+    model_data["bowlWatch"] = data.get("bowl_watch") or {}
     model_data["totalsRecord"] = data.get("totals_record") or {}
     model_data["totalsBacktest"] = data.get("totals_backtest") or {}
     model_data["totalsTiers"] = build_totals_tiers()

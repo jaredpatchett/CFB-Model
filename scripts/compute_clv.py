@@ -81,6 +81,10 @@ if __name__ == "__main__":
     for year in seasons:
         try:
             raw = cfbd.get_historical_lines(year)
+            try:      # 12/2026: bowls are a separate CFBD season type
+                raw = list(raw) + list(cfbd.get_historical_lines(year, season_type="postseason"))
+            except Exception as e:
+                print(f"[compute_clv] [note] no {year} postseason lines ({e})")
             df = cfbd.historical_lines_to_dataframe(raw)
             if not df.empty:
                 closing_frames.append(df)

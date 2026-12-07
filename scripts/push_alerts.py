@@ -32,6 +32,9 @@ import sys
 import urllib.request
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+from src.analysis import bowls
+
 GRADE_LOG = "docs/data/prop_grade_log.json"
 CARD_LOG = "docs/data/card_log.json"
 MAX_LINES = 14
@@ -102,7 +105,7 @@ def totals_changes(now):
     for p in (log.get("plays") or {}).values():
         h = p.get("h") or []
         start = _dt(p.get("kickoff"))
-        if not h or (start is not None and start <= now):
+        if not h or (start is not None and start <= now) or bowls.held(p.get("kickoff")):
             continue
         last = h[-1]
         this_run = last[0] == run_at

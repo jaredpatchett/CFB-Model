@@ -60,3 +60,8 @@ def require_keys(*names):
 # public. The A+ to F grade, the defense's rank and the box-score numbers
 # are published either way.
 PUBLISH_PFF_NUMBERS = False
+
+
+# Bowls and playoff games (12/2026, Rod): False = watch only -- logged and
+# graded, never official. See src/analysis/bowls.py.
+BOWL_BETS_LIVE = False

@@ -37,6 +37,8 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
+from src.analysis import bowls
+
 UNDER_MIN_EDGE = 3.0
 UNDER_MIN_LINE = 50.0
 OVER_MIN_EDGE = 7.0
@@ -317,7 +319,10 @@ def grade_results(log, schedule_df, normalize):
 
 def record(log):
     """Official totals record, overall / by grade / by side, plus graded plays."""
-    done = [p for p in log.get("plays", {}).values() if p.get("result")]
+    # 12/2026: bowls are watch only -- graded, but out of the official record.
+    every = [p for p in log.get("plays", {}).values() if p.get("result")]
+    done = [p for p in every if not bowls.held(p.get("kickoff"))]
+    bowl_done = [p for p in every if bowls.held(p.get("kickoff"))]
     def summ(lst):
         w = sum(1 for p in lst if p["result"] == "W"); l = sum(1 for p in lst if p["result"] == "L")
         u = sum(float(p.get("units") or 0) for p in lst)
@@ -330,7 +335,8 @@ def record(log):
                              "result": p["result"], "units": p.get("units")} for p in done),
                            key=lambda r: r["kickoff"], reverse=True)
     pending = [p for p in log.get("plays", {}).values() if not p.get("result") and (_final(p) or [0] * 6)[5]]
-    out["pending"] = len(pending)
+    out["pending"] = len([p for p in pending if not bowls.held(p.get("kickoff"))])
+    out["bowl"] = summ(bowl_done)
     out["since"] = min((p["first"]["at"] for p in log.get("plays", {}).values() if p.get("first")), default=None)
     return out
 

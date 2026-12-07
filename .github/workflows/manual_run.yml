@@ -269,6 +269,7 @@ jobs:
           [ -f docs/data/prop_grade_log.json ] && git add docs/data/prop_grade_log.json
           [ -f docs/data/fav_log.json ] && git add docs/data/fav_log.json
           [ -f docs/data/totals_log.json ] && git add docs/data/totals_log.json
+          [ -f docs/data/bowl_watch.json ] && git add docs/data/bowl_watch.json
           [ -f docs/data/player_positions.json ] && git add docs/data/player_positions.json
           [ -f docs/data/model_inputs_log.csv ] && git add docs/data/model_inputs_log.csv
           git diff --cached --quiet && echo "No changes to commit" || git commit -m "Update dashboard data + HTML [skip ci]"

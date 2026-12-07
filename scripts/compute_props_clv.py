@@ -393,15 +393,21 @@ def grade_state(state, now):
     for season in sorted({_season_of(r["start_time"]) for r in todo}):
         recs = [r for r in todo if _season_of(r["start_time"]) == season]
         try:
-            games = cfbd.get_games(season)
+            games = cfbd.get_games(season).assign(_stype="regular")
+            try:      # 12/2026: bowls are a separate CFBD season type
+                post = cfbd.get_games(season, season_type="postseason")
+                if not post.empty:
+                    games = pd.concat([games, post.assign(_stype="postseason")], ignore_index=True)
+            except Exception as e:
+                print(f"  [note] no postseason games for grading ({e})")
             games = games.assign(kick=pd.to_datetime(games["startDate"], utc=True, errors="coerce"))
             done = games[games["completed"] == True] if "completed" in games.columns else games       # noqa: E712
             kicks = sorted({pd.Timestamp(_ts(r["start_time"])) for r in recs})
             near = done[done["kick"].apply(lambda k: pd.notna(k) and any(abs(k - x) <= window for x in kicks))]
-            weeks = sorted(int(w) for w in near["week"].dropna().unique())
+            weeks = sorted({(t, int(w)) for t, w in zip(near["_stype"], near["week"]) if pd.notna(w)})
             if not weeks:
                 continue
-            parts = [cfbd.get_player_game_stats(season, wk) for wk in weeks]
+            parts = [cfbd.get_player_game_stats(season, wk, t) for t, wk in weeks]
             parts = [x for x in parts if x is not None and not x.empty]
             if not parts:
                 continue
