@@ -1,0 +1,68 @@
+name: Bowl lab (does the edge carry over to bowls?)
+
+# Manual trigger only. Grades the spread and totals models on past bowls and
+# playoff games. Does NOT touch the live model, the dashboard or the Bet Card.
+
+on:
+# walk-forward on 2023-2025 (+2026 so far), late-season games only, closing
+# and opening spreads. Does NOT touch the live model, the dashboard or the
+# Bet Card. Saves docs/data/preseason_lab.json and preseason_lab_detail.csv.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CFBD_API_KEY: ${{ secrets.CFBDATA_API_KEY }}
+      ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+      ODDSPAPI_API_KEY: ${{ secrets.PRIZEPICKS_API }}
+      YEARS: "2022 2023 2024 2025"
+      LAB_YEARS: "2019 2020 2021 2022 2023 2024 2025"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Restore only -- this run never saves a cache.
+      - name: Restore cached historical CFBD data
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: cfbd-raw-${{ env.YEARS }}-${{ github.run_id }}
+          restore-keys: |
+            cfbd-raw-${{ env.YEARS }}-
+            cfbd-raw-
+
+      - name: Fetch historical data (2019-2025)
+        run: python scripts/fetch_historical_data.py --years $LAB_YEARS
+
+      - name: Run the bowl lab
+        run: python -u scripts/bowl_lab.py --years $LAB_YEARS 2>&1 | tee docs/data/bowl_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/bowl_lab*
+          git diff --cached --quiet && echo "No changes to commit" && exit 0
+          git commit -m "Bowl lab results [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            if git merge -X ours --no-edit origin/main -m "Merge origin/main [skip ci]" && git push origin main; then
+              echo "Pushed on attempt $i"; break
+            fi
+            [ "$i" -eq 5 ] && echo "::error::Could not push results" && exit 1
+            sleep $((RANDOM % 10 + 5))
+          done
