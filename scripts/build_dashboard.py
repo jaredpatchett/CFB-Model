@@ -2464,6 +2464,18 @@ input, select, textarea { border-radius: var(--radius-sm) !important; }
 .bc-bowl { margin-left: 8px; font-size: 10px; font-weight: 800; color: #FFB020; border: 1px solid rgba(255,176,32,0.5); border-radius: 999px; padding: 1px 7px; vertical-align: middle; white-space: nowrap; cursor: help; }
 .bc-new { margin-left: 8px; font-size: 10px; font-weight: 900; letter-spacing: 0.06em; color: #06120A; background: var(--neon); border-radius: 999px; padding: 2px 7px; vertical-align: middle; }
 .bc-dropped { border: 1px solid rgba(255,122,89,0.45); background: rgba(255,122,89,0.06); border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 12.5px; color: var(--muted-2, #B6C2CF); }
+.bso-g { border-top: 1px solid rgba(255,255,255,0.08); padding: 10px 0; }
+.bso-g > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+details.bc-note .bso-g > summary::before { content: ""; }
+.bso-gap { min-width: 62px; text-align: center; font-weight: 800; font-size: 11px; border-radius: 6px; padding: 3px 6px; background: rgba(255,255,255,0.07); color: #B6C2CF; }
+.bso-gap.is-hot { background: var(--neon); color: #04120A; }
+.bso-t { display: grid; grid-template-columns: 130px 1fr; gap: 8px; align-items: center; width: 100%; font-size: 12.5px; }
+.bso-d i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 3px; background: #FF5A4F; }
+.bso-d i.is-l { background: transparent; border: 2px solid #FFB020; width: 7px; height: 7px; }
+.bso-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px; }
+.bso-p { font-size: 12px; padding: 1px 0; }
+.bso-p.is-out { color: #FF7A59; } .bso-p.is-out span { text-decoration: line-through; } .bso-p.is-likely { color: #FFB020; }
+@media (max-width: 600px) { .bso-cols { grid-template-columns: 1fr; } .bso-t { grid-template-columns: 110px 1fr; } }
 .bc-dropped .bc-note-h { color: #FF7A59; }
 .bc-drop-row { margin: 4px 0; }
 .bc-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
@@ -5862,7 +5874,7 @@ RENDERER_JS = """<script>
       (nRemove ? ' &nbsp;&middot;&nbsp; <span class="bc-sum-rm">' + nRemove + ' in your tracker to take off</span>' : '') + '</div>' : '';
     return '' +
       '<div class="section-head mt-md"><div class="section-title"><div class="section-flag is-green"></div>' +
-      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() + renderBowlWatch() +
+      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() + renderBowlStarters() + renderBowlWatch() +
       (chg && chg.dropped.length ? '<div class="bc-dropped"><div class="bc-note-h">Dropped off since the last run (' + esc(chg.since) + ') &mdash; not a bet now</div>' +
         chg.dropped.map(function (x) {
           var t = bcDroppedTracked(x.p);
@@ -6497,6 +6509,43 @@ RENDERER_JS = """<script>
   function totOpenAttr(r) {
     var gi = totGameIndex(r);
     return gi < 0 ? '' : ' onclick="window.__cfbGoBreakdown(' + gi + ')" style="cursor:pointer" title="Open the game breakdown" ';
+  }
+  // 12/2026 (Rod): who's missing regular starters in each bowl. A gap of 3+ is
+  // the one bowl angle that held up (50-26-3). Tracked apart from the record.
+  function renderBowlStarters() {
+    var B = D.bowlStarters || {}, now = Date.now();
+    var gs = (B.games || []).filter(function (g) { return Date.parse(g.kickoff) > now; });
+    if (!gs.length) return '';
+    var rec = B.record || {}, hot = gs.filter(function (g) { return g.qualifies; });
+    var dots = function (t) {
+      if (!t.known) return '<em>starters not on file</em>';
+      var s = ''; for (var i = 0; i < t.out; i++) s += '<i></i>';
+      for (i = 0; i < t.likely; i++) s += '<i class="is-l"></i>';
+      return s + (t.out ? ' <b>' + t.out + ' out</b>' : (t.likely ? '' : 'none reported')) + (t.likely ? ' ' + t.likely + ' in portal / unlikely' : '');
+    };
+    var list = function (t) {
+      return '<div><b>' + esc(t.school) + '</b>' + ['off', 'def'].map(function (u) {
+        return '<div class="bc-note-s" style="margin-top:6px">' + (u === 'off' ? 'Offense (no QB)' : 'Defense') + '</div>' +
+          t.starters.filter(function (p) { return p.unit === u; }).sort(function (a, b) { return (a.status === 'in') - (b.status === 'in'); }).map(function (p) {
+            return '<div class="bso-p is-' + p.status + '">' + esc(p.pos) + ' <span>' + esc(p.player) + '</span>' + (p.status !== 'in' ? ' \u00b7 ' + esc(p.why || '') + (p.as_of ? ' (' + esc(p.as_of) + ')' : '') : '') + '</div>';
+          }).join('');
+      }).join('') + '</div>';
+    };
+    var row = function (g) {
+      var t = g.side ? g[g.side] : null, ln = g.line;
+      var play = t && g.qualifies && ln !== null ? '<b>' + esc(t.school) + ' ' + (ln > 0 ? '+' : '') + (ln === 0 ? 'PK' : ln) + '</b>' : '<b>' + esc(g.bowl || 'Bowl game') + '</b>';
+      return '<details class="bso-g"><summary><span class="bso-gap' + (g.qualifies ? ' is-hot' : '') + '">' + (g.qualifies ? '&#128293; ' : '') + (g.gap === null ? 'GAP ?' : 'GAP ' + g.gap) + '</span>' + play +
+        '<span class="bc-note-s">' + esc(propKickoff(g.kickoff)) + '</span>' +
+        [g.away, g.home].map(function (x) { return '<div class="bso-t"><span>' + esc(x.school) + '</span><span class="bso-d">' + dots(x) + '</span></div>'; }).join('') +
+        '</summary><div class="bso-cols">' + list(g.away) + list(g.home) + '</div></details>';
+    };
+    var news = gs.filter(function (g) { return g.away.out + g.home.out + g.away.likely + g.home.likely > 0; });
+    var rest = gs.filter(function (g) { return news.indexOf(g) < 0; });
+    rest.sort(function (a, b) { return Date.parse(a.kickoff) - Date.parse(b.kickoff); });
+    return '<details class="bc-note" open><summary class="bc-note-h">&#127944; Bowl starters out: ' + hot.length + ' game' + (hot.length === 1 ? '' : 's') + ' with a 3+ gap</summary>' +
+      '<p class="bc-note-s">A gap of 3+ starters favors the fuller team (backtest 50-26-3). Recheck both teams&rsquo; news before betting. Tracked so far: ' + (rec.w || 0) + '-' + (rec.l || 0) + (rec.p ? '-' + rec.p : '') + ', not in your official record. Tap a game for names.</p>' +
+      news.map(row).join('') +
+      (rest.length ? '<details class="bso-g"><summary><span class="bc-note-s">+ ' + rest.length + ' bowls with no starters reported out</span></summary>' + rest.map(row).join('') + '</details>' : '') + '</details>';
   }
   // 12/2026 (Rod): bowls are tracked, not bet, until the backtest says so.
   function renderBowlWatch() {
@@ -9821,6 +9870,11 @@ def main():
     model_data["totals"] = data.get("totals") or []
     model_data["totalsWatch"] = data.get("totals_watch") or []
     model_data["bowlWatch"] = data.get("bowl_watch") or {}
+    try:     # 12/2026: bowl starters-out tracker (scripts/bowl_starters.py)
+        with open("docs/data/bowl_starters.json") as f:
+            model_data["bowlStarters"] = {k: v for k, v in json.load(f).items() if k in ("updated", "regulars_at", "games", "record")}
+    except Exception:
+        model_data["bowlStarters"] = {}
     model_data["totalsRecord"] = data.get("totals_record") or {}
     model_data["totalsBacktest"] = data.get("totals_backtest") or {}
     model_data["totalsTiers"] = build_totals_tiers()
