@@ -1,0 +1,5 @@
+  regulars for 80 of 80 bowl teams; missing []
+  portal: 832 entries since Nov 1
+  news on players who aren't regulars: ['Alabama: zabien brown', 'Iowa: kamari moulton', 'Texas: kobe black', 'Texas: trevor goosby', 'Texas: hero kanu', 'Texas: hollywood smothers', 'Texas: nick townsend', 'Washington: julian mcmahan', 'Illinois: kaden feagin', 'South Carolina: nyck harbor', 'South Carolina: matt fuller', 'Clemson: corian gipson', 'Oregon: trent ferguson', 'Oregon: teitum tuioti', 'Louisville: isaac brown', 'Nebraska: andrew marshall', 'Nebraska: jahsear whittington', 'LSU: whit weeks', 'LSU: aidan anding', 'LSU: charles ross', 'LSU: phillip wright', 'Iowa State: cody jackson', 'Iowa State: dominic overby']
+  gap 1  Cincinnati (0+0) at Alabama (1+0)
+  gap 1  Wyoming (1+1) at Tulane (0+0)
