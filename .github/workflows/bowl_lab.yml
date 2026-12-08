@@ -44,7 +44,7 @@ jobs:
         run: python scripts/fetch_historical_data.py --years $LAB_YEARS
 
       - name: Run the bowl lab
-        run: python -u scripts/bowl_lab2.py 2>&1 | tee docs/data/bowl_lab2_log.txt; test ${PIPESTATUS[0]} -eq 0
+        run: python -u scripts/bowl_lab3.py 2>&1 | tee docs/data/bowl_lab3_log.txt; test ${PIPESTATUS[0]} -eq 0
 
       - name: Commit results
         if: always()
