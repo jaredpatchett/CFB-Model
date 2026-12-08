@@ -1,0 +1,163 @@
+{
+ "teams": 428,
+ "top_third_cut": 3.0,
+ "corr": 0.223,
+ "avg_missing": 2.49,
+ "line_move_toward_fuller": [
+  37,
+  1.43
+ ],
+ "luck": 0.275,
+ "rules": {
+  "regulars gap 1+": {
+   "group": "regulars gap 1+",
+   "n": 174,
+   "record": "95-75-4",
+   "hit_rate": 0.559,
+   "units": 11.36,
+   "roi": 0.065,
+   "z": 0.92,
+   "roi_by_period": {
+    "2021": 0.096,
+    "2022": -0.016,
+    "2023": -0.045,
+    "2024": 0.222,
+    "2025": 0.074
+   },
+   "pass": true
+  },
+  "regulars gap 2+": {
+   "group": "regulars gap 2+",
+   "n": 112,
+   "record": "65-44-3",
+   "hit_rate": 0.596,
+   "units": 15.09,
+   "roi": 0.135,
+   "z": 1.54,
+   "roi_by_period": {
+    "2021": 0.174,
+    "2022": -0.045,
+    "2023": 0.053,
+    "2024": 0.166,
+    "2025": 0.379
+   },
+   "pass": true
+  },
+  "regulars gap 3+": {
+   "group": "regulars gap 3+",
+   "n": 79,
+   "record": "50-26-3",
+   "hit_rate": 0.658,
+   "units": 19.45,
+   "roi": 0.246,
+   "z": 2.44,
+   "roi_by_period": {
+    "2021": 0.375,
+    "2022": -0.045,
+    "2023": 0.364,
+    "2024": 0.066,
+    "2025": 0.432
+   },
+   "pass": true
+  },
+  "regulars gap 4+": {
+   "group": "regulars gap 4+",
+   "n": 41,
+   "record": "29-11-1",
+   "hit_rate": 0.725,
+   "units": 15.36,
+   "roi": 0.375,
+   "z": 2.81,
+   "roi_by_period": {
+    "2021": 0.718,
+    "2022": -0.045,
+    "2023": 0.697,
+    "2024": -0.04,
+    "2025": 0.364
+   },
+   "pass": true
+  },
+  "regulars gap 5+": {
+   "group": "regulars gap 5+",
+   "n": 21,
+   "record": "15-6-0",
+   "hit_rate": 0.714,
+   "units": 7.64,
+   "roi": 0.364,
+   "z": 1.89,
+   "roi_by_period": {
+    "2021": 0.591,
+    "2022": 0.273,
+    "2023": 0.909,
+    "2024": -0.045,
+    "2025": 0.432
+   },
+   "pass": false
+  },
+  "PRIMARY top third": {
+   "group": "PRIMARY top third",
+   "n": 79,
+   "record": "50-26-3",
+   "hit_rate": 0.658,
+   "units": 19.45,
+   "roi": 0.246,
+   "z": 2.44,
+   "roi_by_period": {
+    "2021": 0.375,
+    "2022": -0.045,
+    "2023": 0.364,
+    "2024": 0.066,
+    "2025": 0.432
+   },
+   "pass": true
+  },
+  "coach only, no 2+ starter gap agreeing": {
+   "group": "coach only, no 2+ starter gap agreeing",
+   "n": 29,
+   "record": "13-16-0",
+   "hit_rate": 0.448,
+   "units": -4.18,
+   "roi": -0.144,
+   "z": -0.8,
+   "roi_by_period": {
+    "2021": 0.145,
+    "2022": -0.045,
+    "2023": -0.364,
+    "2024": -0.364,
+    "2025": -0.152
+   },
+   "pass": false
+  },
+  "coach and 2+ starter gap agree": {
+   "group": "coach and 2+ starter gap agree",
+   "n": 22,
+   "record": "16-5-1",
+   "hit_rate": 0.762,
+   "units": 9.55,
+   "roi": 0.434,
+   "z": 2.49,
+   "roi_by_period": {
+    "2021": 0.527,
+    "2022": -1.0,
+    "2023": 0.636,
+    "2024": -0.03,
+    "2025": 0.591
+   },
+   "pass": false
+  },
+  "primary vs the open": {
+   "group": "primary vs the open",
+   "n": 27,
+   "record": "21-6-0",
+   "hit_rate": 0.778,
+   "units": 13.09,
+   "roi": 0.485,
+   "z": 3.11,
+   "roi_by_period": {
+    "2023": 0.455,
+    "2024": 0.591
+   },
+   "pass": false
+  }
+ }
+}
