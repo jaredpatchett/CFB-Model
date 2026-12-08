@@ -17,6 +17,7 @@ jobs:
       CFBD_API_KEY: ${{ secrets.CFBDATA_API_KEY }}
       ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
       ODDSPAPI_API_KEY: ${{ secrets.PRIZEPICKS_API }}
+      PFF_API_KEY: ${{ secrets.PFF_API_KEY || secrets.CFB_API_KEY }}
       YEARS: "2022 2023 2024 2025"
       LAB_YEARS: "2019 2020 2021 2022 2023 2024 2025"
     steps:
@@ -29,35 +30,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # Restore only -- this run never saves a cache.
-      - name: Restore cached historical CFBD data
-        uses: actions/cache/restore@v4
-        with:
-          path: data/raw
-          key: cfbd-raw-${{ env.YEARS }}-${{ github.run_id }}
-          restore-keys: |
-            cfbd-raw-${{ env.YEARS }}-
-            cfbd-raw-
-
-      - name: Fetch historical data (2019-2025)
-        run: python scripts/fetch_historical_data.py --years $LAB_YEARS
-
-      - name: Run the bowl lab
-        run: python -u scripts/bowl_lab.py --years $LAB_YEARS 2>&1 | tee docs/data/bowl_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
-
+      - name: Check
+        run: python -u scripts/bowl_starters.py 2>&1 | tee docs/data/bowl_starters_log.txt
       - name: Commit results
-        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/data/bowl_lab*
-          git diff --cached --quiet && echo "No changes to commit" && exit 0
-          git commit -m "Bowl lab results [skip ci]"
-          for i in 1 2 3 4 5; do
-            git fetch origin main
-            if git merge -X ours --no-edit origin/main -m "Merge origin/main [skip ci]" && git push origin main; then
-              echo "Pushed on attempt $i"; break
-            fi
-            [ "$i" -eq 5 ] && echo "::error::Could not push results" && exit 1
-            sleep $((RANDOM % 10 + 5))
-          done
+          git add docs/data/bowl_starters*
+          git commit -m "starters check [skip ci]"
+          git push origin HEAD:claude/bowl-starters-check
