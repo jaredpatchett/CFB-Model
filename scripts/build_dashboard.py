@@ -2466,7 +2466,7 @@ input, select, textarea { border-radius: var(--radius-sm) !important; }
 .bc-dropped { border: 1px solid rgba(255,122,89,0.45); background: rgba(255,122,89,0.06); border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 12.5px; color: var(--muted-2, #B6C2CF); }
 .bso-g { border-top: 1px solid rgba(255,255,255,0.08); padding: 10px 0; }
 .bso-g > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
-details.bc-note .bso-g > summary::before { content: ""; }
+details.bc-note .bso-g > summary::before, details.bc-note[open] .bso-g > summary::before { content: none; }
 .bso-gap { min-width: 62px; text-align: center; font-weight: 800; font-size: 11px; border-radius: 6px; padding: 3px 6px; background: rgba(255,255,255,0.07); color: #B6C2CF; }
 .bso-gap.is-hot { background: var(--neon); color: #04120A; }
 .bso-t { display: grid; grid-template-columns: 130px 1fr; gap: 8px; align-items: center; width: 100%; font-size: 12.5px; }
@@ -6534,7 +6534,7 @@ RENDERER_JS = """<script>
     var row = function (g) {
       var t = g.side ? g[g.side] : null, ln = g.line;
       var play = t && g.qualifies && ln !== null ? '<b>' + esc(t.school) + ' ' + (ln > 0 ? '+' : '') + (ln === 0 ? 'PK' : ln) + '</b>' : '<b>' + esc(g.bowl || 'Bowl game') + '</b>';
-      return '<details class="bso-g"><summary><span class="bso-gap' + (g.qualifies ? ' is-hot' : '') + '">' + (g.qualifies ? '&#128293; ' : '') + (g.gap === null ? 'GAP ?' : 'GAP ' + g.gap) + '</span>' + play +
+      return '<details class="bso-g"><summary><span class="bso-gap' + (g.qualifies ? ' is-hot' : '') + '">' + (g.qualifies ? '&#128293; ' : '') + (g.gap === null ? 'GAP ?' : g.possible ? 'MAYBE ' + g.possible : 'GAP ' + g.gap) + '</span>' + play +
         '<span class="bc-note-s">' + esc(propKickoff(g.kickoff)) + '</span>' +
         [g.away, g.home].map(function (x) { return '<div class="bso-t"><span>' + esc(x.school) + '</span><span class="bso-d">' + dots(x) + '</span></div>'; }).join('') +
         '</summary><div class="bso-cols">' + list(g.away) + list(g.home) + '</div></details>';
@@ -6543,7 +6543,7 @@ RENDERER_JS = """<script>
     var rest = gs.filter(function (g) { return news.indexOf(g) < 0; });
     rest.sort(function (a, b) { return Date.parse(a.kickoff) - Date.parse(b.kickoff); });
     return '<details class="bc-note" open><summary class="bc-note-h">&#127944; Bowl starters out: ' + hot.length + ' game' + (hot.length === 1 ? '' : 's') + ' with a 3+ gap</summary>' +
-      '<p class="bc-note-s">A gap of 3+ starters favors the fuller team (backtest 50-26-3). Recheck both teams&rsquo; news before betting. Tracked so far: ' + (rec.w || 0) + '-' + (rec.l || 0) + (rec.p ? '-' + rec.p : '') + ', not in your official record. Tap a game for names.</p>' +
+      '<p class="bc-note-s">A gap of 3+ starters favors the fuller team (backtest 50-26-3). Recheck both teams&rsquo; news before betting. Tracked so far: ' + (rec.w || 0) + '-' + (rec.l || 0) + (rec.p ? '-' + rec.p : '') + ', not in your official record. MAYBE means it reaches 3+ if the portal players sit. Tap a game for names.</p>' +
       news.map(row).join('') +
       (rest.length ? '<details class="bso-g"><summary><span class="bc-note-s">+ ' + rest.length + ' bowls with no starters reported out</span></summary>' + rest.map(row).join('') + '</details>' : '') + '</details>';
   }

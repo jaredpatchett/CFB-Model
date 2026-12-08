@@ -182,6 +182,9 @@ def main():
         line = g.get("spread_home")
         r = {"kickoff": g["commence_time"], "bowl": g.get("bowl"), "home": t["home"], "away": t["away"], "gap": abs(gap) if both else None,
              "side": side, "line": None if side is None or line is None else (line if side == "home" else -line), "qualifies": bool(both and abs(gap) >= GAP)}
+        pg = (t["away"]["out"] + t["away"]["likely"] - t["home"]["out"] - t["home"]["likely"]) if both else 0
+        # could reach the gap if everyone listed as likely really sits
+        r["possible"] = abs(pg) if abs(pg) >= GAP and not r["qualifies"] else None
         rows.append(r)
         key = f"{g['home']}|{g['away']}|{g['commence_time'][:10]}"
         # Followed to kickoff and graded at the last line seen (the backtest is at the close).
@@ -202,13 +205,13 @@ def main():
                 team = p[p["side"]]
                 c = (x.homePoints - x.awayPoints) * (1 if x.homeTeam == team else -1) + p["line"]
                 p["result"] = "P" if c == 0 else ("W" if c > 0 else "L")
-    rows.sort(key=lambda r: (-(r["gap"] or 0), r["kickoff"]))
+    rows.sort(key=lambda r: (not r["qualifies"], -(r["possible"] or 0), -(r["gap"] or 0), r["kickoff"]))
     res = Counter(p.get("result") for p in plays.values())
     json.dump({"updated": datetime.now(timezone.utc).isoformat(), "regulars_at": regs_at, "portal_ok": portal_ok, "gap_needed": GAP, "games": rows,
                "record": {k.lower(): res.get(k, 0) for k in "WLP"}, "plays": plays, "regulars": regs, "not_regulars": unmatched}, open(OUT, "w"), indent=1)
     print("  news on players who aren't regulars:", unmatched)
     for r in rows:
-        if r["gap"]:
+        if r["gap"] or r["possible"]:
             print(f"  gap {r['gap']}  {r['away']['school']} ({r['away']['out']}+{r['away']['likely']}) at {r['home']['school']} ({r['home']['out']}+{r['home']['likely']})")
 
 
