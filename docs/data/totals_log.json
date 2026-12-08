@@ -3955,6 +3955,14 @@
      -4.9,
      "B",
      1
+    ],
+    [
+     "2026-12-08T01:12:57.066957+00:00",
+     64.5,
+     58.6,
+     -5.9,
+     "B",
+     1
     ]
    ],
    "weather": null,
@@ -3988,10 +3996,18 @@
      -3.3,
      "B",
      1
+    ],
+    [
+     "2026-12-08T01:12:57.066957+00:00",
+     58.5,
+     55.2,
+     -3.3,
+     "B",
+     1
     ]
    ],
    "weather": null,
-   "book": "fanduel"
+   "book": "draftkings"
   },
   "Pittsburgh Panthers|James Madison Dukes|2026-12-26T19:00:00Z|under": {
    "home": "Pittsburgh Panthers",
@@ -4021,10 +4037,18 @@
      -4.4,
      "B",
      1
+    ],
+    [
+     "2026-12-08T01:12:57.066957+00:00",
+     51.5,
+     50.1,
+     -1.4,
+     "B",
+     0
     ]
    ],
    "weather": null,
-   "book": "fanduel"
+   "book": "draftkings"
   },
   "Utah Utes|Texas Tech Red Raiders|2026-12-31T00:30:00Z|under": {
    "home": "Utah Utes",
@@ -4055,7 +4079,32 @@
     "game_indoors": true
    },
    "book": "draftkings"
+  },
+  "Ole Miss Rebels|USC Trojans|2026-12-31T20:45:00Z|under": {
+   "home": "Ole Miss Rebels",
+   "away": "USC Trojans",
+   "home_school": "Ole Miss",
+   "away_school": "USC",
+   "kickoff": "2026-12-31T20:45:00Z",
+   "side": "under",
+   "first": {
+    "at": "2026-12-08T01:12:57.066957+00:00",
+    "line": 58.5,
+    "pred": 55.3
+   },
+   "h": [
+    [
+     "2026-12-08T01:12:57.066957+00:00",
+     58.5,
+     55.3,
+     -3.2,
+     "B",
+     1
+    ]
+   ],
+   "weather": null,
+   "book": "draftkings"
   }
  },
- "updated": "2026-12-07T17:08:55.471076+00:00"
+ "updated": "2026-12-08T01:12:57.066957+00:00"
 }
