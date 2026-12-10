@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T23:31:01.192445+00:00",
- "regulars_at": "2026-12-08T23:28:16.869301+00:00",
+ "updated": "2026-12-10T02:32:00.200326+00:00",
+ "regulars_at": "2026-12-10T02:31:10.995299+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -1034,9 +1034,9 @@
       "player": "Tyson Williams",
       "pos": "CB",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-09"
      },
      {
       "player": "Ashton Williams",
@@ -1120,7 +1120,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "away": {
     "school": "Kennesaw State",
@@ -1844,9 +1844,9 @@
       "player": "Ethan Hubbard",
       "pos": "T",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-08"
      },
      {
       "player": "Shalik Hubbard",
@@ -1978,7 +1978,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
@@ -5407,9 +5407,9 @@
       "player": "Davion Hurth",
       "pos": "G",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-08"
      },
      {
       "player": "AJ Wilson",
@@ -5525,7 +5525,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
@@ -8200,9 +8200,9 @@
       "player": "Ayden Greene",
       "pos": "WR",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-08"
      },
      {
       "player": "Jaquez White",
@@ -8286,7 +8286,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "away": {
     "school": "Army",
@@ -10864,9 +10864,9 @@
       "player": "Joshua Bates",
       "pos": "C",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-08"
      },
      {
       "player": "PJ Williams",
@@ -11006,7 +11006,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
