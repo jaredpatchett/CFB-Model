@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T02:32:00.200326+00:00",
- "regulars_at": "2026-12-10T02:31:10.995299+00:00",
+ "updated": "2026-12-11T05:26:51.314680+00:00",
+ "regulars_at": "2026-12-11T05:25:46.904237+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -1114,13 +1114,13 @@
       "player": "Devin Robinson",
       "pos": "CB",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-09"
      }
     ],
     "out": 0,
-    "likely": 1
+    "likely": 2
    },
    "away": {
     "school": "Kennesaw State",
@@ -4163,9 +4163,9 @@
       "player": "Daeh McCullough",
       "pos": "S",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-09"
      },
      {
       "player": "Domanick Moon",
@@ -4201,7 +4201,7 @@
      }
     ],
     "out": 0,
-    "likely": 1
+    "likely": 2
    },
    "gap": 0,
    "side": null,
@@ -5118,9 +5118,9 @@
       "player": "Caden Jensen",
       "pos": "TE",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-09"
      },
      {
       "player": "Brock Chappell",
@@ -5228,7 +5228,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
@@ -12806,9 +12806,9 @@
       "player": "Braden Smith",
       "pos": "C",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-09"
      },
      {
       "player": "Makai Sat",
@@ -12924,7 +12924,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
