@@ -43,21 +43,14 @@ jobs:
         run: python scripts/fetch_historical_data.py --years $LAB_YEARS
 
       - name: Run the bowl lab
-        run: python -u scripts/bowl_lab.py --years $LAB_YEARS 2>&1 | tee docs/data/bowl_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
+        run: python -u scripts/big_games_lab.py 2>&1 | tee docs/data/big_games_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
 
       - name: Commit results
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/data/bowl_lab*
+          git add docs/data/big_games_lab*
           git diff --cached --quiet && echo "No changes to commit" && exit 0
           git commit -m "Bowl lab results [skip ci]"
-          for i in 1 2 3 4 5; do
-            git fetch origin main
-            if git merge -X ours --no-edit origin/main -m "Merge origin/main [skip ci]" && git push origin main; then
-              echo "Pushed on attempt $i"; break
-            fi
-            [ "$i" -eq 5 ] && echo "::error::Could not push results" && exit 1
-            sleep $((RANDOM % 10 + 5))
-          done
+          git push origin HEAD:claude/big-games-lab
