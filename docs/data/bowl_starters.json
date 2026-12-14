@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T03:46:07.829210+00:00",
- "regulars_at": "2026-12-14T03:41:27.575311+00:00",
+ "updated": "2026-12-14T17:53:25.945984+00:00",
+ "regulars_at": "2026-12-14T17:52:00.823205+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -1958,182 +1958,6 @@
    "kickoff": "2026-12-17T00:30:00Z",
    "bowl": "TransPerfect San Juan Bowl",
    "home": {
-    "school": "Fresno State",
-    "known": true,
-    "starters": [
-     {
-      "player": "Brayden Walton",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ben Baker",
-      "pos": "C",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Rolan Fullwood",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jonah Leaupepetele",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Josiah Freeman",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ethan Dasmann",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jake Appleget",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Gavin Correia",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ezekiel Avit",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Bryson Donelson",
-      "pos": "HB",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kiontre Harris",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Gerayas Grimes",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Simeon Harris",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Dylan Hampsten",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "K'vion Thunderbird",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Tytus Khajavi",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Loyall Mouzon",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Mordecai Hines",
-      "pos": "DI",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-04"
-     },
-     {
-      "player": "Martin Owusu",
-      "pos": "DI",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-07"
-     },
-     {
-      "player": "Maverick Noonan",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Deijon Laffitte",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     }
-    ],
-    "out": 0,
-    "likely": 2
-   },
-   "away": {
     "school": "South Alabama",
     "known": true,
     "starters": [
@@ -2308,6 +2132,182 @@
     ],
     "out": 0,
     "likely": 1
+   },
+   "away": {
+    "school": "Fresno State",
+    "known": true,
+    "starters": [
+     {
+      "player": "Brayden Walton",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Ben Baker",
+      "pos": "C",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Rolan Fullwood",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Jonah Leaupepetele",
+      "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Josiah Freeman",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Ethan Dasmann",
+      "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Jake Appleget",
+      "pos": "TE",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Gavin Correia",
+      "pos": "TE",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Ezekiel Avit",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Bryson Donelson",
+      "pos": "HB",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Kiontre Harris",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Gerayas Grimes",
+      "pos": "S",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Simeon Harris",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Dylan Hampsten",
+      "pos": "ED",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "K'vion Thunderbird",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Tytus Khajavi",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Loyall Mouzon",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Mordecai Hines",
+      "pos": "DI",
+      "unit": "def",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-04"
+     },
+     {
+      "player": "Martin Owusu",
+      "pos": "DI",
+      "unit": "def",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-07"
+     },
+     {
+      "player": "Maverick Noonan",
+      "pos": "ED",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Deijon Laffitte",
+      "pos": "DI",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     }
+    ],
+    "out": 0,
+    "likely": 2
    },
    "gap": 0,
    "side": null,
@@ -5487,9 +5487,9 @@
       "player": "Brent Gordon Jr.",
       "pos": "CB",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-08"
      },
      {
       "player": "Avery Demery",
@@ -5557,7 +5557,7 @@
      }
     ],
     "out": 0,
-    "likely": 1
+    "likely": 2
    },
    "gap": 0,
    "side": null,
@@ -7903,9 +7903,9 @@
       "player": "Nasir Williams",
       "pos": "WR",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-14"
      },
      {
       "player": "Jaion Jackson",
@@ -7989,7 +7989,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "away": {
     "school": "Marshall",
