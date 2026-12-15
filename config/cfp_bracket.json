@@ -1,0 +1,18 @@
+{
+  "season": 2026,
+  "note": "12-team College Football Playoff bracket (12/2026, Rod). Seeds 1-4 get a bye. First round is on the higher seed's campus; quarterfinals on are neutral site. School names must match CFBD's 'school' field. For fun only -- never feeds the Bet Card.",
+  "seeds": {
+    "1": "Georgia",
+    "2": "Oklahoma",
+    "3": "Notre Dame",
+    "4": "Wake Forest",
+    "5": "Texas",
+    "6": "Tennessee",
+    "7": "Miami",
+    "8": "BYU",
+    "9": "Indiana",
+    "10": "Texas Tech",
+    "11": "Iowa",
+    "12": "Boise State"
+  }
+}

@@ -1936,6 +1936,52 @@ def main(year: int):
 
     teams_out = build_teams_export(games_out, team_lookup, sp_lookup, sp_splits_lookup, pace_returning_lookup)
 
+    # ---- CFP bracket (12/2026, Rod -- for fun only, never feeds the Bet Card) ----
+    # Prices every possible matchup of the 12 playoff teams with the same
+    # model chain as the real games (upgraded -> backup -> preseason prior),
+    # so the dashboard's CFP Bracket tab can simulate the bracket.
+    cfp_out = None
+    try:
+        from src.analysis import cfp as _cfp
+        _bracket = _cfp.load_bracket()
+        if _bracket and prior is not None:
+            def _cfp_score(home, away, neutral):
+                hr, ar = match_sp_rating(home, sp_lookup), match_sp_rating(away, sp_lookup)
+                if hr is None or ar is None:
+                    return None
+                wx = dict(bowls.NEUTRAL_WEATHER)
+                # Unscheduled games: a kickoff well past the title game caps both
+                # teams' rest at the same 21 days, i.e. rest_diff = 0 (no team
+                # gets a rest edge for a game whose date isn't known yet).
+                args = dict(pace_returning=pace_returning_lookup, core_ratings=core_ratings_lookup,
+                            weather=wx, v2_lookup=v2_lookup, qb_out=qb_out,
+                            kickoff=f"{season_year + 1}-03-01T00:00:00Z")
+                for mdl, tag in ((trained_model, "trained_model"), (trained_model_v1, "trained_model")):
+                    if mdl is None:
+                        continue
+                    m = score_with_trained_model(home, away, hr, ar, bool(neutral), current_season_form, mdl, **args)
+                    if m is not None:
+                        base, sd, src = m, mdl.residual_std, tag
+                        break
+                else:
+                    base = fo.preseason_predicted_margin(hr - ar, prior, neutral_site=bool(neutral))
+                    sd, src = prior["residual_std"], "preseason_prior"
+                hov, aov = get_team_override(home, injury_overrides), get_team_override(away, injury_overrides)
+                base += (hov["points"] if hov else 0.0) - (aov["points"] if aov else 0.0)
+                return base, sd, src
+
+            def _cfp_meta(school):
+                m = match_team(school, team_lookup)
+                return {"logo": m.get("logo"), "color": m.get("color"), "abbr": derive_abbr(school, m.get("abbreviation"))}
+
+            cfp_out = _cfp.build(_bracket, _cfp_score, _cfp_meta, post_df=post_df,
+                                 norm=_normalize_team_name, games_out=games_out)
+            print(f"  CFP bracket: {len(cfp_out['pairs'])} of 66 matchups priced, "
+                  f"{len(cfp_out['results'])} game(s) final"
+                  + (f", missing {cfp_out['missing']}" if cfp_out["missing"] else ""))
+    except Exception as e:
+        print(f"  [warn] CFP bracket skipped ({type(e).__name__}: {e})")
+
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "team_metadata_year": year,
@@ -1947,6 +1993,7 @@ def main(year: int):
         "totals": totals_out,
         "totals_watch": totals_watch,
         "bowl_watch": {"spreads": list((bowl_watch.get("plays") or {}).values()), "record": bowls.record((bowl_watch.get("plays") or {}).values())},
+        "cfp": cfp_out,
         "totals_record": totals_record,
         "totals_backtest": totals_backtest,
         "props": props_out,

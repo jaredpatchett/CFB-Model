@@ -2670,6 +2670,36 @@ body.pc-lock { overflow: hidden; }
 .td-def.is-soft { color: var(--neon); border-color: rgba(57,240,122,0.5); background: rgba(57,240,122,0.08); }
 .td-def.is-tough { color: var(--red); border-color: rgba(255,82,82,0.45); background: rgba(255,82,82,0.07); }
 
+/* ===== CFP Bracket (12/2026, Rod): black and gold, for fun ===== */
+.cfp { --gold: #D9B45A; --gold-hi: #F4DC94; --gold-lo: #8E6B22; }
+.cfp-frame { position: relative; background: radial-gradient(ellipse at 50% 0%, #1b1710 0%, #0b0a08 55%, #070706 100%); border: 2px solid var(--gold); border-radius: 4px;
+  box-shadow: 0 0 0 5px #0b0a08, 0 0 0 6px rgba(217,180,90,0.45), 0 18px 50px rgba(0,0,0,0.55); padding: 10px; margin: 8px 6px 22px; }
+.cfp-frame::before { content: ''; position: absolute; inset: 7px; border: 1px solid rgba(217,180,90,0.35); pointer-events: none; }
+.cfp-swipe { display: none; }
+@media (max-width: 760px) { .cfp-swipe { display: block; font-family: var(--font-display); font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #D9B45A; padding: 6px 10px 2px; } }
+.cfp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cfp-svg { display: block; width: 100%; min-width: 760px; height: auto; }
+.cfp-svg .slot { cursor: pointer; }
+.cfp-svg .slot:hover .bar { filter: brightness(1.25); }
+.cfp-svg .slot.is-locked { cursor: default; }
+.cfp-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 2px 6px 12px; }
+.cfp-bar .cfp-note { font-size: 12px; color: var(--muted); max-width: 760px; line-height: 1.5; }
+.cfp-btn { font-family: var(--font-display); font-weight: 800; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+  background: linear-gradient(180deg, var(--gold-hi), var(--gold) 55%, var(--gold-lo)); color: #120e05; border: none; padding: 7px 14px; border-radius: 2px; }
+.cfp-btn.is-ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+.cfp-odds { border: 1px solid rgba(217,180,90,0.45); background: #0d0c0a; border-radius: 4px; margin: 0 6px 24px; overflow-x: auto; }
+.cfp-odds h3 { font-family: var(--font-display); font-weight: 800; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin: 0; padding: 12px 14px 8px; }
+.cfp-odds table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+.cfp-odds th { font-family: var(--font-display); font-weight: 700; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-2); text-align: right; padding: 7px 12px; border-bottom: 1px solid rgba(217,180,90,0.25); }
+.cfp-odds th:first-child, .cfp-odds td:first-child { text-align: left; }
+.cfp-odds td { text-align: right; padding: 7px 12px; border-bottom: 1px solid #1d1a14; font-family: var(--font-data); }
+.cfp-odds td.team { font-family: var(--font-display); font-weight: 700; font-size: 15px; letter-spacing: 0.03em; display: flex; align-items: center; gap: 8px; }
+.cfp-odds td.team img { width: 22px; height: 22px; object-fit: contain; }
+.cfp-odds .sd { display: inline-block; min-width: 22px; text-align: center; border: 1px solid var(--gold); color: var(--gold); font-size: 11px; padding: 1px 3px; }
+.cfp-odds td.champ { color: var(--gold-hi); font-weight: 700; }
+.cfp-odds .out { color: var(--muted-4); }
+.cfp-odds tr.is-elim td { opacity: 0.45; }
+
 /* ===== Phones (11/2026): bottom tab bar, cards instead of wide tables ===== */
 .navm { display: none; }
 @media (max-width: 760px) {
@@ -3502,6 +3532,7 @@ RENDERER_JS = """<script>
     { id: 'injuries', label: 'Injury Report', group: 'Research' },
     { id: 'tracker', label: 'My Tracker', group: 'Results' },
     { id: 'performance', label: 'Model Performance', group: 'Results' },
+    { id: 'cfp', label: 'CFP Bracket', group: 'Postseason' },
   ];
 
   // Icon set for the nav and stat cards (11/2026 reskin). Simple line
@@ -3519,6 +3550,7 @@ RENDERER_JS = """<script>
     injuries: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/>',
     tracker: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/>',
     performance: '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/>',
+    cfp: '<path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/><path d="M12 14v4M8 21h8M9 18h6"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     bars: '<path d="M5 20v-6M10 20V9M15 20v-9M20 20V4"/>',
     check: '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
@@ -3555,7 +3587,7 @@ RENDERER_JS = """<script>
     }).join('') + '</div>';
   }
 
-  var SHORT_LABEL = { overview: 'Home', matchups: 'Matchups', edge: 'Edge', ratings: 'Ratings', props: 'Props', anytime: 'TDs', tdallowed: 'TDs vs D', fantasy: 'Fantasy', injuries: 'Injuries', tracker: 'Tracker', performance: 'Model' };
+  var SHORT_LABEL = { overview: 'Home', matchups: 'Matchups', edge: 'Edge', ratings: 'Ratings', props: 'Props', anytime: 'TDs', tdallowed: 'TDs vs D', fantasy: 'Fantasy', injuries: 'Injuries', tracker: 'Tracker', performance: 'Model', cfp: 'CFP' };
   function renderTopbar() {
     // Search only on the Edge Board tab.
     var searchHtml = (state.page === 'edge' || state.page === 'matchups')
@@ -9579,6 +9611,250 @@ RENDERER_JS = """<script>
   }
   window.__cfbMxCard = function () { state.mxCard = !state.mxCard; render(); };
 
+  /* ---- CFP Bracket (12/2026, Rod) -- for fun, never touches the Bet Card --
+     Every slot is filled with the model's pick (higher head-to-head win
+     chance) until you click a team to send it through; finished games lock
+     in the real winner. Title odds come from simulating the whole playoff
+     20,000 times with the same win chances, treating your picks as locked. */
+  var CFP_GAMES = [
+    { id: 'g1', r: 0, A: { seed: 12 }, B: { seed: 5 } },
+    { id: 'g2', r: 0, A: { seed: 9 }, B: { seed: 8 } },
+    { id: 'g3', r: 0, A: { seed: 11 }, B: { seed: 6 } },
+    { id: 'g4', r: 0, A: { seed: 10 }, B: { seed: 7 } },
+    { id: 'q1', r: 1, A: { from: 'g1' }, B: { seed: 4 } },
+    { id: 'q2', r: 1, A: { from: 'g2' }, B: { seed: 1 } },
+    { id: 'q3', r: 1, A: { from: 'g3' }, B: { seed: 3 } },
+    { id: 'q4', r: 1, A: { from: 'g4' }, B: { seed: 2 } },
+    { id: 's1', r: 2, A: { from: 'q1' }, B: { from: 'q2' } },
+    { id: 's2', r: 2, A: { from: 'q3' }, B: { from: 'q4' } },
+    { id: 'f', r: 3, A: { from: 's1' }, B: { from: 's2' } }
+  ];
+  var CFP_KEY = 'cfb_cfp_picks_v1';
+  var cfpPicks = (function () { try { return JSON.parse(localStorage.getItem(CFP_KEY) || '{}') || {}; } catch (e) { return {}; } })();
+  var cfpSimCache = { key: null, out: null };
+  function cfpSave() { try { localStorage.setItem(CFP_KEY, JSON.stringify(cfpPicks)); } catch (e) {} }
+  function cfpTeam(seed) { var c = (window.MODEL_DATA || {}).cfp || {}; return (c.teams || [])[seed - 1] || { seed: seed, school: '#' + seed }; }
+  function cfpResult(a, b) {
+    var c = (window.MODEL_DATA || {}).cfp || {}, x = cfpTeam(a).school, y = cfpTeam(b).school;
+    var rs = c.results || [];
+    for (var i = 0; i < rs.length; i++) {
+      var t = rs[i].teams || [];
+      if ((t[0] === x && t[1] === y) || (t[0] === y && t[1] === x)) return rs[i];
+    }
+    return null;
+  }
+  // Chance that seed a beats seed b in game g (first round = home field for the higher seed).
+  function cfpP(a, b, g) {
+    var c = (window.MODEL_DATA || {}).cfp || {}, x = cfpTeam(a).school, y = cfpTeam(b).school;
+    if (g && g.r === 0) {
+      var hi = a < b ? a : b, lo = a < b ? b : a;
+      var fr = (c.first_round || {})[cfpTeam(lo).school + '|' + cfpTeam(hi).school];
+      if (fr && fr.p != null) return a === hi ? fr.p : 1 - fr.p;
+    }
+    var pr = c.pairs || {};
+    if (pr[x + '|' + y]) return pr[x + '|' + y].p;
+    if (pr[y + '|' + x]) return 1 - pr[y + '|' + x].p;
+    return 0.5;
+  }
+  function cfpMargin(a, b, g) {   // model's points for seed a over seed b
+    var c = (window.MODEL_DATA || {}).cfp || {}, x = cfpTeam(a).school, y = cfpTeam(b).school;
+    if (g && g.r === 0) {
+      var hi = a < b ? a : b, lo = a < b ? b : a;
+      var fr = (c.first_round || {})[cfpTeam(lo).school + '|' + cfpTeam(hi).school];
+      if (fr && fr.m != null) return a === hi ? fr.m : -fr.m;
+    }
+    var pr = c.pairs || {};
+    if (pr[x + '|' + y]) return pr[x + '|' + y].m;
+    if (pr[y + '|' + x]) return -pr[y + '|' + x].m;
+    return null;
+  }
+  // Fill the bracket: real result > your pick > model's pick.
+  function cfpResolve(picks) {
+    var W = {}, out = {};
+    CFP_GAMES.forEach(function (g) {
+      var a = g.A.from ? W[g.A.from] : g.A.seed, b = g.B.from ? W[g.B.from] : g.B.seed;
+      var res = cfpResult(a, b), w, how;
+      if (res) { w = res.winner === cfpTeam(a).school ? a : b; how = 'final'; }
+      else if (picks[g.id] === a || picks[g.id] === b) { w = picks[g.id]; how = 'pick'; }
+      else { w = cfpP(a, b, g) >= 0.5 ? a : b; how = 'model'; }
+      W[g.id] = w;
+      out[g.id] = { a: a, b: b, w: w, how: how, res: res };
+    });
+    return out;
+  }
+  function cfpClean() {   // drop picks for teams no longer in that game
+    for (var n = 0; n < 6; n++) {
+      var R = cfpResolve(cfpPicks), changed = false;
+      Object.keys(cfpPicks).forEach(function (id) {
+        var x = R[id];
+        if (!x || (cfpPicks[id] !== x.a && cfpPicks[id] !== x.b) || x.how === 'final') { delete cfpPicks[id]; changed = true; }
+      });
+      if (!changed) return;
+    }
+  }
+  function cfpSim(picks, N) {
+    var key = JSON.stringify(picks), i, k;
+    if (cfpSimCache.key === key) return cfpSimCache.out;
+    var reach = {};
+    for (k = 1; k <= 12; k++) reach[k] = [0, 0, 0, 0];   // QF, semis, title game, champion
+    for (i = 0; i < N; i++) {
+      var W = {};
+      for (var j = 0; j < CFP_GAMES.length; j++) {
+        var g = CFP_GAMES[j];
+        var a = g.A.from ? W[g.A.from] : g.A.seed, b = g.B.from ? W[g.B.from] : g.B.seed, w;
+        var res = cfpResult(a, b);
+        if (res) w = res.winner === cfpTeam(a).school ? a : b;
+        else if (picks[g.id] === a || picks[g.id] === b) w = picks[g.id];
+        else w = Math.random() < cfpP(a, b, g) ? a : b;
+        W[g.id] = w;
+        reach[w][g.r] += 1;
+      }
+    }
+    for (k = 1; k <= 4; k++) reach[k][0] = N;   // byes go straight to the quarterfinals
+    cfpSimCache = { key: key, out: { reach: reach, n: N } };
+    return cfpSimCache.out;
+  }
+  window.__cfbCfpPick = function (gid, seed) {
+    var R = cfpResolve(cfpPicks), x = R[gid];
+    if (!x || x.how === 'final') return;
+    (function force(id, s) {   // a team sent through here also wins its earlier games
+      cfpPicks[id] = s;
+      var g = CFP_GAMES.filter(function (q) { return q.id === id; })[0];
+      [g.A, g.B].forEach(function (side) { if (side.from && R[side.from] && R[side.from].w === s) force(side.from, s); });
+    })(gid, seed);
+    cfpClean(); cfpSave(); render();
+  };
+  window.__cfbCfpReset = function () { cfpPicks = {}; cfpSave(); render(); };
+
+  function cfpTextColor(hex) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(String(hex || ''));
+    if (!m) return '#fff';
+    var v = parseInt(m[1], 16), r = (v >> 16) & 255, g = (v >> 8) & 255, b = v & 255;
+    return (0.299 * r + 0.587 * g + 0.114 * b) > 170 ? '#111' : '#fff';
+  }
+  function renderCfp() {
+    var C = (window.MODEL_DATA || {}).cfp;
+    if (!C || !(C.teams || []).length) {
+      return '<div class="cfp"><div class="cfp-frame" style="padding:40px;text-align:center;color:#D9B45A;font-family:var(--font-display);font-size:18px;letter-spacing:.08em;text-transform:uppercase">' +
+        'The CFP bracket fills in after the next daily model run.</div></div>';
+    }
+    cfpClean();
+    var R = cfpResolve(cfpPicks), S = cfpSim(cfpPicks, 20000);
+    var SW = 190, SH = 30, GAP = 3, SEEDW = 30;
+    var X = [20, 236, 452, 668], CHX = 892, CHW = 180;
+    var top = function (i) { return 128 + i * 112; };
+    var Y = { g1: top(0), g2: top(1), g3: top(2), g4: top(3), q1: top(0), q2: top(1), q3: top(2), q4: top(3) };
+    var ctr = function (id) { return Y[id] + SH + GAP / 2; };
+    Y.s1 = (ctr('q1') + ctr('q2')) / 2 - SH - GAP / 2;
+    Y.s2 = (ctr('q3') + ctr('q4')) / 2 - SH - GAP / 2;
+    Y.f = (ctr('s1') + ctr('s2')) / 2 - SH - GAP / 2;
+    var gold = '#D9B45A', goldHi = '#F4DC94';
+    var svg = [];
+    svg.push('<defs>' +
+      '<linearGradient id="cfpGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E3A1"/><stop offset=".5" stop-color="#D9B45A"/><stop offset="1" stop-color="#8E6B22"/></linearGradient>' +
+      '<linearGradient id="cfpGoldH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E6B22"/><stop offset=".5" stop-color="#F4DC94"/><stop offset="1" stop-color="#8E6B22"/></linearGradient>' +
+      '<pattern id="cfpTex" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="14" height="14" fill="none"/><path d="M0 7h14" stroke="rgba(217,180,90,0.045)" stroke-width="1"/></pattern>' +
+      '</defs>');
+    svg.push('<rect x="0" y="0" width="1100" height="600" fill="url(#cfpTex)"/>');
+    // Title
+    svg.push('<g transform="translate(550 50)">' +
+      '<text x="0" y="0" text-anchor="middle" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="900" font-style="italic" font-size="40" letter-spacing="3" fill="url(#cfpGold)">CFP BRACKET</text>' +
+      '<path d="M-150 12H150" stroke="url(#cfpGoldH)" stroke-width="1.5"/>' +
+      '<text x="0" y="30" text-anchor="middle" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="13" letter-spacing="4" fill="' + gold + '">' + esc(String(C.season || '')) + ' COLLEGE FOOTBALL PLAYOFF &#183; MODEL PROJECTION</text></g>');
+    // Column headers
+    var heads = [['FIRST ROUND', X[0]], ['QUARTERFINALS', X[1]], ['SEMIFINALS', X[2]], ['NATIONAL CHAMPIONSHIP', X[3]], ['CHAMPION', CHX + 4]];
+    heads.forEach(function (h) {
+      var w = h[1] === CHX + 4 ? CHW - 8 : SW;
+      svg.push('<text x="' + (h[1] + w / 2) + '" y="' + (h[0] === 'CHAMPION' ? Y.f - 22 : 112) + '" text-anchor="middle" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="14" letter-spacing="1.6" fill="' + goldHi + '">' + h[0] + '</text>');
+    });
+    // Connectors
+    var line = function (x1, y1, x2, y2) {
+      var xm = x1 + (x2 - x1) / 2;
+      return '<path d="M' + x1 + ' ' + y1 + 'H' + xm + 'V' + y2 + 'H' + x2 + '" fill="none" stroke="' + gold + '" stroke-width="2" opacity=".9"/>';
+    };
+    var slotC = function (id, which) { return Y[id] + (which === 'A' ? SH / 2 : SH + GAP + SH / 2); };
+    CFP_GAMES.forEach(function (g) {
+      [['A', g.A], ['B', g.B]].forEach(function (s) {
+        if (!s[1].from) return;
+        var src = s[1].from, srcG = CFP_GAMES.filter(function (q) { return q.id === src; })[0];
+        svg.push(line(X[srcG.r] + SW, ctr(src), X[g.r], slotC(g.id, s[0])));
+      });
+    });
+    svg.push(line(X[3] + SW, ctr('f'), CHX, ctr('f')));
+    // Slots
+    var slot = function (g, which, seed) {
+      var x = X[g.r], y = Y[g.id] + (which === 'A' ? 0 : SH + GAP), r = R[g.id], t = cfpTeam(seed);
+      var isW = r.w === seed, opp = which === 'A' ? r.b : r.a;
+      var p = cfpP(seed, opp, g), m = cfpMargin(seed, opp, g);
+      var col = t.color || '#2a2a2a', tc = cfpTextColor(col);
+      var name = String(t.school || '').length <= 12 ? t.school : (t.abbr || t.school);
+      var nameMax = SW - SEEDW - 2 - 33 - 42, nameFit = String(name).length * 8.6 > nameMax ? ' textLength="' + nameMax + '" lengthAdjust="spacingAndGlyphs"' : '';
+      var tip = t.school + ' vs ' + cfpTeam(opp).school + ': model gives ' + t.school + ' ' + Math.round(p * 100) + '%' +
+        (m != null ? ' (' + (m >= 0 ? 'by ' + Math.abs(m).toFixed(1) : 'gets ' + Math.abs(m).toFixed(1)) + ')' : '') +
+        (g.r === 0 ? ', on campus' : ', neutral site') + (r.how === 'final' ? '. Final ' + r.res.score : '. Click to send them through.');
+      var right = r.how === 'final' ? (isW ? 'W' : 'L') : Math.round(p * 100) + '%';
+      var stroke = isW ? (r.how === 'model' ? gold : goldHi) : 'rgba(217,180,90,0.55)', sw = isW ? 2.2 : 1.2;
+      return '<g class="slot' + (r.how === 'final' ? ' is-locked' : '') + '" opacity="' + (isW ? 1 : 0.42) + '" onclick="window.__cfbCfpPick(&quot;' + g.id + '&quot;,' + seed + ')">' +
+        '<title>' + esc(tip) + '</title>' +
+        '<rect x="' + x + '" y="' + y + '" width="' + SEEDW + '" height="' + SH + '" fill="#0b0a08" stroke="' + stroke + '" stroke-width="' + sw + '"/>' +
+        '<text x="' + (x + SEEDW / 2) + '" y="' + (y + 21) + '" text-anchor="middle" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="18" fill="#fff">' + seed + '</text>' +
+        '<rect class="bar" x="' + (x + SEEDW + 2) + '" y="' + y + '" width="' + (SW - SEEDW - 2) + '" height="' + SH + '" fill="' + esc(col) + '" stroke="' + stroke + '" stroke-width="' + sw + '"/>' +
+        '<rect x="' + (x + SEEDW + 5) + '" y="' + (y + 3) + '" width="24" height="24" rx="3" fill="rgba(0,0,0,0.28)"/>' +
+        (t.logo ? '<image href="' + esc(t.logo) + '" x="' + (x + SEEDW + 6) + '" y="' + (y + 4) + '" width="22" height="22" preserveAspectRatio="xMidYMid meet"/>' : '') +
+        '<text x="' + (x + SEEDW + 35) + '" y="' + (y + 20) + '" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="15" letter-spacing=".4" fill="' + tc + '"' + nameFit + '>' + esc(String(name).toUpperCase()) + '</text>' +
+        '<text x="' + (x + SW - 6) + '" y="' + (y + 20) + '" text-anchor="end" font-family="Azeret Mono, monospace" font-weight="700" font-size="11.5" fill="' + tc + '">' + right + '</text>' +
+        (isW && r.how === 'pick' ? '<circle cx="' + (x + SW) + '" cy="' + y + '" r="4" fill="' + goldHi + '"/>' : '') +
+        '</g>';
+    };
+    CFP_GAMES.forEach(function (g) {
+      svg.push(slot(g, 'A', R[g.id].a));
+      svg.push(slot(g, 'B', R[g.id].b));
+      if (R[g.id].how === 'final') {
+        svg.push('<text x="' + (X[g.r] + SW) + '" y="' + (Y[g.id] - 4) + '" text-anchor="end" font-family="Azeret Mono, monospace" font-size="10" fill="' + gold + '">FINAL ' + esc(R[g.id].res.score) + '</text>');
+      }
+    });
+    // Champion
+    var champ = cfpTeam(R.f.w), cy = Y.f - 4, chH = SH * 2 + GAP + 8;
+    var champOdds = S.reach[R.f.w][3] / S.n;
+    svg.push('<g>' +
+      '<rect x="' + CHX + '" y="' + cy + '" width="' + CHW + '" height="' + chH + '" fill="#0b0a08" stroke="url(#cfpGold)" stroke-width="3"/>' +
+      '<rect x="' + (CHX + 5) + '" y="' + (cy + 5) + '" width="' + (CHW - 10) + '" height="' + (chH - 10) + '" fill="' + esc(champ.color || '#222') + '" opacity=".9"/>' +
+      (champ.logo ? '<image href="' + esc(champ.logo) + '" x="' + (CHX + 12) + '" y="' + (cy + 12) + '" width="' + (chH - 24) + '" height="' + (chH - 24) + '" preserveAspectRatio="xMidYMid meet"/>' : '') +
+      '<text x="' + (CHX + chH - 4) + '" y="' + (cy + 30) + '" font-family="Saira Condensed, Arial Narrow, sans-serif" font-weight="900" font-size="20" fill="' + cfpTextColor(champ.color) + '">' + esc(String(String(champ.school || '').length <= 10 ? champ.school : (champ.abbr || champ.school)).toUpperCase()) + '</text>' +
+      '<text x="' + (CHX + chH - 4) + '" y="' + (cy + 50) + '" font-family="Azeret Mono, monospace" font-weight="700" font-size="11" fill="' + cfpTextColor(champ.color) + '">' + (R.f.how === 'final' ? 'CHAMPS' : (champOdds * 100).toFixed(1) + '% title') + '</text>' +
+      '</g>');
+    // Trophy under the champion box
+    var tx = CHX + CHW / 2, ty = cy + chH + 26;
+    svg.push('<g transform="translate(' + tx + ' ' + ty + ')" fill="url(#cfpGold)">' +
+      '<path d="M-26 0h52v14c0 22-12 36-26 36S-26 36-26 14z"/>' +
+      '<path d="M-26 6h-12c0 16 8 24 16 24v-6c-5 0-9-6-9-12h5zM26 6h12c0 16-8 24-16 24v-6c5 0 9-6 9-12h-5z"/>' +
+      '<rect x="-5" y="49" width="10" height="16"/><rect x="-20" y="64" width="40" height="7" rx="1"/><rect x="-26" y="71" width="52" height="9" rx="1"/></g>');
+    // Legend
+    svg.push('<text x="30" y="585" font-family="Azeret Mono, monospace" font-size="10.5" fill="#8f8466">% = model’s chance to win that game &#183; dimmed = projected loser &#183; gold dot = your pick &#183; first round on campus, the rest neutral site</text>');
+
+    var html = '<div class="cfp">';
+    html += '<div class="cfp-bar"><div class="cfp-note">The model’s bracket: every slot goes to the team it favors head to head. Click any team to send it through instead, and the title odds below re-run with your picks locked in. Finished games lock automatically. Just for fun, not part of the Bet Card.</div>' +
+      '<div style="display:flex;gap:8px">' + (Object.keys(cfpPicks).length ? '<button class="cfp-btn is-ghost" onclick="window.__cfbCfpReset()">Reset to model picks</button>' : '') + '</div></div>';
+    html += '<div class="cfp-frame"><div class="cfp-swipe">Swipe to see the whole bracket &rarr;</div><div class="cfp-scroll"><svg class="cfp-svg" viewBox="0 0 1100 600" role="img" aria-label="CFP bracket">' + svg.join('') + '</svg></div></div>';
+    // Odds table
+    var rows = (C.teams || []).map(function (t) {
+      var r = S.reach[t.seed];
+      return { t: t, qf: r[0] / S.n, sf: r[1] / S.n, fin: r[2] / S.n, ch: r[3] / S.n };
+    }).sort(function (a, b) { return b.ch - a.ch || b.fin - a.fin || a.t.seed - b.t.seed; });
+    var elim = {};
+    CFP_GAMES.forEach(function (g) { var x = R[g.id]; if (x.how === 'final') elim[x.w === x.a ? x.b : x.a] = true; });
+    var pct = function (v) { return v <= 0 ? '<span class="out">&mdash;</span>' : v >= 0.9995 ? '100%' : (v < 0.001 ? '&lt;0.1%' : (v * 100).toFixed(1) + '%'); };
+    html += '<div class="cfp-odds"><h3>Title odds &middot; 20,000 simulated playoffs' + (Object.keys(cfpPicks).length ? ' (with your picks)' : '') + '</h3><table><thead><tr>' +
+      '<th>Team</th><th>Quarterfinal</th><th>Semifinal</th><th>Title game</th><th>Win it all</th></tr></thead><tbody>' +
+      rows.map(function (x) {
+        return '<tr class="' + (elim[x.t.seed] ? 'is-elim' : '') + '"><td class="team"><span class="sd">' + x.t.seed + '</span>' +
+          (x.t.logo ? '<img src="' + esc(x.t.logo) + '" alt="">' : '') + esc(x.t.school) + '</td>' +
+          '<td>' + pct(x.qf) + '</td><td>' + pct(x.sf) + '</td><td>' + pct(x.fin) + '</td><td class="champ">' + pct(x.ch) + '</td></tr>';
+      }).join('') + '</tbody></table>' +
+      '<div class="table-foot"><span>Win chances come from the same model as the Edge Board: the first round uses the posted game’s number (home field for the higher seed); later rounds are priced on a neutral field with equal rest. Odds that far out stack up a lot of uncertainty, so read them as who the model likes, not a sure thing.</span></div></div>';
+    return html + '</div>';
+  }
+
   /* ---- mount ------------------------------------------------------------- */
 
   function renderPage(priced, card, sel) {
@@ -9603,6 +9879,7 @@ RENDERER_JS = """<script>
       case 'fantasy': return renderFantasy();
       case 'injuries': return renderInjuries();
       case 'tracker': return renderTracker();
+      case 'cfp': return renderCfp();
       case 'performance': return '<div class="perf-props">' + renderPlayGradeRecord() + renderTotalsRecord() + '</div>' + renderBacktest() + renderClv();
       case 'edge':
       default:
@@ -9870,6 +10147,7 @@ def main():
     model_data["totals"] = data.get("totals") or []
     model_data["totalsWatch"] = data.get("totals_watch") or []
     model_data["bowlWatch"] = data.get("bowl_watch") or {}
+    model_data["cfp"] = data.get("cfp")   # 12/2026: CFP Bracket tab (for fun)
     try:     # 12/2026: bowl starters-out tracker (scripts/bowl_starters.py)
         with open("docs/data/bowl_starters.json") as f:
             model_data["bowlStarters"] = {k: v for k, v in json.load(f).items() if k in ("updated", "regulars_at", "games", "record")}
