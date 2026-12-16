@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-15T16:13:24.647829+00:00",
+"as_of": "2026-12-16T05:33:06.736153+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -195,7 +195,7 @@
 "returning_production": 0.714
 },
 "Kennesaw State": {
-"pace": 5.760869565217392,
+"pace": 5.837837837837838,
 "returning_production": 0.061
 },
 "Kent State": {
@@ -463,7 +463,7 @@
 "returning_production": 0.21
 },
 "Tulsa": {
-"pace": 5.394557823129252,
+"pace": 5.515923566878981,
 "returning_production": 0.413
 },
 "UAB": {
