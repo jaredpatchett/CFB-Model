@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-16T05:33:06.736153+00:00",
+"as_of": "2026-12-16T20:45:54.073595+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -67,7 +67,7 @@
 "returning_production": -0.062
 },
 "Buffalo": {
-"pace": 5.607361963190184,
+"pace": 5.556179775280899,
 "returning_production": -0.008
 },
 "California": {
@@ -311,7 +311,7 @@
 "returning_production": null
 },
 "North Texas": {
-"pace": 5.8625,
+"pace": 5.787356321839081,
 "returning_production": 0.025
 },
 "Northern Illinois": {

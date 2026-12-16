@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T05:44:06.489159+00:00",
- "regulars_at": "2026-12-16T05:42:46.245522+00:00",
+ "updated": "2026-12-16T21:28:37.385524+00:00",
+ "regulars_at": "2026-12-16T21:22:18.224590+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -15,9 +15,9 @@
       "player": "Hayden Christman",
       "pos": "T",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
      },
      {
       "player": "Ashanti Cole",
@@ -119,9 +119,9 @@
       "player": "Alonzo Jackson Jr.",
       "pos": "LB",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
      },
      {
       "player": "Sam Fongang",
@@ -157,7 +157,7 @@
      }
     ],
     "out": 0,
-    "likely": 6
+    "likely": 8
    },
    "away": {
     "school": "Memphis",
@@ -199,9 +199,9 @@
       "player": "Stonka Burnside",
       "pos": "WR",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
      },
      {
       "player": "Maarten Woudsma",
@@ -325,13 +325,13 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "gap": 0,
    "side": null,
    "line": null,
    "qualifies": false,
-   "possible": 6
+   "possible": 7
   },
   {
    "kickoff": "2026-12-24T19:30:00Z",
@@ -1276,7 +1276,7 @@
    },
    "gap": 1,
    "side": "away",
-   "line": 14.0,
+   "line": 16.5,
    "qualifies": false,
    "possible": null
   },
@@ -5993,9 +5993,9 @@
       "player": "Kal-El Togafau",
       "pos": "ED",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
      },
      {
       "player": "Poe Purcell",
@@ -6015,7 +6015,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 1
    },
    "away": {
     "school": "San Diego State",
@@ -6651,9 +6651,9 @@
       "player": "Isaiah Neal",
       "pos": "ED",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
      },
      {
       "player": "Raion Strader",
@@ -6673,7 +6673,7 @@
      }
     ],
     "out": 0,
-    "likely": 1
+    "likely": 2
    },
    "away": {
     "school": "James Madison",
