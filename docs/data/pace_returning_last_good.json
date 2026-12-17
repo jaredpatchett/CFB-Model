@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-16T20:45:54.073595+00:00",
+"as_of": "2026-12-17T17:37:48.766188+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -135,7 +135,7 @@
 "returning_production": 0.401
 },
 "Fresno State": {
-"pace": 5.641791044776119,
+"pace": 5.619047619047619,
 "returning_production": 0.383
 },
 "Georgia": {
@@ -399,7 +399,7 @@
 "returning_production": 0.038
 },
 "South Alabama": {
-"pace": 6.197080291970803,
+"pace": 6.134228187919463,
 "returning_production": 0.786
 },
 "South Carolina": {

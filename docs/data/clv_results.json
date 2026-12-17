@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T21:21:56.292531+00:00",
-  "n_games": 670,
-  "avg_clv_points": 0.154,
+  "generated_at": "2026-12-17T17:47:03.429757+00:00",
+  "n_games": 671,
+  "avg_clv_points": 0.168,
   "median_clv_points": 0.0,
-  "pct_positive_clv": 0.4179,
+  "pct_positive_clv": 0.4188,
   "note": null,
   "games": [
     {
@@ -3842,15 +3842,15 @@
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
-      "game_id": 401866443,
+      "game_id": 401858267,
       "season": 2026,
       "week": 7,
-      "home_team": "Central Michigan Chippewas",
-      "away_team": "Western Michigan Broncos",
+      "home_team": "Boston College Eagles",
+      "away_team": "Pittsburgh Panthers",
       "side": "away",
-      "recommended_spread_home": 7.0,
-      "closing_spread_home": 7.5,
-      "clv_points": 0.5,
+      "recommended_spread_home": 6.5,
+      "closing_spread_home": 6.5,
+      "clv_points": 0.0,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
@@ -3907,15 +3907,15 @@
       "commence_time": "2026-10-17T16:00:00Z"
     },
     {
-      "game_id": 401858267,
+      "game_id": 401866443,
       "season": 2026,
       "week": 7,
-      "home_team": "Boston College Eagles",
-      "away_team": "Pittsburgh Panthers",
+      "home_team": "Central Michigan Chippewas",
+      "away_team": "Western Michigan Broncos",
       "side": "away",
-      "recommended_spread_home": 6.5,
-      "closing_spread_home": 6.5,
-      "clv_points": 0.0,
+      "recommended_spread_home": 7.0,
+      "closing_spread_home": 7.5,
+      "clv_points": 0.5,
       "captured_at": "2026-10-11T17:20:33.128097+00:00",
       "commence_time": "2026-10-17T16:00:00Z"
     },
@@ -4453,19 +4453,6 @@
       "commence_time": "2026-10-24T16:00:00Z"
     },
     {
-      "game_id": 401856838,
-      "season": 2026,
-      "week": 8,
-      "home_team": "Arizona Wildcats",
-      "away_team": "Iowa State Cyclones",
-      "side": "away",
-      "recommended_spread_home": -10.0,
-      "closing_spread_home": -11.5,
-      "clv_points": -1.5,
-      "captured_at": "2026-10-15T15:45:40.407188+00:00",
-      "commence_time": "2026-10-24T16:00:00Z"
-    },
-    {
       "game_id": 401856728,
       "season": 2026,
       "week": 8,
@@ -4501,6 +4488,19 @@
       "recommended_spread_home": 1.5,
       "closing_spread_home": -3.0,
       "clv_points": 4.5,
+      "captured_at": "2026-10-15T15:45:40.407188+00:00",
+      "commence_time": "2026-10-24T16:00:00Z"
+    },
+    {
+      "game_id": 401858274,
+      "season": 2026,
+      "week": 8,
+      "home_team": "Miami Hurricanes",
+      "away_team": "Pittsburgh Panthers",
+      "side": "away",
+      "recommended_spread_home": -23.5,
+      "closing_spread_home": -20.5,
+      "clv_points": 3.0,
       "captured_at": "2026-10-15T15:45:40.407188+00:00",
       "commence_time": "2026-10-24T16:00:00Z"
     },
@@ -4557,19 +4557,6 @@
       "commence_time": "2026-10-24T16:00:00Z"
     },
     {
-      "game_id": 401858274,
-      "season": 2026,
-      "week": 8,
-      "home_team": "Miami Hurricanes",
-      "away_team": "Pittsburgh Panthers",
-      "side": "away",
-      "recommended_spread_home": -23.5,
-      "closing_spread_home": -20.5,
-      "clv_points": 3.0,
-      "captured_at": "2026-10-15T15:45:40.407188+00:00",
-      "commence_time": "2026-10-24T16:00:00Z"
-    },
-    {
       "game_id": 401866450,
       "season": 2026,
       "week": 8,
@@ -4609,6 +4596,19 @@
       "commence_time": "2026-10-24T16:00:00Z"
     },
     {
+      "game_id": 401856838,
+      "season": 2026,
+      "week": 8,
+      "home_team": "Arizona Wildcats",
+      "away_team": "Iowa State Cyclones",
+      "side": "away",
+      "recommended_spread_home": -10.0,
+      "closing_spread_home": -11.5,
+      "clv_points": -1.5,
+      "captured_at": "2026-10-15T15:45:40.407188+00:00",
+      "commence_time": "2026-10-24T16:00:00Z"
+    },
+    {
       "game_id": 401866446,
       "season": 2026,
       "week": 8,
@@ -4633,6 +4633,19 @@
       "clv_points": 5.0,
       "captured_at": "2026-10-18T15:25:29.980498+00:00",
       "commence_time": "2026-10-24T17:00:00Z"
+    },
+    {
+      "game_id": 401856731,
+      "season": 2026,
+      "week": 8,
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "Tennessee Volunteers",
+      "side": "away",
+      "recommended_spread_home": 1.5,
+      "closing_spread_home": -2.5,
+      "clv_points": -4.0,
+      "captured_at": "2026-10-16T16:04:58.392534+00:00",
+      "commence_time": "2026-10-24T19:30:00Z"
     },
     {
       "game_id": 401862810,
@@ -4710,19 +4723,6 @@
       "closing_spread_home": 10.5,
       "clv_points": 2.0,
       "captured_at": "2026-10-18T15:25:29.980498+00:00",
-      "commence_time": "2026-10-24T19:30:00Z"
-    },
-    {
-      "game_id": 401856731,
-      "season": 2026,
-      "week": 8,
-      "home_team": "South Carolina Gamecocks",
-      "away_team": "Tennessee Volunteers",
-      "side": "away",
-      "recommended_spread_home": 1.5,
-      "closing_spread_home": -2.5,
-      "clv_points": -4.0,
-      "captured_at": "2026-10-16T16:04:58.392534+00:00",
       "commence_time": "2026-10-24T19:30:00Z"
     },
     {
@@ -7794,6 +7794,45 @@
       "commence_time": "2026-11-27T01:00:00Z"
     },
     {
+      "game_id": 401866472,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Akron Zips",
+      "away_team": "Buffalo Bulls",
+      "side": "home",
+      "recommended_spread_home": 7.5,
+      "closing_spread_home": 7.5,
+      "clv_points": 0.0,
+      "captured_at": "2026-11-23T11:17:27.644615+00:00",
+      "commence_time": "2026-11-27T17:00:00Z"
+    },
+    {
+      "game_id": 401856762,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Mississippi State Bulldogs",
+      "side": "home",
+      "recommended_spread_home": -14.5,
+      "closing_spread_home": -17.5,
+      "clv_points": 3.0,
+      "captured_at": "2026-09-02T16:06:18.929477+00:00",
+      "commence_time": "2026-11-27T17:00:00Z"
+    },
+    {
+      "game_id": 401858536,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Iowa Hawkeyes",
+      "away_team": "Nebraska Cornhuskers",
+      "side": "home",
+      "recommended_spread_home": -5.5,
+      "closing_spread_home": -3.5,
+      "clv_points": -2.0,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
+      "commence_time": "2026-11-27T17:00:00Z"
+    },
+    {
       "game_id": 401862840,
       "season": 2026,
       "week": 13,
@@ -7820,43 +7859,17 @@
       "commence_time": "2026-11-27T17:00:00Z"
     },
     {
-      "game_id": 401858536,
+      "game_id": 401856759,
       "season": 2026,
       "week": 13,
-      "home_team": "Iowa Hawkeyes",
-      "away_team": "Nebraska Cornhuskers",
+      "home_team": "Florida State Seminoles",
+      "away_team": "Florida Gators",
       "side": "home",
-      "recommended_spread_home": -5.5,
-      "closing_spread_home": -3.5,
-      "clv_points": -2.0,
+      "recommended_spread_home": 6.0,
+      "closing_spread_home": 6.5,
+      "clv_points": -0.5,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-27T17:00:00Z"
-    },
-    {
-      "game_id": 401856762,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Ole Miss Rebels",
-      "away_team": "Mississippi State Bulldogs",
-      "side": "home",
-      "recommended_spread_home": -14.5,
-      "closing_spread_home": -17.5,
-      "clv_points": 3.0,
-      "captured_at": "2026-09-02T16:06:18.929477+00:00",
-      "commence_time": "2026-11-27T17:00:00Z"
-    },
-    {
-      "game_id": 401866472,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Akron Zips",
-      "away_team": "Buffalo Bulls",
-      "side": "home",
-      "recommended_spread_home": 7.5,
-      "closing_spread_home": 7.5,
-      "clv_points": 0.0,
-      "captured_at": "2026-11-23T11:17:27.644615+00:00",
-      "commence_time": "2026-11-27T17:00:00Z"
+      "commence_time": "2026-11-27T20:30:00Z"
     },
     {
       "game_id": 401862838,
@@ -7869,19 +7882,6 @@
       "closing_spread_home": -19.5,
       "clv_points": -2.0,
       "captured_at": "2026-11-23T11:17:27.644615+00:00",
-      "commence_time": "2026-11-27T20:30:00Z"
-    },
-    {
-      "game_id": 401856759,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Florida State Seminoles",
-      "away_team": "Florida Gators",
-      "side": "home",
-      "recommended_spread_home": 6.0,
-      "closing_spread_home": 6.5,
-      "clv_points": -0.5,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-27T20:30:00Z"
     },
     {
@@ -7937,19 +7937,6 @@
       "commence_time": "2026-11-28T02:00:00Z"
     },
     {
-      "game_id": 401858537,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Northwestern Wildcats",
-      "away_team": "Illinois Fighting Illini",
-      "side": "home",
-      "recommended_spread_home": 3.5,
-      "closing_spread_home": -5.5,
-      "clv_points": 9.0,
-      "captured_at": "2026-09-02T16:06:18.929477+00:00",
-      "commence_time": "2026-11-28T16:00:00Z"
-    },
-    {
       "game_id": 401856873,
       "season": 2026,
       "week": 13,
@@ -7989,15 +7976,15 @@
       "commence_time": "2026-11-28T16:00:00Z"
     },
     {
-      "game_id": 401856765,
+      "game_id": 401858537,
       "season": 2026,
       "week": 13,
-      "home_team": "Vanderbilt Commodores",
-      "away_team": "Tennessee Volunteers",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Illinois Fighting Illini",
       "side": "home",
-      "recommended_spread_home": 3.0,
-      "closing_spread_home": 14.0,
-      "clv_points": -11.0,
+      "recommended_spread_home": 3.5,
+      "closing_spread_home": -5.5,
+      "clv_points": 9.0,
       "captured_at": "2026-09-02T16:06:18.929477+00:00",
       "commence_time": "2026-11-28T16:00:00Z"
     },
@@ -8015,17 +8002,17 @@
       "commence_time": "2026-11-28T16:00:00Z"
     },
     {
-      "game_id": 401858313,
+      "game_id": 401856765,
       "season": 2026,
       "week": 13,
-      "home_team": "North Carolina Tar Heels",
-      "away_team": "NC State Wolfpack",
-      "side": "away",
-      "recommended_spread_home": -5.5,
-      "closing_spread_home": -6.0,
-      "clv_points": -0.5,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Tennessee Volunteers",
+      "side": "home",
+      "recommended_spread_home": 3.0,
+      "closing_spread_home": 14.0,
+      "clv_points": -11.0,
+      "captured_at": "2026-09-02T16:06:18.929477+00:00",
+      "commence_time": "2026-11-28T16:00:00Z"
     },
     {
       "game_id": 401869954,
@@ -8041,54 +8028,15 @@
       "commence_time": "2026-11-28T17:00:00Z"
     },
     {
-      "game_id": 401856761,
+      "game_id": 401858313,
       "season": 2026,
       "week": 13,
-      "home_team": "Kentucky Wildcats",
-      "away_team": "Louisville Cardinals",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "NC State Wolfpack",
       "side": "away",
-      "recommended_spread_home": -1.5,
-      "closing_spread_home": 3.0,
-      "clv_points": 4.5,
-      "captured_at": "2026-11-19T14:50:35.276796+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
-    },
-    {
-      "game_id": 401858540,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Ohio State Buckeyes",
-      "away_team": "Michigan Wolverines",
-      "side": "home",
-      "recommended_spread_home": -11.5,
-      "closing_spread_home": -10.0,
-      "clv_points": -1.5,
-      "captured_at": "2026-08-29T15:09:37.583225+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
-    },
-    {
-      "game_id": 401862842,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Charlotte 49ers",
-      "away_team": "Navy Midshipmen",
-      "side": "home",
-      "recommended_spread_home": 16.5,
-      "closing_spread_home": 16.5,
-      "clv_points": 0.0,
-      "captured_at": "2026-11-23T15:14:28.564013+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
-    },
-    {
-      "game_id": 401861969,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Wyoming Cowboys",
-      "away_team": "UConn Huskies",
-      "side": "away",
-      "recommended_spread_home": 3.0,
-      "closing_spread_home": 3.5,
-      "clv_points": 0.5,
+      "recommended_spread_home": -5.5,
+      "closing_spread_home": -6.0,
+      "clv_points": -0.5,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T17:00:00Z"
     },
@@ -8106,42 +8054,16 @@
       "commence_time": "2026-11-28T17:00:00Z"
     },
     {
-      "game_id": 401856760,
+      "game_id": 401861969,
       "season": 2026,
       "week": 13,
-      "home_team": "Georgia Bulldogs",
-      "away_team": "Georgia Tech Yellow Jackets",
+      "home_team": "Wyoming Cowboys",
+      "away_team": "UConn Huskies",
       "side": "away",
-      "recommended_spread_home": -35.5,
-      "closing_spread_home": -37.5,
-      "clv_points": -2.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
-    },
-    {
-      "game_id": 401866474,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Ball State Cardinals",
-      "away_team": "Central Michigan Chippewas",
-      "side": "away",
-      "recommended_spread_home": 4.0,
+      "recommended_spread_home": 3.0,
       "closing_spread_home": 3.5,
-      "clv_points": -0.5,
-      "captured_at": "2026-11-23T15:14:28.564013+00:00",
-      "commence_time": "2026-11-28T17:00:00Z"
-    },
-    {
-      "game_id": 401858314,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Syracuse Orange",
-      "away_team": "Notre Dame Fighting Irish",
-      "side": "home",
-      "recommended_spread_home": 20.5,
-      "closing_spread_home": 24.5,
-      "clv_points": -4.0,
-      "captured_at": "2026-11-20T14:20:17.238070+00:00",
+      "clv_points": 0.5,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T17:00:00Z"
     },
     {
@@ -8158,6 +8080,84 @@
       "commence_time": "2026-11-28T17:00:00Z"
     },
     {
+      "game_id": 401856760,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Georgia Tech Yellow Jackets",
+      "side": "away",
+      "recommended_spread_home": -35.5,
+      "closing_spread_home": -37.5,
+      "clv_points": -2.0,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
+      "game_id": 401858314,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Syracuse Orange",
+      "away_team": "Notre Dame Fighting Irish",
+      "side": "home",
+      "recommended_spread_home": 20.5,
+      "closing_spread_home": 24.5,
+      "clv_points": -4.0,
+      "captured_at": "2026-11-20T14:20:17.238070+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
+      "game_id": 401866474,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Ball State Cardinals",
+      "away_team": "Central Michigan Chippewas",
+      "side": "away",
+      "recommended_spread_home": 4.0,
+      "closing_spread_home": 3.5,
+      "clv_points": -0.5,
+      "captured_at": "2026-11-23T15:14:28.564013+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
+      "game_id": 401856761,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Louisville Cardinals",
+      "side": "away",
+      "recommended_spread_home": -1.5,
+      "closing_spread_home": 3.0,
+      "clv_points": 4.5,
+      "captured_at": "2026-11-19T14:50:35.276796+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
+      "game_id": 401862842,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Charlotte 49ers",
+      "away_team": "Navy Midshipmen",
+      "side": "home",
+      "recommended_spread_home": 16.5,
+      "closing_spread_home": 16.5,
+      "clv_points": 0.0,
+      "captured_at": "2026-11-23T15:14:28.564013+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
+      "game_id": 401858540,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Ohio State Buckeyes",
+      "away_team": "Michigan Wolverines",
+      "side": "home",
+      "recommended_spread_home": -11.5,
+      "closing_spread_home": -10.0,
+      "clv_points": -1.5,
+      "captured_at": "2026-08-29T15:09:37.583225+00:00",
+      "commence_time": "2026-11-28T17:00:00Z"
+    },
+    {
       "game_id": 401856758,
       "season": 2026,
       "week": 13,
@@ -8169,6 +8169,19 @@
       "clv_points": -1.0,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T17:45:00Z"
+    },
+    {
+      "game_id": 401862837,
+      "season": 2026,
+      "week": 13,
+      "home_team": "East Carolina Pirates",
+      "away_team": "Florida Atlantic Owls",
+      "side": "home",
+      "recommended_spread_home": -2.5,
+      "closing_spread_home": -3.0,
+      "clv_points": 0.5,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
+      "commence_time": "2026-11-28T18:00:00Z"
     },
     {
       "game_id": 401871102,
@@ -8197,17 +8210,30 @@
       "commence_time": "2026-11-28T18:00:00Z"
     },
     {
-      "game_id": 401862837,
+      "game_id": 401871063,
       "season": 2026,
       "week": 13,
-      "home_team": "East Carolina Pirates",
-      "away_team": "Florida Atlantic Owls",
+      "home_team": "Missouri State Bears",
+      "away_team": "Liberty Flames",
       "side": "home",
-      "recommended_spread_home": -2.5,
-      "closing_spread_home": -3.0,
-      "clv_points": 0.5,
+      "recommended_spread_home": 15.5,
+      "closing_spread_home": 19.5,
+      "clv_points": -4.0,
+      "captured_at": "2026-11-23T11:17:27.644615+00:00",
+      "commence_time": "2026-11-28T19:00:00Z"
+    },
+    {
+      "game_id": 401869947,
+      "season": 2026,
+      "week": 13,
+      "home_team": "James Madison Dukes",
+      "away_team": "Coastal Carolina Chanticleers",
+      "side": "home",
+      "recommended_spread_home": -14.5,
+      "closing_spread_home": -17.5,
+      "clv_points": 3.0,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T18:00:00Z"
+      "commence_time": "2026-11-28T19:00:00Z"
     },
     {
       "game_id": 401869959,
@@ -8219,6 +8245,32 @@
       "recommended_spread_home": 5.5,
       "closing_spread_home": 4.5,
       "clv_points": -1.0,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
+      "commence_time": "2026-11-28T19:00:00Z"
+    },
+    {
+      "game_id": 401856875,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Colorado Buffaloes",
+      "away_team": "UCF Knights",
+      "side": "away",
+      "recommended_spread_home": -1.5,
+      "closing_spread_home": -2.5,
+      "clv_points": -1.0,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
+      "commence_time": "2026-11-28T19:00:00Z"
+    },
+    {
+      "game_id": 401862841,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Rice Owls",
+      "away_team": "Army Black Knights",
+      "side": "away",
+      "recommended_spread_home": 6.5,
+      "closing_spread_home": 4.5,
+      "clv_points": -2.0,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T19:00:00Z"
     },
@@ -8249,56 +8301,17 @@
       "commence_time": "2026-11-28T19:00:00Z"
     },
     {
-      "game_id": 401862841,
+      "game_id": 401858317,
       "season": 2026,
       "week": 13,
-      "home_team": "Rice Owls",
-      "away_team": "Army Black Knights",
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "Virginia Cavaliers",
       "side": "away",
-      "recommended_spread_home": 6.5,
-      "closing_spread_home": 4.5,
-      "clv_points": -2.0,
+      "recommended_spread_home": -3.5,
+      "closing_spread_home": -1.5,
+      "clv_points": 2.0,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T19:00:00Z"
-    },
-    {
-      "game_id": 401856875,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Colorado Buffaloes",
-      "away_team": "UCF Knights",
-      "side": "away",
-      "recommended_spread_home": -1.5,
-      "closing_spread_home": -2.5,
-      "clv_points": -1.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T19:00:00Z"
-    },
-    {
-      "game_id": 401869947,
-      "season": 2026,
-      "week": 13,
-      "home_team": "James Madison Dukes",
-      "away_team": "Coastal Carolina Chanticleers",
-      "side": "home",
-      "recommended_spread_home": -14.5,
-      "closing_spread_home": -17.5,
-      "clv_points": 3.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T19:00:00Z"
-    },
-    {
-      "game_id": 401871063,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Missouri State Bears",
-      "away_team": "Liberty Flames",
-      "side": "home",
-      "recommended_spread_home": 15.5,
-      "closing_spread_home": 19.5,
-      "clv_points": -4.0,
-      "captured_at": "2026-11-23T11:17:27.644615+00:00",
-      "commence_time": "2026-11-28T19:00:00Z"
+      "commence_time": "2026-11-28T20:00:00Z"
     },
     {
       "game_id": 401869939,
@@ -8327,17 +8340,43 @@
       "commence_time": "2026-11-28T20:00:00Z"
     },
     {
-      "game_id": 401858317,
+      "game_id": 401858543,
       "season": 2026,
       "week": 13,
-      "home_team": "Virginia Tech Hokies",
-      "away_team": "Virginia Cavaliers",
+      "home_team": "UCLA Bruins",
+      "away_team": "USC Trojans",
       "side": "away",
-      "recommended_spread_home": -3.5,
-      "closing_spread_home": -1.5,
-      "clv_points": 2.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T20:00:00Z"
+      "recommended_spread_home": -3.0,
+      "closing_spread_home": 4.0,
+      "clv_points": 7.0,
+      "captured_at": "2026-11-19T14:50:35.276796+00:00",
+      "commence_time": "2026-11-28T20:30:00Z"
+    },
+    {
+      "game_id": 401858312,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Wake Forest Demon Deacons",
+      "away_team": "Duke Blue Devils",
+      "side": "away",
+      "recommended_spread_home": -10.5,
+      "closing_spread_home": -14.0,
+      "clv_points": -3.5,
+      "captured_at": "2026-11-19T14:50:35.276796+00:00",
+      "commence_time": "2026-11-28T20:30:00Z"
+    },
+    {
+      "game_id": 401871062,
+      "season": 2026,
+      "week": 13,
+      "home_team": "Delaware Blue Hens",
+      "away_team": "Jacksonville State Gamecocks",
+      "side": "away",
+      "recommended_spread_home": -2.5,
+      "closing_spread_home": -3.0,
+      "clv_points": -0.5,
+      "captured_at": "2026-11-23T15:14:28.564013+00:00",
+      "commence_time": "2026-11-28T20:30:00Z"
     },
     {
       "game_id": 401858539,
@@ -8349,32 +8388,6 @@
       "recommended_spread_home": 7.5,
       "closing_spread_home": 9.5,
       "clv_points": 2.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-11-28T20:30:00Z"
-    },
-    {
-      "game_id": 401858316,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Stanford Cardinal",
-      "away_team": "SMU Mustangs",
-      "side": "away",
-      "recommended_spread_home": 8.5,
-      "closing_spread_home": 7.0,
-      "clv_points": -1.5,
-      "captured_at": "2026-11-23T11:17:27.644615+00:00",
-      "commence_time": "2026-11-28T20:30:00Z"
-    },
-    {
-      "game_id": 401856876,
-      "season": 2026,
-      "week": 13,
-      "home_team": "BYU Cougars",
-      "away_team": "Cincinnati Bearcats",
-      "side": "away",
-      "recommended_spread_home": -14.0,
-      "closing_spread_home": -17.5,
-      "clv_points": -3.5,
       "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T20:30:00Z"
     },
@@ -8392,42 +8405,29 @@
       "commence_time": "2026-11-28T20:30:00Z"
     },
     {
-      "game_id": 401858312,
+      "game_id": 401856876,
       "season": 2026,
       "week": 13,
-      "home_team": "Wake Forest Demon Deacons",
-      "away_team": "Duke Blue Devils",
+      "home_team": "BYU Cougars",
+      "away_team": "Cincinnati Bearcats",
       "side": "away",
-      "recommended_spread_home": -10.5,
-      "closing_spread_home": -14.0,
+      "recommended_spread_home": -14.0,
+      "closing_spread_home": -17.5,
       "clv_points": -3.5,
-      "captured_at": "2026-11-19T14:50:35.276796+00:00",
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-11-28T20:30:00Z"
     },
     {
-      "game_id": 401858543,
+      "game_id": 401858316,
       "season": 2026,
       "week": 13,
-      "home_team": "UCLA Bruins",
-      "away_team": "USC Trojans",
+      "home_team": "Stanford Cardinal",
+      "away_team": "SMU Mustangs",
       "side": "away",
-      "recommended_spread_home": -3.0,
-      "closing_spread_home": 4.0,
-      "clv_points": 7.0,
-      "captured_at": "2026-11-19T14:50:35.276796+00:00",
-      "commence_time": "2026-11-28T20:30:00Z"
-    },
-    {
-      "game_id": 401871062,
-      "season": 2026,
-      "week": 13,
-      "home_team": "Delaware Blue Hens",
-      "away_team": "Jacksonville State Gamecocks",
-      "side": "away",
-      "recommended_spread_home": -2.5,
-      "closing_spread_home": -3.0,
-      "clv_points": -0.5,
-      "captured_at": "2026-11-23T15:14:28.564013+00:00",
+      "recommended_spread_home": 8.5,
+      "closing_spread_home": 7.0,
+      "clv_points": -1.5,
+      "captured_at": "2026-11-23T11:17:27.644615+00:00",
       "commence_time": "2026-11-28T20:30:00Z"
     },
     {
@@ -8587,19 +8587,6 @@
       "commence_time": "2026-12-05T00:00:00Z"
     },
     {
-      "game_id": 401869542,
-      "season": 2026,
-      "week": 14,
-      "home_team": "Boise State Broncos",
-      "away_team": "San Diego State Aztecs",
-      "side": "away",
-      "recommended_spread_home": -15.5,
-      "closing_spread_home": -17.5,
-      "clv_points": -2.0,
-      "captured_at": "2026-11-22T19:11:31.196134+00:00",
-      "commence_time": "2026-12-05T01:00:00Z"
-    },
-    {
       "game_id": 401869533,
       "season": 2026,
       "week": 14,
@@ -8610,6 +8597,19 @@
       "closing_spread_home": -1.5,
       "clv_points": 1.0,
       "captured_at": "2026-11-27T20:47:58.715377+00:00",
+      "commence_time": "2026-12-05T01:00:00Z"
+    },
+    {
+      "game_id": 401869542,
+      "season": 2026,
+      "week": 14,
+      "home_team": "Boise State Broncos",
+      "away_team": "San Diego State Aztecs",
+      "side": "away",
+      "recommended_spread_home": -15.5,
+      "closing_spread_home": -17.5,
+      "clv_points": -2.0,
+      "captured_at": "2026-11-22T19:11:31.196134+00:00",
       "commence_time": "2026-12-05T01:00:00Z"
     },
     {
@@ -8652,19 +8652,6 @@
       "commence_time": "2026-12-05T21:00:00Z"
     },
     {
-      "game_id": 401869534,
-      "season": 2026,
-      "week": 14,
-      "home_team": "Indiana Hoosiers",
-      "away_team": "UCLA Bruins",
-      "side": "home",
-      "recommended_spread_home": -13.5,
-      "closing_spread_home": -14.0,
-      "clv_points": 0.5,
-      "captured_at": "2026-11-29T20:31:15.428521+00:00",
-      "commence_time": "2026-12-06T01:00:00Z"
-    },
-    {
       "game_id": 401869532,
       "season": 2026,
       "week": 14,
@@ -8674,6 +8661,19 @@
       "recommended_spread_home": -7.5,
       "closing_spread_home": -4.5,
       "clv_points": 3.0,
+      "captured_at": "2026-11-29T20:31:15.428521+00:00",
+      "commence_time": "2026-12-06T01:00:00Z"
+    },
+    {
+      "game_id": 401869534,
+      "season": 2026,
+      "week": 14,
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "side": "home",
+      "recommended_spread_home": -13.5,
+      "closing_spread_home": -14.0,
+      "clv_points": 0.5,
       "captured_at": "2026-11-29T20:31:15.428521+00:00",
       "commence_time": "2026-12-06T01:00:00Z"
     },
@@ -8715,6 +8715,19 @@
       "clv_points": 24.0,
       "captured_at": "2026-12-07T17:47:40.392899+00:00",
       "commence_time": "2026-12-16T02:00:00Z"
+    },
+    {
+      "game_id": 401932016,
+      "season": 2026,
+      "week": 34,
+      "home_team": "South Alabama Jaguars",
+      "away_team": "Fresno State Bulldogs",
+      "side": "home",
+      "recommended_spread_home": 6.5,
+      "closing_spread_home": -2.5,
+      "clv_points": 9.0,
+      "captured_at": "2026-12-07T17:47:40.392899+00:00",
+      "commence_time": "2026-12-17T00:30:00Z"
     }
   ]
 }
