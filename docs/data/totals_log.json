@@ -4075,11 +4075,19 @@
      -3.8,
      "B",
      1
+    ],
+    [
+     "2026-12-18T17:22:03.272998+00:00",
+     64.5,
+     58.5,
+     -6.0,
+     "A",
+     1
     ]
    ],
    "weather": {
-    "temperature": 63.7,
-    "wind_speed": 6.9,
+    "temperature": 61.3,
+    "wind_speed": 14.1,
     "precipitation": 0.0,
     "game_indoors": false
    },
@@ -4338,9 +4346,22 @@
      -1.4,
      "B",
      0
+    ],
+    [
+     "2026-12-18T17:22:03.272998+00:00",
+     51.5,
+     48.3,
+     -3.2,
+     "B",
+     1
     ]
    ],
-   "weather": null,
+   "weather": {
+    "temperature": 38.5,
+    "wind_speed": 11.5,
+    "precipitation": 0.0,
+    "game_indoors": false
+   },
    "book": "draftkings"
   },
   "Utah Utes|Texas Tech Red Raiders|2026-12-31T00:30:00Z|under": {
@@ -4505,6 +4526,14 @@
      -5.2,
      "B",
      1
+    ],
+    [
+     "2026-12-18T17:22:03.272998+00:00",
+     61.5,
+     55.3,
+     -6.2,
+     "B",
+     1
     ]
    ],
    "weather": null,
@@ -4664,5 +4693,5 @@
    "final_line": 36.5
   }
  },
- "updated": "2026-12-17T17:37:50.721982+00:00"
+ "updated": "2026-12-18T17:22:03.272998+00:00"
 }

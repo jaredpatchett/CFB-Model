@@ -1,134 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T16:48:13.991341+00:00",
-   "plays": [
-    {
-     "key": "Kentucky Wildcats|Louisville Cardinals|2026-11-28T17:00:00Z",
-     "label": "LOU -3.0",
-     "side": "LOU",
-     "home": "UK",
-     "away": "LOU",
-     "kickoff": "2026-11-28T17:00:00Z",
-     "marketSpread": 3,
-     "modelSpread": 15.71,
-     "prob": 0.793
-    },
-    {
-     "key": "North Texas Mean Green|UAB Blazers|2026-11-28T21:00:00Z",
-     "label": "UNT -2.5",
-     "side": "UNT",
-     "home": "UNT",
-     "away": "UAB",
-     "kickoff": "2026-11-28T21:00:00Z",
-     "marketSpread": -2.5,
-     "modelSpread": -13.75,
-     "prob": 0.765
-    },
-    {
-     "key": "Boise State Broncos|San Diego State Aztecs|2026-12-05T01:00:00Z",
-     "label": "SDSU +15.5",
-     "side": "SDSU",
-     "home": "BOIS",
-     "away": "SDSU",
-     "kickoff": "2026-12-05T01:00:00Z",
-     "marketSpread": -15.5,
-     "modelSpread": -4.99,
-     "prob": 0.751
-    },
-    {
-     "key": "Oklahoma State Cowboys|Kansas Jayhawks|2026-11-28T23:15:00Z",
-     "label": "KU +6.0",
-     "side": "KU",
-     "home": "OKST",
-     "away": "KU",
-     "kickoff": "2026-11-28T23:15:00Z",
-     "marketSpread": -6,
-     "modelSpread": 3.73,
-     "prob": 0.734
-    },
-    {
-     "key": "Ohio State Buckeyes|Michigan Wolverines|2026-11-28T17:00:00Z",
-     "label": "OSU -10.0",
-     "side": "OSU",
-     "home": "OSU",
-     "away": "MICH",
-     "kickoff": "2026-11-28T17:00:00Z",
-     "marketSpread": -10,
-     "modelSpread": -18.96,
-     "prob": 0.718
-    },
-    {
-     "key": "Rice Owls|Army Black Knights|2026-11-28T19:00:00Z",
-     "label": "ARMY -4.5",
-     "side": "ARMY",
-     "home": "RICE",
-     "away": "ARMY",
-     "kickoff": "2026-11-28T19:00:00Z",
-     "marketSpread": 4.5,
-     "modelSpread": 13.33,
-     "prob": 0.715
-    },
-    {
-     "key": "Bowling Green Falcons|UMass Minutemen|2026-11-28T20:30:00Z",
-     "label": "BGSU -3.5",
-     "side": "BGSU",
-     "home": "BGSU",
-     "away": "MASS",
-     "kickoff": "2026-11-28T20:30:00Z",
-     "marketSpread": -3.5,
-     "modelSpread": -11.9,
-     "prob": 0.706
-    },
-    {
-     "key": "Colorado Buffaloes|UCF Knights|2026-11-28T19:00:00Z",
-     "label": "UCF +2.5",
-     "side": "UCF",
-     "home": "COLO",
-     "away": "UCF",
-     "kickoff": "2026-11-28T19:00:00Z",
-     "marketSpread": -2.5,
-     "modelSpread": 5.69,
-     "prob": 0.701
-    },
-    {
-     "key": "Utah State Aggies|Texas State Bobcats|2026-11-29T02:30:00Z",
-     "label": "TXST -7.5",
-     "side": "TXST",
-     "home": "USU",
-     "away": "TXST",
-     "kickoff": "2026-11-29T02:30:00Z",
-     "marketSpread": 7.5,
-     "modelSpread": 15.41,
-     "prob": 0.695
-    },
-    {
-     "key": "Vanderbilt Commodores|Tennessee Volunteers|2026-11-29T00:00:00Z",
-     "label": "VAN +13.5",
-     "side": "VAN",
-     "home": "VAN",
-     "away": "TENN",
-     "kickoff": "2026-11-29T00:00:00Z",
-     "marketSpread": 13.5,
-     "modelSpread": 5.71,
-     "prob": 0.692
-    }
-   ],
-   "new": [
-    "Kentucky Wildcats|Louisville Cardinals|2026-11-28T17:00:00Z",
-    "North Texas Mean Green|UAB Blazers|2026-11-28T21:00:00Z",
-    "Boise State Broncos|San Diego State Aztecs|2026-12-05T01:00:00Z",
-    "Oklahoma State Cowboys|Kansas Jayhawks|2026-11-28T23:15:00Z",
-    "Ohio State Buckeyes|Michigan Wolverines|2026-11-28T17:00:00Z",
-    "Rice Owls|Army Black Knights|2026-11-28T19:00:00Z",
-    "Bowling Green Falcons|UMass Minutemen|2026-11-28T20:30:00Z",
-    "Colorado Buffaloes|UCF Knights|2026-11-28T19:00:00Z",
-    "Utah State Aggies|Texas State Bobcats|2026-11-29T02:30:00Z",
-    "Vanderbilt Commodores|Tennessee Volunteers|2026-11-29T00:00:00Z"
-   ],
-   "dropped": []
-  },
-  {
    "at": "2026-11-28T20:14:37.996871+00:00",
    "plays": [
     {
@@ -1378,6 +1250,12 @@
   },
   {
    "at": "2026-12-17T17:47:44.206661+00:00",
+   "plays": [],
+   "new": [],
+   "dropped": []
+  },
+  {
+   "at": "2026-12-18T17:46:49.803732+00:00",
    "plays": [],
    "new": [],
    "dropped": []
