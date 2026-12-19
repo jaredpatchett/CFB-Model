@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-18T17:22:00.929503+00:00",
+"as_of": "2026-12-19T16:46:25.783927+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -11,7 +11,7 @@
 "returning_production": 0.918
 },
 "Alabama": {
-"pace": 5.601449275362318,
+"pace": 5.64,
 "returning_production": 0.264
 },
 "App State": {
@@ -43,7 +43,7 @@
 "returning_production": 0.144
 },
 "BYU": {
-"pace": 5.785185185185185,
+"pace": 5.923076923076923,
 "returning_production": 0.785
 },
 "Ball State": {
@@ -83,7 +83,7 @@
 "returning_production": 0.409
 },
 "Cincinnati": {
-"pace": 5.9416058394160585,
+"pace": 5.905405405405405,
 "returning_production": 0.083
 },
 "Clemson": {
@@ -123,7 +123,7 @@
 "returning_production": 0.691
 },
 "Florida Atlantic": {
-"pace": 6.580419580419581,
+"pace": 6.538461538461538,
 "returning_production": 0.684
 },
 "Florida International": {
@@ -167,7 +167,7 @@
 "returning_production": 0.211
 },
 "Indiana": {
-"pace": 5.193548387096774,
+"pace": 5.2439024390243905,
 "returning_production": 0.166
 },
 "Iowa": {
@@ -479,7 +479,7 @@
 "returning_production": 0.57
 },
 "UConn": {
-"pace": 5.817518248175182,
+"pace": 5.8,
 "returning_production": 0.023
 },
 "UL Monroe": {

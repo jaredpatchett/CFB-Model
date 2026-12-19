@@ -4083,10 +4083,18 @@
      -6.0,
      "A",
      1
+    ],
+    [
+     "2026-12-19T16:46:27.645260+00:00",
+     62.5,
+     58.5,
+     -4.0,
+     "B",
+     1
     ]
    ],
    "weather": {
-    "temperature": 61.3,
+    "temperature": 60.6,
     "wind_speed": 14.1,
     "precipitation": 0.0,
     "game_indoors": false
@@ -4354,11 +4362,19 @@
      -3.2,
      "B",
      1
+    ],
+    [
+     "2026-12-19T16:46:27.645260+00:00",
+     51.5,
+     48.3,
+     -3.2,
+     "B",
+     1
     ]
    ],
    "weather": {
-    "temperature": 38.5,
-    "wind_speed": 11.5,
+    "temperature": 41.0,
+    "wind_speed": 12.7,
     "precipitation": 0.0,
     "game_indoors": false
    },
@@ -4534,6 +4550,14 @@
      -6.2,
      "B",
      1
+    ],
+    [
+     "2026-12-19T16:46:27.645260+00:00",
+     61.5,
+     55.3,
+     -6.2,
+     "B",
+     1
     ]
    ],
    "weather": null,
@@ -4655,7 +4679,12 @@
     "precipitation": 0.0,
     "game_indoors": false
    },
-   "book": "draftkings"
+   "book": "draftkings",
+   "total": 59.0,
+   "result": "W",
+   "units": 0.9091,
+   "final_grade": "B",
+   "final_line": 68.5
   },
   "Navy Midshipmen|Army Black Knights|2026-12-12T20:00:00Z|over": {
    "home": "Navy Midshipmen",
@@ -4691,7 +4720,37 @@
    "units": 0.9091,
    "final_grade": "B",
    "final_line": 36.5
+  },
+  "UCF Knights|Minnesota Golden Gophers|2026-12-27T00:30:00Z|over": {
+   "home": "UCF Knights",
+   "away": "Minnesota Golden Gophers",
+   "home_school": "UCF",
+   "away_school": "Minnesota",
+   "kickoff": "2026-12-27T00:30:00Z",
+   "side": "over",
+   "first": {
+    "at": "2026-12-19T16:46:27.645260+00:00",
+    "line": 41.5,
+    "pred": 52.3
+   },
+   "h": [
+    [
+     "2026-12-19T16:46:27.645260+00:00",
+     41.5,
+     52.3,
+     10.8,
+     "B",
+     1
+    ]
+   ],
+   "weather": {
+    "temperature": 62.4,
+    "wind_speed": 2.3,
+    "precipitation": 0.0,
+    "game_indoors": false
+   },
+   "book": "draftkings"
   }
  },
- "updated": "2026-12-18T17:22:03.272998+00:00"
+ "updated": "2026-12-19T16:46:27.645260+00:00"
 }
