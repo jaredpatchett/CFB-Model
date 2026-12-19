@@ -1162,6 +1162,7 @@ details.bc-note .bso-g > summary::before, details.bc-note[open] .bso-g > summary
 .bc-pill.is-small { color: var(--neon); background: rgba(57,240,122,0.1); border-color: rgba(57,240,122,0.6); }
 .bc-pill.is-wait { color: #FFB84D; background: rgba(255,184,77,0.1); border-color: rgba(255,184,77,0.6); }
 .bc-pill.is-pass { color: #FF7A59; background: rgba(255,122,89,0.08); border-color: rgba(255,122,89,0.55); }
+.bc-pill.is-track { color: var(--blue-light); background: rgba(120,170,255,0.08); border-color: rgba(120,170,255,0.55); }
 .bc-group { margin-top: 14px; }
 .bc-group-h { font-size: 12.5px; font-weight: 700; color: var(--muted); margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
 .bc-group-h em { font-style: normal; color: var(--muted-3, #64736B); }
@@ -3139,7 +3140,7 @@ window.MODEL_DATA = {"meta": {"modelName": "CFB", "sport": "EDGE", "subtitle": "
       s.kind = 'waiting'; s.label = 'WAITING ON MODEL'; s.color = 'var(--muted-3)';
       s.note = 'priced by preseason ratings only; becomes a play only if the in-season model still shows an edge once it can score this game';
     } else if (p.bowlWatch) {
-      s.kind = 'bowlwatch'; s.label = 'WATCH · BOWL'; s.color = 'var(--blue-light)'; s.note = 'not a bet: ' + p.game.bowlHold;
+      s.kind = 'bowlwatch'; s.label = 'TRACKING ONLY'; s.color = 'var(--blue-light)'; s.note = 'tracking only, not a bet: ' + p.game.bowlHold;
     } else if (isNearEvenTarget(p)) {
       s.kind = 'target'; s.label = 'TARGET · NEAR-EVEN ML'; s.color = 'var(--green)'; s.note = 'model 65%+ at +100 to +150 — small stake';
     } else if (p.qualifies && bigDogML) {
@@ -4549,7 +4550,7 @@ window.MODEL_DATA = {"meta": {"modelName": "CFB", "sport": "EDGE", "subtitle": "
       (nRemove ? ' &nbsp;&middot;&nbsp; <span class="bc-sum-rm">' + nRemove + ' in your tracker to take off</span>' : '') + '</div>' : '';
     return '' +
       '<div class="section-head mt-md"><div class="section-title"><div class="section-flag is-green"></div>' +
-      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() + renderBowlStarters() + renderBowlWatch() +
+      '<h2>Bet Card</h2></div></div>' + summary + body + renderBetCardTotals() + renderCfpTracking() + renderBowlStarters() + renderBowlWatch() +
       (chg && chg.dropped.length ? '<div class="bc-dropped"><div class="bc-note-h">Dropped off since the last run (' + esc(chg.since) + ') &mdash; not a bet now</div>' +
         chg.dropped.map(function (x) {
           var t = bcDroppedTracked(x.p);
@@ -5231,13 +5232,36 @@ window.MODEL_DATA = {"meta": {"modelName": "CFB", "sport": "EDGE", "subtitle": "
     if (!rows.length && !tots.length) return '';
     var rec = B.record || {}, tr = (D.totalsRecord || {}).bowl || {};
     var row = function (play, game, why) {
-      return '<div class="bc-drop-row"><span class="bc-pill is-pass">WATCH</span> <b>' + esc(play) + '</b> <span>' + esc(game) + '</span><div class="bc-note-s">' + esc(why) + '</div></div>';
+      return '<div class="bc-drop-row"><span class="bc-pill is-track">TRACKING ONLY</span> <b>' + esc(play) + '</b> <span>' + esc(game) + '</span><div class="bc-note-s">' + esc(why) + '</div></div>';
     };
-    return '<details class="bc-note" open><summary class="bc-note-h">&#127944; Bowl watch: tracked, not bets (' + (rows.length + tots.length) + ')</summary>' +
+    return '<details class="bc-note" open><summary class="bc-note-h">&#127944; Bowl watch: tracking only (' + (rows.length + tots.length) + ')</summary>' +
       '<p class="bc-note-s">So far: spreads ' + (rec.w || 0) + '-' + (rec.l || 0) + ', totals ' + (tr.w || 0) + '-' + (tr.l || 0) + '. None count toward your record.</p>' +
       rows.map(function (p) { return row(p.playLabel, abbrOf(p.game.away) + ' at ' + abbrOf(p.game.home) + ' · ' + edgeKickoff(p.game), 'Edge ' + p.sideEdge.toFixed(1) + ' pts. ' + p.game.bowlHold); }).join('') +
       tots.map(function (r) { return row((r.side === 'under' ? 'UNDER ' : 'OVER ') + r.line, abbrOf(r.away) + ' at ' + abbrOf(r.home) + ' · ' + propKickoff(r.kickoff), 'Grade ' + r.grade + ', edge ' + Math.abs(r.edge).toFixed(1) + ' pts'); }).join('') +
       '</details>';
+  }
+  // 12/19/2026 (Rod): the model's side on every playoff game, whatever the
+  // edge. Tracking only: never official, never in the record.
+  function renderCfpTracking() {
+    var now = Date.now();
+    var gs = (D.games || []).filter(function (g) {
+      return /playoff/i.test(g.bowl || '') && Date.parse(g.kickoffIso || '') > now - 4 * 3600 * 1000 && g.marketSpread != null && g.modelSpread != null;
+    }).sort(function (a, b) { return Date.parse(a.kickoffIso) - Date.parse(b.kickoffIso); });
+    if (!gs.length) return '';
+    var sgn = function (x) { return (x > 0 ? '+' : '') + x; };
+    var rows = gs.map(function (g) {
+      var edge = g.marketSpread - g.modelSpread, homeSide = edge > 0;
+      var side = homeSide ? abbrOf(g.home) + ' ' + sgn(g.marketSpread) : abbrOf(g.away) + ' ' + sgn(-g.marketSpread);
+      var m = -g.modelSpread, fav = m >= 0 ? abbrOf(g.home) : abbrOf(g.away);
+      var tot = (g.modelTotal != null && g.marketTotal != null)
+        ? ' &middot; Total: ' + (g.modelTotal > g.marketTotal ? 'OVER ' : 'UNDER ') + g.marketTotal + ' (model ' + Number(g.modelTotal).toFixed(1) + ')' : '';
+      var live = Date.parse(g.kickoffIso) <= now ? ' &middot; started' : '';
+      return '<div class="bc-drop-row"><span class="bc-pill is-track">TRACKING ONLY</span> <b>' + esc(side) + '</b> <span>' +
+        esc(abbrOf(g.away) + ' at ' + abbrOf(g.home)) + ' &middot; ' + esc(edgeKickoff(g)) + live + '</span>' +
+        '<div class="bc-note-s">Model: ' + esc(fav) + ' by ' + Math.abs(m).toFixed(1) + ', ' + Math.abs(edge).toFixed(1) + ' pts off the line' + tot + '</div></div>';
+    }).join('');
+    return '<details class="bc-note" open><summary class="bc-note-h">&#127942; Playoff: model sides, tracking only (' + gs.length + ')</summary>' +
+      '<p class="bc-note-s">The side the model likes in every CFP game. Not bets and not in your record: the model has no proven edge in playoff games.</p>' + rows + '</details>';
   }
   function renderBetCardTotals() {
     var rows = D.totals || [];
