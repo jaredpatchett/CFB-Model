@@ -90,10 +90,10 @@ def main():
     # last regular-season game ATS
     r = reg.dropna(subset=["market_spread_home", "margin"]).copy()
     r["t"] = pd.to_datetime(r.startDate, utc=True)
-    r["cov"] = r.margin + r.market_spread_home
-    long = pd.concat([r[["season", "t", "homeTeam", "cov"]].rename(columns={"homeTeam": "team"}),
-                      r[["season", "t", "awayTeam", "cov"]].rename(columns={"awayTeam": "team"}).assign(cov=-r["cov"].values)])
-    last = long.sort_values("t").groupby(["season", "team"]).cov.last().to_dict()
+    r["cover"] = r.margin + r.market_spread_home
+    long = pd.concat([r[["season", "t", "homeTeam", "cover"]].rename(columns={"homeTeam": "team"}),
+                      r[["season", "t", "awayTeam", "cover"]].rename(columns={"awayTeam": "team"}).assign(cover=-r["cover"].values)])
+    last = long.sort_values("t").groupby(["season", "team"])["cover"].last().to_dict()
     for sd, tc in (("h", "homeTeam"), ("a", "awayTeam")):
         a[sd + "_ats"] = [last.get((s, t), np.nan) for s, t in zip(a.season, a[tc])]
         a[sd + "_ap"] = [ap.get(s, {}).get(t, np.nan) for s, t in zip(a.season, a[tc])]
