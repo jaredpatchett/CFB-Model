@@ -1,0 +1,54 @@
+name: Postseason every-formula lab (spreads + totals on bowls/CFP)
+
+# Runs when lab/postseason_all_lab.txt changes on this lab branch. Results are
+# committed to this branch only. Touches nothing live.
+
+on:
+  push:
+    branches: [claude/postseason-all-lab]
+    paths: [lab/postseason_all_lab.txt]
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CFBD_API_KEY: ${{ secrets.CFBDATA_API_KEY }}
+      ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+      ODDSPAPI_API_KEY: ${{ secrets.PRIZEPICKS_API }}
+      PFF_API_KEY: ${{ secrets.PFF_API_KEY || secrets.CFB_API_KEY }}
+      YEARS: "2022 2023 2024 2025"
+      LAB_YEARS: "2019 2020 2021 2022 2023 2024 2025"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Restore cached historical CFBD data
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: cfbd-raw-${{ env.YEARS }}-${{ github.run_id }}
+          restore-keys: |
+            cfbd-raw-${{ env.YEARS }}-
+            cfbd-raw-
+      - name: Fetch historical data (2019-2025)
+        run: python scripts/fetch_historical_data.py --years $LAB_YEARS
+      - name: Run the lab
+        run: python -u scripts/postseason_all_lab.py 2>&1 | tee docs/data/postseason_all_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
+      - name: Commit results to the lab branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/postseason_all_lab* || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Postseason all-formula lab results [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin claude/postseason-all-lab && git push origin HEAD:claude/postseason-all-lab && break
+            sleep 7
+          done
