@@ -16,3 +16,18 @@ Reading anytime_td lines 2h before kickoff. Limits: 4,000 credits this run, 25,0
 
 Credits spent this run: 1   remaining on the key: 3,576
 STOPPED EARLY: the key is down to 3,576 credits and 25,000 are held back for the daily runs. Everything read so far is saved; run again to continue from here.
+Reading rush_yds lines 2h before kickoff. Limits: 700 credits this run, 1,800 held back.
+2025: 935 games looked at, 524 had rush_yds lines (394 different players, 3.2 per game, 6363 book lines)
+
+Credits spent this run: 479   remaining on the key: 3,097
+FINISHED: every game of the seasons asked for has been read.
+Reading receptions lines 2h before kickoff. Limits: 700 credits this run, 1,800 held back.
+2025: 935 games looked at, 319 had receptions lines (520 different players, 4.8 per game, 2297 book lines)
+
+Credits spent this run: 449   remaining on the key: 2,648
+FINISHED: every game of the seasons asked for has been read.
+Reading rec_yds lines 2h before kickoff. Limits: 700 credits this run, 1,800 held back.
+2025: 46 games looked at, 46 had rec_yds lines (293 different players, 7.6 per game, 1086 book lines)
+
+Credits spent this run: 479   remaining on the key: 2,169
+FINISHED: every game of the seasons asked for has been read.

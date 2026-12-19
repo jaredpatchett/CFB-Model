@@ -1924,3 +1924,375 @@ season,event_id,commence_time,home_team,away_team,snapshot,book,player,line,over
 2025,a12597fe519a345d8bfdb3f8bd37fc2d,2025-12-14T01:00:00Z,Washington Huskies,Boise State Broncos,2025-12-13T22:55:37Z,fanduel,Denzel Boston,4.5,-148.0,114.0
 2025,a12597fe519a345d8bfdb3f8bd37fc2d,2025-12-14T01:00:00Z,Washington Huskies,Boise State Broncos,2025-12-13T22:55:37Z,fanduel,Dezmen Roebuck,3.5,112.0,-146.0
 2025,a12597fe519a345d8bfdb3f8bd37fc2d,2025-12-14T01:00:00Z,Washington Huskies,Boise State Broncos,2025-12-13T22:55:37Z,fanduel,Decker DeGraaf,2.5,108.0,-140.0
+2025,7d7ebd0ca1068c66f895b2c1d9c346e9,2025-12-17T02:00:00Z,Jacksonville State Gamecocks,Troy Trojans,2025-12-16T23:55:37Z,fanduel,Deondre Johnson,2.5,-130.0,100.0
+2025,7d7ebd0ca1068c66f895b2c1d9c346e9,2025-12-17T02:00:00Z,Jacksonville State Gamecocks,Troy Trojans,2025-12-16T23:55:37Z,fanduel,DJ Epps,4.5,116.0,-152.0
+2025,7d7ebd0ca1068c66f895b2c1d9c346e9,2025-12-17T02:00:00Z,Jacksonville State Gamecocks,Troy Trojans,2025-12-16T23:55:37Z,fanduel,RaRa Thomas,2.5,-184.0,140.0
+2025,ed11cbf3b02850670bf213622cf4517b,2025-12-17T22:00:00Z,South Florida Bulls,Old Dominion Monarchs,2025-12-17T19:55:37Z,fanduel,Tre' Brown III,2.5,154.0,-205.0
+2025,ed11cbf3b02850670bf213622cf4517b,2025-12-17T22:00:00Z,South Florida Bulls,Old Dominion Monarchs,2025-12-17T19:55:37Z,fanduel,Na'eem Abdul-Rahim Gladding,3.5,102.0,-132.0
+2025,91a751096545f6c70dca0595cd243ac9,2025-12-18T01:30:00Z,Delaware Blue Hens,Louisiana Ragin Cajuns,2025-12-17T23:25:37Z,fanduel,Shelton Sampson Jr.,3.5,-113.0,-115.0
+2025,91a751096545f6c70dca0595cd243ac9,2025-12-18T01:30:00Z,Delaware Blue Hens,Louisiana Ragin Cajuns,2025-12-17T23:25:37Z,fanduel,Kyre Duplessis,4.5,100.0,-130.0
+2025,91a751096545f6c70dca0595cd243ac9,2025-12-18T01:30:00Z,Delaware Blue Hens,Louisiana Ragin Cajuns,2025-12-17T23:25:37Z,fanduel,Sean Wilson,4.5,-168.0,128.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Dash Luke,3.5,136.0,-178.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Jmariyae Robinson,4.5,116.0,-152.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Ronnel Johnson,2.5,-108.0,-120.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Corey Rucker,6.5,-140.0,108.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Hunter Summers,3.5,-114.0,-114.0
+2025,5628d5990478df5a36dabdf0a89bb699,2025-12-19T02:00:00Z,Arkansas State Red Wolves,Missouri State Bears,2025-12-18T23:55:37Z,fanduel,Chauncy Cobb,4.5,-108.0,-120.0
+2025,42aba02bd1d0ca3572d8df5ebbbbc4af,2025-12-19T16:00:00Z,Western Michigan Broncos,Kennesaw State Owls,2025-12-19T13:55:37Z,fanduel,Talique Williams,2.5,-118.0,-110.0
+2025,42aba02bd1d0ca3572d8df5ebbbbc4af,2025-12-19T16:00:00Z,Western Michigan Broncos,Kennesaw State Owls,2025-12-19T13:55:37Z,fanduel,Gabriel Benyard,5.5,130.0,-170.0
+2025,42aba02bd1d0ca3572d8df5ebbbbc4af,2025-12-19T16:00:00Z,Western Michigan Broncos,Kennesaw State Owls,2025-12-19T13:55:37Z,fanduel,Christian Moss,3.5,116.0,-152.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Greg Desrosiers Jr.,2.5,-196.0,148.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Justin Joly,3.5,112.0,-146.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Terrell Anderson,3.5,-132.0,102.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Cortez Braham Jr.,5.5,102.0,-132.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Jamari Hawkins,2.5,-114.0,-114.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Wesley Grimes,2.5,118.0,-158.0
+2025,9fbbf6305606ac80e7d6e50d06e0fe00,2025-12-19T19:30:00Z,NC State Wolfpack,Memphis Tigers,2025-12-19T17:25:38Z,fanduel,Noah Rogers,2.5,-114.0,-114.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Isaiah Sategna III,4.5,-146.0,112.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Isaiah Horton,2.5,116.0,-152.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Jaren Kanak,2.5,122.0,-160.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Deion Burks,3.5,126.0,-165.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Lotzeir Brooks,1.5,-176.0,134.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Germie Bernard,4.5,-156.0,120.0
+2025,5c1822bd971e75bf8eb736f083cfbd20,2025-12-20T01:00:00Z,Oklahoma Sooners,Alabama Crimson Tide,2025-12-19T22:55:37Z,fanduel,Ryan Williams,2.5,-138.0,106.0
+2025,02c39958a2623fd4e5bd08c15188bf63,2025-12-20T17:00:00Z,Texas A&M Aggies,Miami Hurricanes,2025-12-20T14:55:37Z,fanduel,CJ Daniels,2.5,-148.0,114.0
+2025,02c39958a2623fd4e5bd08c15188bf63,2025-12-20T17:00:00Z,Texas A&M Aggies,Miami Hurricanes,2025-12-20T14:55:37Z,fanduel,Mario Craver,3.5,-174.0,132.0
+2025,02c39958a2623fd4e5bd08c15188bf63,2025-12-20T17:00:00Z,Texas A&M Aggies,Miami Hurricanes,2025-12-20T14:55:37Z,fanduel,Malachi Toney,7.5,116.0,-152.0
+2025,02c39958a2623fd4e5bd08c15188bf63,2025-12-20T17:00:00Z,Texas A&M Aggies,Miami Hurricanes,2025-12-20T14:55:37Z,fanduel,Keelan Marion,2.5,-130.0,100.0
+2025,02c39958a2623fd4e5bd08c15188bf63,2025-12-20T17:00:00Z,Texas A&M Aggies,Miami Hurricanes,2025-12-20T14:55:37Z,fanduel,KC Concepcion,4.5,100.0,-130.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Zycarl Lewis Jr.,1.5,-178.0,132.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Shazz Preston,2.5,-144.0,110.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,De'Zhaun Stribling,3.5,136.0,-178.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Cayden Lee,3.5,126.0,-165.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Harrison Wallace III,4.5,116.0,-152.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Anthony Brown-Stephens,2.5,-146.0,112.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Deuce Alexander,2.5,130.0,-170.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Omari Hayes,2.5,126.0,-165.0
+2025,29dd5ea0c414ab7916d011fe1bd96892,2025-12-20T20:30:00Z,Ole Miss Rebels,Tulane Green Wave,2025-12-20T18:25:37Z,fanduel,Dae'Quan Wright,2.5,-120.0,-108.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Landon Ellis,2.5,108.0,-140.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Gary Bryant Jr.,2.5,112.0,-148.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Kenyon Sadiq,4.5,116.0,-152.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Nick DeGennaro,1.5,-114.0,-114.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Jaylan Sanchez,2.5,162.0,-215.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Malik Benson,2.5,-106.0,-122.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Dakorien Moore,3.5,134.0,-180.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Wayne Knight,2.5,-128.0,-102.0
+2025,cce1589adabc23fc7a9f036e143d61fd,2025-12-21T00:30:00Z,Oregon Ducks,James Madison Dukes,2025-12-20T22:25:38Z,fanduel,Braeden Wisloski,1.5,-235.0,175.0
+2025,c036889f6e4e2955d4e6fabe895af2bc,2025-12-22T19:00:00Z,Utah State Aggies,Washington State Cougars,2025-12-22T16:55:37Z,fanduel,Joshua Meredith,4.5,-128.0,-102.0
+2025,c036889f6e4e2955d4e6fabe895af2bc,2025-12-22T19:00:00Z,Utah State Aggies,Washington State Cougars,2025-12-22T16:55:37Z,fanduel,Brady Boyd,4.5,-102.0,-128.0
+2025,c49986aa8731de6e3c1723d9f8e91e02,2025-12-23T19:00:00Z,Louisville Cardinals,Toledo Rockets,2025-12-23T16:55:37Z,fanduel,Junior Vandeross III,6.5,102.0,-132.0
+2025,c49986aa8731de6e3c1723d9f8e91e02,2025-12-23T19:00:00Z,Louisville Cardinals,Toledo Rockets,2025-12-23T16:55:37Z,fanduel,Caullin Lacy,5.5,116.0,-152.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Marvis Parrish,2.5,148.0,-196.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,K.D. Hutchinson,5.5,136.0,-178.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Carl Chester,2.5,-146.0,112.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Tychaun Chapman,2.5,116.0,-152.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Matthew Henry,3.5,-128.0,-102.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Noah Meyers,3.5,152.0,-205.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Elijah Metcalf,5.5,-114.0,-114.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Jairus Mack,2.5,-114.0,-114.0
+2025,cb6e1250fee631fee65cd81bba1a2a0a,2025-12-23T22:30:00Z,Southern Mississippi Golden Eagles,Western Kentucky Hilltoppers,2025-12-23T20:25:37Z,fanduel,Moussa Barry,2.5,-130.0,-102.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,fanduel,Rodney Harris II,2.5,-130.0,100.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,fanduel,Chase Hendricks,5.5,-102.0,-128.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,fanduel,Troy Omeire,2.5,-114.0,-114.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,fanduel,Jaden Bradley,4.5,108.0,-140.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,fanduel,Daejon Reynolds,2.5,-245.0,182.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,williamhill_us,Rodney Harris II,2.5,-129.0,-104.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,williamhill_us,Jaden Bradley,4.5,104.0,-137.0
+2025,f518da1ee37719512dc3a4de4631332c,2025-12-24T02:00:00Z,Ohio Bobcats,UNLV Rebels,2025-12-23T23:55:38Z,williamhill_us,Chase Hendricks,5.5,-105.0,-127.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Cam Barfield,2.5,-114.0,-114.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Landon Sims,2.5,128.0,-172.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Kendrick Raphael,3.5,130.0,-170.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Brandon White,3.5,-128.0,-102.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Trond Grizzell,3.5,112.0,-146.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Jacob De Jesus,10.5,-146.0,112.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,fanduel,Pofele Ashlock,6.5,-110.0,-118.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,williamhill_us,Jacob De Jesus,11.5,110.0,-145.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,williamhill_us,Trond Grizzell,3.5,110.0,-145.0
+2025,a1dd323522b56837490d61ace49a97e0,2025-12-25T01:00:00Z,Hawaii Rainbow Warriors,California Golden Bears,2025-12-24T22:55:37Z,williamhill_us,Cam Barfield,2.5,-113.0,-118.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Griffin Wilde,4.5,-138.0,106.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Hayden Eligon II,3.5,108.0,-140.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Tyson Davis,1.5,-125.0,-104.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Langston Lewis,3.5,-115.0,-113.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Tommy McIntosh,2.5,-135.0,104.0
+2025,d9708069a1f10ee1e65510b3ddcf2a21,2025-12-26T18:00:00Z,Northwestern Wildcats,Central Michigan Chippewas,2025-12-26T15:55:37Z,fanduel,Hunter Welcing,2.5,128.0,-168.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Dorian Thomas,4.5,122.0,-160.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Jalen Smith,2.5,-138.0,106.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Javon Tracy,3.5,-128.0,-102.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Keagan Johnson,4.5,-154.0,118.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Damon Bankston,1.5,-174.0,132.0
+2025,3be9156167b64ba9f0510a1a47caf12c,2025-12-26T21:30:00Z,Minnesota Golden Gophers,New Mexico Lobos,2025-12-26T19:25:37Z,fanduel,Darius Taylor,3.5,-146.0,112.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,Devin McCuin,4.5,-130.0,100.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,AJ Wilson,2.5,106.0,-138.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,Dallas Payne,2.5,-102.0,-128.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,Alex Perry,4.5,-114.0,-114.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,Kyle McNeal,2.5,-113.0,-115.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,David Amador II,3.5,-184.0,140.0
+2025,11fe13524675e4250d66d78223cf7671,2025-12-27T01:00:00Z,UTSA Roadrunners,Florida International Panthers,2025-12-26T22:55:37Z,fanduel,Patrick Overmyer,3.5,-128.0,-102.0
+2025,2c37fe48857bfd4f7e8fa4a4c066ca2f,2025-12-27T17:00:00Z,Clemson Tigers,Penn State Nittany Lions,2025-12-27T14:55:37Z,fanduel,Devonte Ross,2.5,122.0,-160.0
+2025,2c37fe48857bfd4f7e8fa4a4c066ca2f,2025-12-27T17:00:00Z,Clemson Tigers,Penn State Nittany Lions,2025-12-27T14:55:37Z,fanduel,T.J. Moore,4.5,102.0,-132.0
+2025,2c37fe48857bfd4f7e8fa4a4c066ca2f,2025-12-27T17:00:00Z,Clemson Tigers,Penn State Nittany Lions,2025-12-27T14:55:37Z,fanduel,Trebor Pena,3.5,-102.0,-128.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Jamal Haynes,2.5,136.0,-178.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Jordan Allen,1.5,130.0,-170.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Carsen Ryan,3.5,126.0,-165.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Chase Roberts,3.5,108.0,-140.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Eric Rivers,3.5,116.0,-152.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Malik Rutherford,3.5,-156.0,120.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Parker Kingston,5.5,122.0,-160.0
+2025,9c639867b2791002bb123f03e36d3ea5,2025-12-27T20:30:00Z,BYU Cougars,Georgia Tech Yellow Jackets,2025-12-27T18:25:37Z,fanduel,Dean Patterson,1.5,-146.0,112.0
+2025,93bf74b692cc8ddf5be89a25df954d5a,2025-12-27T21:30:00Z,Fresno State Bulldogs,Miami (OH) RedHawks,2025-12-27T19:25:37Z,fanduel,Keith Reynolds,3.5,-114.0,-114.0
+2025,93bf74b692cc8ddf5be89a25df954d5a,2025-12-27T21:30:00Z,Fresno State Bulldogs,Miami (OH) RedHawks,2025-12-27T19:25:37Z,fanduel,Josiah Freeman,4.5,126.0,-165.0
+2025,93bf74b692cc8ddf5be89a25df954d5a,2025-12-27T21:30:00Z,Fresno State Bulldogs,Miami (OH) RedHawks,2025-12-27T19:25:37Z,fanduel,Cole Weaver,4.5,116.0,-152.0
+2025,a08a377ac132421947dc9f8d802f82f9,2025-12-27T22:45:00Z,San Diego State Aztecs,North Texas Mean Green,2025-12-27T20:40:37Z,fanduel,Wyatt Young,5.5,-108.0,-120.0
+2025,a08a377ac132421947dc9f8d802f82f9,2025-12-27T22:45:00Z,San Diego State Aztecs,North Texas Mean Green,2025-12-27T20:40:37Z,fanduel,Caleb Hawkins,1.5,-135.0,104.0
+2025,a08a377ac132421947dc9f8d802f82f9,2025-12-27T22:45:00Z,San Diego State Aztecs,North Texas Mean Green,2025-12-27T20:40:37Z,fanduel,Cameron Dorner,4.5,-114.0,-114.0
+2025,a08a377ac132421947dc9f8d802f82f9,2025-12-27T22:45:00Z,San Diego State Aztecs,North Texas Mean Green,2025-12-27T20:40:37Z,fanduel,Miles Coleman,2.5,-168.0,128.0
+2025,a08a377ac132421947dc9f8d802f82f9,2025-12-27T22:45:00Z,San Diego State Aztecs,North Texas Mean Green,2025-12-27T20:40:37Z,fanduel,Donovan Brown,2.5,-140.0,108.0
+2025,8449c7b1e25714e79347f84dd4676d29,2025-12-28T00:30:00Z,Missouri Tigers,Virginia Cavaliers,2025-12-27T22:25:37Z,fanduel,Jahmal Edrine,3.5,126.0,-165.0
+2025,8449c7b1e25714e79347f84dd4676d29,2025-12-28T00:30:00Z,Missouri Tigers,Virginia Cavaliers,2025-12-27T22:25:37Z,fanduel,Donovan Olugbode,3.5,-120.0,-108.0
+2025,8449c7b1e25714e79347f84dd4676d29,2025-12-28T00:30:00Z,Missouri Tigers,Virginia Cavaliers,2025-12-27T22:25:37Z,fanduel,Cam Ross,3.5,-152.0,116.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Tanner Koziol,4.5,104.0,-135.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Amare Thomas,6.5,-108.0,-120.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Dean Connors,2.5,102.0,-132.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Zavion Thomas,3.5,-130.0,100.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Barion Brown,4.5,130.0,-170.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,fanduel,Trey'Dez Green,3.5,132.0,-174.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,williamhill_us,Tanner Koziol,4.5,105.0,-137.0
+2025,d3b56634b3334a6221df4899b81bf412,2025-12-28T02:15:00Z,Houston Cougars,LSU Tigers,2025-12-28T00:10:37Z,williamhill_us,Zavion Thomas,3.5,-125.0,-106.0
+2025,5469259159946d4f739f1d867365e199,2025-12-29T19:00:00Z,Appalachian State Mountaineers,Georgia Southern Eagles,2025-12-29T16:55:37Z,fanduel,Camden Brown,5.5,-128.0,-102.0
+2025,5469259159946d4f739f1d867365e199,2025-12-29T19:00:00Z,Appalachian State Mountaineers,Georgia Southern Eagles,2025-12-29T16:55:37Z,fanduel,Jaden Barnes,3.5,-110.0,-118.0
+2025,5469259159946d4f739f1d867365e199,2025-12-29T19:00:00Z,Appalachian State Mountaineers,Georgia Southern Eagles,2025-12-29T16:55:37Z,fanduel,Marcus Sanders Jr.,4.5,100.0,-130.0
+2025,5469259159946d4f739f1d867365e199,2025-12-29T19:00:00Z,Appalachian State Mountaineers,Georgia Southern Eagles,2025-12-29T16:55:37Z,fanduel,Dalton Stroman,2.5,-104.0,-125.0
+2025,5469259159946d4f739f1d867365e199,2025-12-29T19:00:00Z,Appalachian State Mountaineers,Georgia Southern Eagles,2025-12-29T16:55:37Z,fanduel,Dalen Cobb,4.5,-102.0,-128.0
+2025,0e89e6be81e49b2e05f41ab688b362db,2025-12-30T19:00:00Z,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,2025-12-30T16:55:37Z,fanduel,Eli Finley,2.5,-120.0,-108.0
+2025,0e89e6be81e49b2e05f41ab688b362db,2025-12-30T19:00:00Z,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,2025-12-30T16:55:37Z,fanduel,Devin Gandy,2.5,165.0,-220.0
+2025,0e89e6be81e49b2e05f41ab688b362db,2025-12-30T19:00:00Z,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,2025-12-30T16:55:37Z,fanduel,Bryson Graves,2.5,142.0,-188.0
+2025,0e89e6be81e49b2e05f41ab688b362db,2025-12-30T19:00:00Z,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,2025-12-30T16:55:37Z,fanduel,Cameron Wright,2.5,130.0,-170.0
+2025,0e89e6be81e49b2e05f41ab688b362db,2025-12-30T19:00:00Z,Louisiana Tech Bulldogs,Coastal Carolina Chanticleers,2025-12-30T16:55:37Z,fanduel,Robby Washington,2.5,142.0,-188.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Braylon Staley,5.5,-128.0,-102.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Hudson Clement,2.5,-198.0,150.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Ethan Davis,3.5,116.0,-152.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,DeSean Bishop,1.5,144.0,-190.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Radarious Jackson,2.5,-135.0,104.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Miles Kitselman,1.5,-146.0,112.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Hank Beatty,5.5,104.0,-135.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Collin Dixon,3.5,-144.0,110.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,fanduel,Mike Matthews,4.5,-146.0,112.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,williamhill_us,Hank Beatty,5.5,100.0,-132.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,williamhill_us,Mike Matthews,4.5,-148.0,111.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,williamhill_us,Miles Kitselman,1.5,-143.0,108.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,williamhill_us,Braylon Staley,5.5,-130.0,-102.0
+2025,9c026fa3f51d3e506190c9512e71960a,2025-12-30T22:30:00Z,Illinois Fighting Illini,Tennessee Volunteers,2025-12-30T20:25:37Z,williamhill_us,DeSean Bishop,1.5,145.0,-193.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,fanduel,Eric McAlister,5.5,-138.0,106.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,fanduel,Joseph Manjack IV,4.5,-108.0,-120.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,fanduel,Tanook Hines,5.5,-118.0,-110.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,fanduel,Jaden Richardson,3.5,110.0,-144.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,williamhill_us,Tanook Hines,5.5,-122.0,-108.0
+2025,c04b192335eb8afec1cbffcd72b658cf,2025-12-31T02:00:00Z,TCU Horned Frogs,USC Trojans,2025-12-30T23:55:37Z,williamhill_us,Joseph Manjack IV,4.5,-109.0,-121.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Sahmir Hagans,2.5,136.0,-178.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Derek Eusebio,3.5,-132.0,102.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Cooper Barkate,4.5,-148.0,114.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Que'Sean Brown,4.5,136.0,-178.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Malik McClain,4.5,106.0,-138.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Jalen Moss,3.5,-154.0,118.0
+2025,be58b6906c480e3440f3c4b65a068f3e,2025-12-31T19:00:00Z,Duke Blue Devils,Arizona State Sun Devils,2025-12-31T16:55:37Z,fanduel,Jeremiah Hasley,3.5,-140.0,108.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Emmett Mosley V,3.5,-138.0,106.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Ryan Wingo,4.5,-114.0,-114.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Donaven McCulley,3.5,116.0,-152.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Parker Livingstone,2.5,-146.0,112.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Jack Endries,3.5,-102.0,-128.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Marlin Klein,2.5,136.0,-178.0
+2025,19a577346818332b03e9737e6aadf808,2025-12-31T20:00:00Z,Texas Longhorns,Michigan Wolverines,2025-12-31T17:55:37Z,fanduel,Andrew Marsh,4.5,122.0,-160.0
+2025,6f364b2f9038410b7cfedad799afddfb,2025-12-31T20:30:00Z,Utah Utes,Nebraska Cornhuskers,2025-12-31T18:25:38Z,fanduel,Dallen Bentley,3.5,-168.0,128.0
+2025,6f364b2f9038410b7cfedad799afddfb,2025-12-31T20:30:00Z,Utah Utes,Nebraska Cornhuskers,2025-12-31T18:25:38Z,fanduel,Nyziah Hunter,3.5,116.0,-152.0
+2025,6f364b2f9038410b7cfedad799afddfb,2025-12-31T20:30:00Z,Utah Utes,Nebraska Cornhuskers,2025-12-31T18:25:38Z,fanduel,Dane Key,2.5,-168.0,128.0
+2025,6f364b2f9038410b7cfedad799afddfb,2025-12-31T20:30:00Z,Utah Utes,Nebraska Cornhuskers,2025-12-31T18:25:38Z,fanduel,Larry Simmons,2.5,-138.0,106.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Malachi Toney,6.5,-102.0,-128.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,CJ Daniels,3.5,122.0,-160.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Elija Lofton,1.5,120.0,-160.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Brandon Inniss,1.5,-128.0,-102.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Bo Jackson,1.5,-146.0,112.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Keelan Marion,2.5,-156.0,120.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Mark Fletcher Jr.,1.5,116.0,-152.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Carnell Tate,4.5,-108.0,-120.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Max Klare,3.5,114.0,-148.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,fanduel,Jeremiah Smith,6.5,112.0,-146.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Elija Lofton,1.5,122.0,-162.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,CJ Daniels,3.5,125.0,-164.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Brandon Inniss,1.5,-130.0,-102.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Mark Fletcher Jr.,1.5,113.0,-150.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Keelan Marion,2.5,-159.0,121.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Malachi Toney,6.5,100.0,-132.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Jeremiah Smith,6.5,108.0,-143.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Bo Jackson,1.5,-165.0,112.0
+2025,d05ae1f8060582994d6d724ccbb5e21a,2026-01-01T00:30:00Z,Ohio State Buckeyes,Miami Hurricanes,2025-12-31T22:25:37Z,williamhill_us,Carnell Tate,4.5,-114.0,-115.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Terrance Carter Jr.,3.5,-138.0,106.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Malik Benson,3.5,130.0,-174.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Jamari Johnson,1.5,-178.0,132.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,J'Koby Williams,1.5,-174.0,132.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Caleb Douglas,4.5,102.0,-132.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Coy Eakin,2.5,-184.0,140.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Kenyon Sadiq,4.5,112.0,-146.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Dakorien Moore,2.5,108.0,-140.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Reggie Virgil,4.5,116.0,-152.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Jeremiah McClellan,2.5,-102.0,-128.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,fanduel,Cameron Dickey,2.5,120.0,-156.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Reggie Virgil,4.5,115.0,-152.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Jamari Johnson,1.5,-170.0,126.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Jeremiah McClellan,2.5,-103.0,-129.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Cameron Dickey,2.5,127.0,-170.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Coy Eakin,3.5,125.0,-164.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Dakorien Moore,2.5,109.0,-143.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Kenyon Sadiq,4.5,113.0,-150.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Malik Benson,3.5,130.0,-173.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Caleb Douglas,4.5,100.0,-132.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,Terrance Carter Jr.,3.5,-143.0,109.0
+2025,22c2cdc4f691ac3a9138cdf71231bb81,2026-01-01T17:00:00Z,Texas Tech Red Raiders,Oregon Ducks,2026-01-01T14:55:37Z,williamhill_us,J'Koby Williams,1.5,-176.0,132.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Omar Cooper Jr.,4.5,122.0,-160.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Ryan Williams,2.5,-102.0,-128.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Lotzeir Brooks,2.5,-168.0,128.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Germie Bernard,4.5,-108.0,-120.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Elijah Sarratt,4.5,102.0,-132.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Isaiah Horton,3.5,108.0,-140.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Charlie Becker,2.5,-138.0,106.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,fanduel,Josh Cuevas,3.5,120.0,-156.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Elijah Sarratt,4.5,100.0,-132.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Ryan Williams,2.5,-103.0,-129.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Charlie Becker,2.5,-136.0,103.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Germie Bernard,4.5,-109.0,-121.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Lotzeir Brooks,2.5,-170.0,127.0
+2025,7678978564e7c8a1d1913f8c1d4463e5,2026-01-01T21:00:00Z,Indiana Hoosiers,Alabama Crimson Tide,2026-01-01T18:55:37Z,williamhill_us,Isaiah Horton,3.5,107.0,-141.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Dae'Quan Wright,2.5,-128.0,-102.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Kewan Lacy,2.5,116.0,-152.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Oscar Delp,1.5,-130.0,100.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Zachariah Branch,6.5,114.0,-148.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Deuce Alexander,2.5,-102.0,-128.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Harrison Wallace III,3.5,-122.0,-106.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Dillon Bell,2.5,-130.0,100.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,De'Zhaun Stribling,3.5,100.0,-130.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Cayden Lee,2.5,-164.0,125.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Noah Thomas,1.5,-118.0,-112.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,fanduel,Lawson Luckie,1.5,106.0,-140.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Harrison Wallace III,3.5,-124.0,-106.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Deuce Alexander,2.5,-108.0,-122.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,De'Zhaun Stribling,3.5,100.0,-132.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Dae'Quan Wright,2.5,-130.0,-102.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Lawson Luckie,1.5,111.0,-145.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Oscar Delp,1.5,-130.0,100.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Noah Thomas,1.5,-125.0,-106.0
+2025,7203b3b2119a74b5e3506cbba10db3ef,2026-01-02T01:00:00Z,Georgia Bulldogs,Ole Miss Rebels,2026-01-01T22:55:38Z,williamhill_us,Dillon Bell,2.5,-124.0,-107.0
+2025,930671ccd2f2eb35afc046e27c999b03,2026-01-02T18:00:00Z,Texas State Bobcats,Rice Owls,2026-01-02T15:55:38Z,fanduel,Beau Sparks,5.5,-138.0,106.0
+2025,930671ccd2f2eb35afc046e27c999b03,2026-01-02T18:00:00Z,Texas State Bobcats,Rice Owls,2026-01-02T15:55:38Z,fanduel,Lincoln Pare,2.5,-164.0,125.0
+2025,930671ccd2f2eb35afc046e27c999b03,2026-01-02T18:00:00Z,Texas State Bobcats,Rice Owls,2026-01-02T15:55:38Z,fanduel,Chris Dawn Jr.,4.5,-148.0,114.0
+2025,930671ccd2f2eb35afc046e27c999b03,2026-01-02T18:00:00Z,Texas State Bobcats,Rice Owls,2026-01-02T15:55:38Z,fanduel,Aaron Turner,3.5,-168.0,128.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Jeff Caldwell,2.5,104.0,-135.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Eli Heidenreich,3.5,110.0,-144.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Cyrus Allen,3.5,106.0,-138.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Caleb Goodie,2.5,-102.0,-128.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Noah Jennings,1.5,-156.0,120.0
+2025,5bb624eddcdb91f1604d15e869b67fe6,2026-01-02T21:30:00Z,Cincinnati Bearcats,Navy Midshipmen,2026-01-02T19:25:37Z,fanduel,Joe Royer,2.5,126.0,-165.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Gio Richardson,1.5,-178.0,136.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Matthew Hibner,3.5,104.0,-135.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Javin Whatley,2.5,-114.0,-114.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Romello Brinson,2.5,-138.0,106.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Chris Hunter,2.5,126.0,-165.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Kris Hutson,6.5,108.0,-140.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Cam Barmore,1.5,-174.0,132.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Yamir Knight,3.5,124.0,-166.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Jordan Hudson,4.5,-146.0,112.0
+2025,485c875626910603ddd6d457d9f97e43,2026-01-03T01:00:00Z,SMU Mustangs,Arizona Wildcats,2026-01-02T22:55:37Z,fanduel,Tre Spivey,2.5,138.0,-182.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Seydou Traore,3.5,162.0,-215.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Carlos Hernandez,4.5,-146.0,112.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Ty Clark III,2.5,100.0,-130.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Fluff Bothwell,1.5,-102.0,-128.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Anthony Evans III,4.5,-114.0,-114.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Brenen Thompson,4.5,142.0,-188.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Ayden Williams,1.5,-108.0,-120.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Sawyer Racanelli,3.5,-108.0,-120.0
+2025,bd6818aa5f43e7496cc108c90adf335d,2026-01-03T01:00:00Z,Mississippi State Bulldogs,Wake Forest Demon Deacons,2026-01-02T22:55:37Z,fanduel,Sterling Berkhalter,1.5,-128.0,-102.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Adam Jones,2.5,134.0,-180.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Luke Mailander,2.5,108.0,-140.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Dane Steel,2.5,130.0,-170.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Chris Long,1.5,-138.0,106.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Taco Dowler,4.5,100.0,-130.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Daniel Sobkowicz,6.5,-102.0,-128.0
+2025,56504eac7bbc625f7316c6bad4354b93,2026-01-06T00:30:00Z,Montana State Bobcats,Illinois State Redbirds,2026-01-05T22:25:37Z,fanduel,Dylan Lord,3.5,110.0,-144.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Kewan Lacy,2.5,130.0,-174.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Malachi Toney,5.5,-148.0,114.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,De'Zhaun Stribling,3.5,-168.0,128.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Deuce Alexander,2.5,112.0,-146.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Elija Lofton,1.5,120.0,-160.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Cayden Lee,2.5,-114.0,-114.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Dae'Quan Wright,2.5,122.0,-160.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Harrison Wallace III,3.5,-160.0,122.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Alex Bauman,1.5,140.0,-188.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Keelan Marion,3.5,102.0,-132.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,CJ Daniels,3.5,-148.0,114.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,fanduel,Mark Fletcher Jr.,1.5,112.0,-146.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,CJ Daniels,3.5,-143.0,109.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Deuce Alexander,2.5,113.0,-150.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Mark Fletcher Jr.,1.5,112.0,-148.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Malachi Toney,5.5,-148.0,113.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Keelan Marion,3.5,-104.0,-129.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Alex Bauman,1.5,139.0,-190.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Elija Lofton,1.5,124.0,-164.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,Dae'Quan Wright,2.5,112.0,-145.0
+2025,169eeab0821162439c0ecf53db53f018,2026-01-09T00:30:00Z,Ole Miss Rebels,Miami Hurricanes,2026-01-08T22:25:37Z,williamhill_us,De'Zhaun Stribling,4.5,125.0,-180.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Omar Cooper Jr.,3.5,102.0,-132.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Dierre Hill Jr.,1.5,-192.0,142.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Jeremiah McClellan,1.5,-140.0,106.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Dakorien Moore,2.5,-160.0,122.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Jamari Johnson,1.5,-225.0,168.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Elijah Sarratt,4.5,136.0,-178.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Riley Nowakowski,1.5,-215.0,162.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Noah Whittington,1.5,-172.0,128.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,E.J. Williams Jr.,1.5,136.0,-178.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Charlie Becker,2.5,-122.0,-106.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Gary Bryant Jr.,0.5,-192.0,148.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Malik Benson,3.5,110.0,-144.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Roman Hemby,0.5,-180.0,140.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,fanduel,Kenyon Sadiq,3.5,-130.0,100.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,E.J. Williams Jr.,1.5,127.0,-170.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Omar Cooper Jr.,3.5,104.0,-137.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Kenyon Sadiq,3.5,-137.0,104.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Noah Whittington,1.5,-185.0,140.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Elijah Sarratt,3.5,-180.0,125.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Charlie Becker,2.5,-135.0,105.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Riley Nowakowski,2.5,132.0,-176.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Malik Benson,3.5,-107.0,-127.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Jeremiah McClellan,1.5,-143.0,108.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Roman Hemby,0.5,-200.0,150.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Dakorien Moore,2.5,-150.0,118.0
+2025,cb32b2b0ea14036d2aa37918891ded69,2026-01-10T00:30:00Z,Indiana Hoosiers,Oregon Ducks,2026-01-09T22:25:37Z,williamhill_us,Gary Bryant Jr.,0.5,-210.0,155.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Mark Fletcher Jr.,1.5,-114.0,-114.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Alex Bauman,1.5,-156.0,122.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Elijah Sarratt,4.5,100.0,-130.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Omar Cooper Jr.,3.5,108.0,-140.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Roman Hemby,0.5,-184.0,140.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Joshua Moore,0.5,-158.0,118.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Malachi Toney,5.5,-120.0,-108.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Joshisa Trader,0.5,-152.0,114.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,E.J. Williams Jr.,1.5,175.0,-235.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Keelan Marion,3.5,-114.0,-114.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,CJ Daniels,3.5,100.0,-130.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Charlie Becker,2.5,-144.0,110.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,fanduel,Riley Nowakowski,1.5,-210.0,158.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Riley Nowakowski,1.5,-200.0,150.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Charlie Becker,2.5,-155.0,120.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Omar Cooper Jr.,3.5,110.0,-145.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,CJ Daniels,3.5,105.0,-135.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Keelan Marion,3.5,-115.0,-115.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Elijah Sarratt,4.5,-125.0,-105.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,betmgm,Malachi Toney,5.5,-120.0,-110.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Elijah Sarratt,4.5,-115.0,-113.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Omar Cooper Jr.,3.5,-110.0,-122.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,E.J. Williams Jr.,1.5,170.0,-235.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Joshisa Trader,0.5,-165.0,120.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Roman Hemby,0.5,-190.0,141.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Joshua Moore,0.5,-155.0,122.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Riley Nowakowski,1.5,-220.0,165.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Alex Bauman,1.5,-157.0,119.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,CJ Daniels,3.5,103.0,-136.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Malachi Toney,5.5,-127.0,-105.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Keelan Marion,3.5,-121.0,-110.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Mark Fletcher Jr.,1.5,-125.0,-110.0
+2025,b9d4c49ff5254d29e970cbb40bb6b2ea,2026-01-20T00:30:00Z,Indiana Hoosiers,Miami Hurricanes,2026-01-19T22:25:37Z,williamhill_us,Charlie Becker,2.5,-150.0,113.0
