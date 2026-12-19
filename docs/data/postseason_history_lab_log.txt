@@ -1,0 +1,19 @@
+2014 39 postseason games, 39 with a spread
+2015 41 postseason games, 41 with a spread
+2016 41 postseason games, 41 with a spread
+2017 40 postseason games, 40 with a spread
+2018 39 postseason games, 38 with a spread
+2019 40 postseason games, 40 with a spread
+2020 26 postseason games, 26 with a spread
+2021 38 postseason games, 38 with a spread
+2022 42 postseason games, 42 with a spread
+2023 42 postseason games, 42 with a spread
+2024 46 postseason games, 46 with a spread
+2025 46 postseason games, 46 with a spread
+Traceback (most recent call last):
+  File "/home/runner/work/CFB-Model/CFB-Model/scripts/postseason_history_lab.py", line 151, in <module>
+    main()
+  File "/home/runner/work/CFB-Model/CFB-Model/scripts/postseason_history_lab.py", line 96, in main
+    last = long.sort_values("t").groupby(["season", "team"]).cov.last().to_dict()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'function' object has no attribute 'last'
