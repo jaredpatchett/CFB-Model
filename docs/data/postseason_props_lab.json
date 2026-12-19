@@ -1,0 +1,192 @@
+{
+ "notes": {
+  "rush_yds 2024": {
+   "postseason_games_with_lines": 2,
+   "players": 9,
+   "skipped": {
+    "no_match": 0,
+    "few_games": 0,
+    "other_side": 5
+   }
+  },
+  "rush_yds 2025": {
+   "postseason_games_with_lines": 46,
+   "players": 203,
+   "skipped": {
+    "no_match": 21,
+    "few_games": 0,
+    "other_side": 95
+   }
+  },
+  "receptions 2024": {
+   "postseason_games_with_lines": 2,
+   "players": 4,
+   "skipped": {
+    "no_match": 1,
+    "few_games": 0,
+    "other_side": 2
+   }
+  },
+  "receptions 2025": {
+   "postseason_games_with_lines": 43,
+   "players": 282,
+   "skipped": {
+    "no_match": 42,
+    "few_games": 0,
+    "other_side": 158
+   }
+  },
+  "rec_yds 2025": {
+   "postseason_games_with_lines": 46,
+   "players": 350,
+   "skipped": {
+    "no_match": 56,
+    "few_games": 0,
+    "other_side": 53
+   }
+  }
+ },
+ "rules": {
+  "rush yds under, edge 0%+, tough run D (OFFICIAL)": {
+   "all": {
+    "n": 48,
+    "record": "30-18-0",
+    "units": 8.47,
+    "roi": 17.6
+   },
+   "by_season": {
+    "2024": {
+     "n": 1,
+     "record": "0-1-0",
+     "units": -1.0,
+     "roi": -100.0
+    },
+    "2025": {
+     "n": 47,
+     "record": "30-17-0",
+     "units": 9.47,
+     "roi": 20.2
+    }
+   }
+  },
+  "rush yds under, edge 0%+, any run D": {
+   "all": {
+    "n": 91,
+    "record": "57-34-0",
+    "units": 16.24,
+    "roi": 17.8
+   },
+   "by_season": {
+    "2024": {
+     "n": 4,
+     "record": "2-2-0",
+     "units": -0.23,
+     "roi": -5.7
+    },
+    "2025": {
+     "n": 87,
+     "record": "55-32-0",
+     "units": 16.47,
+     "roi": 18.9
+    }
+   }
+  },
+  "receptions under, edge 30%+ (OFFICIAL)": {
+   "all": {
+    "n": 21,
+    "record": "9-12-0",
+    "units": -3.31,
+    "roi": -15.8
+   },
+   "by_season": {
+    "2025": {
+     "n": 21,
+     "record": "9-12-0",
+     "units": -3.31,
+     "roi": -15.8
+    }
+   }
+  },
+  "receptions under, edge 0%+": {
+   "all": {
+    "n": 67,
+    "record": "38-29-0",
+    "units": 0.74,
+    "roi": 1.1
+   },
+   "by_season": {
+    "2024": {
+     "n": 1,
+     "record": "0-1-0",
+     "units": -1.0,
+     "roi": -100.0
+    },
+    "2025": {
+     "n": 66,
+     "record": "38-28-0",
+     "units": 1.74,
+     "roi": 2.6
+    }
+   }
+  },
+  "rec yds over, edge 15-30%, line 25.5+ (OFFICIAL)": {
+   "all": {
+    "n": 10,
+    "record": "7-3-0",
+    "units": 3.29,
+    "roi": 32.9
+   },
+   "by_season": {
+    "2025": {
+     "n": 10,
+     "record": "7-3-0",
+     "units": 3.29,
+     "roi": 32.9
+    }
+   }
+  },
+  "rec yds over, edge 0%+": {
+   "all": {
+    "n": 104,
+    "record": "59-45-0",
+    "units": 7.51,
+    "roi": 7.2
+   },
+   "by_season": {
+    "2025": {
+     "n": 104,
+     "record": "59-45-0",
+     "units": 7.51,
+     "roi": 7.2
+    }
+   }
+  },
+  "ALL THREE OFFICIAL RULES": {
+   "all": {
+    "n": 79,
+    "record": "46-33-0",
+    "units": 8.45,
+    "roi": 10.7
+   },
+   "by_season": {
+    "2024": {
+     "n": 1,
+     "record": "0-1-0",
+     "units": -1.0,
+     "roi": -100.0
+    },
+    "2025": {
+     "n": 78,
+     "record": "46-32-0",
+     "units": 9.45,
+     "roi": 12.1
+    }
+   }
+  }
+ },
+ "run_def_buckets": {
+  "tough": 48,
+  "average": 29,
+  "soft": 14
+ }
+}
