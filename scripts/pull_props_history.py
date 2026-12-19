@@ -58,6 +58,8 @@ REGION = "us"
 FMT = "%Y-%m-%dT%H:%M:%SZ"
 SEASON_START, SEASON_END = (8, 20), (12, 16)         # regular season and conference championships
 DAY_STARTS_HOUR = 10                                 # a "day" of games runs 10:00 UTC to 10:00 UTC (6am Eastern)
+POST_START, POST_END = (12, 14), (1, 22)           # --postseason: bowls and CFP (Dec 14 to Jan 22 of the next year)
+POSTSEASON = False                                   # set from --postseason in main()
 SAVE_EVERY = 40
 LINE_COLS = ["season", "event_id", "commence_time", "home_team", "away_team", "snapshot", "book", "player", "line", "over", "under"]
 EVENT_COLS = ["season", "event_id", "commence_time", "home_team", "away_team", "asked_for", "status", "lines", "credits"]
@@ -124,8 +126,13 @@ def get(path, params, budget, cost, soft=()):
 
 
 def game_days(season):
-    d = datetime(season, *SEASON_START, DAY_STARTS_HOUR, tzinfo=timezone.utc)
-    end = min(datetime(season, *SEASON_END, DAY_STARTS_HOUR, tzinfo=timezone.utc), datetime.now(timezone.utc) - timedelta(hours=6))
+    if POSTSEASON:
+        d = datetime(season, *POST_START, DAY_STARTS_HOUR, tzinfo=timezone.utc)
+        end = datetime(season + 1, *POST_END, DAY_STARTS_HOUR, tzinfo=timezone.utc)
+    else:
+        d = datetime(season, *SEASON_START, DAY_STARTS_HOUR, tzinfo=timezone.utc)
+        end = datetime(season, *SEASON_END, DAY_STARTS_HOUR, tzinfo=timezone.utc)
+    end = min(end, datetime.now(timezone.utc) - timedelta(hours=6))
     while d < end:
         yield d
         d += timedelta(days=1)
@@ -212,9 +219,9 @@ def pull_season(season, hours_before, budget):
     return lines, events, finished, why
 
 
-def main(seasons, hours_before, max_credits, reserve, market="receptions"):
-    global MARKET_NAME, MARKET
-    MARKET_NAME, MARKET = market, MARKETS[market]
+def main(seasons, hours_before, max_credits, reserve, market="receptions", postseason=False):
+    global MARKET_NAME, MARKET, POSTSEASON
+    MARKET_NAME, MARKET, POSTSEASON = market, MARKETS[market], postseason
     config.require_keys("ODDS_API_KEY")
     os.makedirs(OUT_DIR, exist_ok=True)
     budget = Budget(max_credits, reserve)
@@ -247,5 +254,6 @@ if __name__ == "__main__":
     ap.add_argument("--max-credits", type=int, default=20000)
     ap.add_argument("--reserve", type=int, default=25000)
     ap.add_argument("--market", choices=sorted(MARKETS), default="receptions")
+    ap.add_argument("--postseason", action="store_true", help="read bowls and playoff games (Dec 14 - Jan 22) instead of the regular season")
     a = ap.parse_args()
-    main(sorted(a.seasons), a.hours_before, a.max_credits, a.reserve, a.market)
+    main(sorted(a.seasons), a.hours_before, a.max_credits, a.reserve, a.market, a.postseason)

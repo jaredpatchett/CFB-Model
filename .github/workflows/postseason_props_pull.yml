@@ -1,0 +1,44 @@
+name: Postseason props pull (bowl and CFP prop lines, 2024-25)
+
+# Runs when lab/postseason_props_pull.txt changes on this lab branch.
+# Reads receptions, rush yds and anytime TD lines for past bowls and playoff
+# games (Dec 14 - Jan 22) and commits them to this branch only.
+# About 10 credits per game per market; never dips below the 25,000 reserve.
+
+on:
+  push:
+    branches: [claude/postseason-all-lab]
+    paths: [lab/postseason_props_pull.txt]
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Pull postseason prop lines
+        run: |
+          for m in receptions rush_yds anytime_td; do
+            python scripts/pull_props_history.py --postseason --market $m --seasons 2024 2025 --max-credits 4000 --reserve 25000 | tee -a lab/postseason_props_pull_log.txt
+          done
+      - name: Commit to the lab branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/props_history lab/postseason_props_pull_log.txt || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Postseason prop lines [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin claude/postseason-all-lab && git push origin HEAD:claude/postseason-all-lab && break
+            sleep 7
+          done
