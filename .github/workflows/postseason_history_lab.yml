@@ -1,0 +1,36 @@
+name: Postseason history lab (simple rules on bowls/CFP 2014-25)
+
+on:
+  push:
+    branches: [claude/postseason-all-lab]
+    paths: [lab/postseason_history_lab.txt]
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CFBD_API_KEY: ${{ secrets.CFBDATA_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Run the lab
+        run: python -u scripts/postseason_history_lab.py 2>&1 | tee docs/data/postseason_history_lab_log.txt; test ${PIPESTATUS[0]} -eq 0
+      - name: Commit results to the lab branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/postseason_history_lab* || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Postseason history lab results [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin claude/postseason-all-lab && git push origin HEAD:claude/postseason-all-lab && break
+            sleep 7
+          done
