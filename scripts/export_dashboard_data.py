@@ -1794,10 +1794,13 @@ def main(year: int):
                       f"{' (with PFF numbers)' if getattr(config, 'PUBLISH_PFF_NUMBERS', False) else ''}")
         except Exception as e:
             print(f"  [warn] matchup grades skipped ({type(e).__name__}: {e})")
-        # 12/2026: bowl props are watch only (src/analysis/bowls.py). The kind
+        # 12/2026: bowl props are watch only (src/analysis/bowls.py), except the
+        # kinds in config.BOWL_OFFICIAL_PROP_KINDS (12/19/2026). The kind
         # changes too, so they never enter the official prop record.
         n_bowl_props = 0
         for p in props_out:
+            if p.get("play_kind") in getattr(config, "BOWL_OFFICIAL_PROP_KINDS", set()):
+                continue        # 12/19/2026: tested profitable in bowls, stays official
             if bowls.held(p.get("start_time")) and (p.get("is_official_play") or p.get("play_kind") in ("rec_under", "rec_under_lean")):
                 n_bowl_props += bool(p.get("is_official_play"))
                 p["is_official_play"], p["is_watch_play"], p["bowl_watch"] = False, True, True

@@ -65,3 +65,10 @@ PUBLISH_PFF_NUMBERS = False
 # Bowls and playoff games (12/2026, Rod): False = watch only -- logged and
 # graded, never official. See src/analysis/bowls.py.
 BOWL_BETS_LIVE = False
+
+# 12/19/2026 (Rod): props that stay OFFICIAL in bowls and playoff games even
+# while BOWL_BETS_LIVE is False. Postseason props lab (2025 bowl/CFP lines):
+# rush yds unders vs tough run D 30-18 +17.6%, rec yds overs 15-30% on 25.5+
+# 7-3; receptions unders 30%+ went 9-12, so they stay watch only in bowls.
+# See docs/data/postseason_props_lab.json (branch claude/postseason-all-lab).
+BOWL_OFFICIAL_PROP_KINDS = {"rush_under", "rec_yds_over"}

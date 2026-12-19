@@ -1,0 +1,21 @@
+name: Start a model run now (on push)
+
+# 12/19/2026: starts the normal model run (manual_run.yml) when
+# lab/run_now.txt changes on main, so a run can be started without the
+# Actions tab. Does nothing else.
+
+on:
+  push:
+    branches: [main]
+    paths: [lab/run_now.txt]
+
+permissions:
+  actions: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run manual_run.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
