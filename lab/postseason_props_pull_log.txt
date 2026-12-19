@@ -1,0 +1,18 @@
+Reading receptions lines 2h before kickoff. Limits: 4,000 credits this run, 25,000 held back.
+2024: 869 games looked at, 390 had receptions lines (432 different players, 4.3 per game, 2169 book lines) -- NOT FINISHED
+2025: not started
+
+Credits spent this run: 1   remaining on the key: 3,578
+STOPPED EARLY: the key is down to 3,578 credits and 25,000 are held back for the daily runs. Everything read so far is saved; run again to continue from here.
+Reading rush_yds lines 2h before kickoff. Limits: 4,000 credits this run, 25,000 held back.
+2024: 869 games looked at, 492 had rush_yds lines (327 different players, 2.8 per game, 8047 book lines) -- NOT FINISHED
+2025: not started
+
+Credits spent this run: 1   remaining on the key: 3,577
+STOPPED EARLY: the key is down to 3,577 credits and 25,000 are held back for the daily runs. Everything read so far is saved; run again to continue from here.
+Reading anytime_td lines 2h before kickoff. Limits: 4,000 credits this run, 25,000 held back.
+2024: 869 games looked at, 576 had anytime_td lines (2205 different players, 24.9 per game, 48331 book lines) -- NOT FINISHED
+2025: not started
+
+Credits spent this run: 1   remaining on the key: 3,576
+STOPPED EARLY: the key is down to 3,576 credits and 25,000 are held back for the daily runs. Everything read so far is saved; run again to continue from here.
