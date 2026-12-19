@@ -50,7 +50,7 @@ import config
 
 OUT_DIR = "data/props_history"
 MARKETS = {"receptions": "player_receptions", "anytime_td": "player_anytime_td",
-           "rush_yds": "player_rush_yds"}             # rush_yds added 11/2026 (rush yds unders backtest)
+           "rush_yds": "player_rush_yds", "rec_yds": "player_reception_yds"}             # rush_yds added 11/2026 (rush yds unders backtest)
 MARKET_NAME = "receptions"                           # set from --market in main()
 MARKET = MARKETS[MARKET_NAME]
 SIDES = {"over": "over", "under": "under", "yes": "over", "no": "under"}

@@ -3,7 +3,7 @@ name: Postseason props pull (bowl and CFP prop lines, 2024-25)
 # Runs when lab/postseason_props_pull.txt changes on this lab branch.
 # Reads receptions, rush yds and anytime TD lines for past bowls and playoff
 # games (Dec 14 - Jan 22) and commits them to this branch only.
-# About 10 credits per game per market; never dips below the 25,000 reserve.
+# About 10 credits per game per market; 2025 only, capped so the key keeps 1,800+ credits for daily runs.
 
 on:
   push:
@@ -27,8 +27,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Pull postseason prop lines
         run: |
-          for m in receptions rush_yds anytime_td; do
-            python scripts/pull_props_history.py --postseason --market $m --seasons 2024 2025 --max-credits 4000 --reserve 25000 | tee -a lab/postseason_props_pull_log.txt
+          for m in rush_yds receptions rec_yds; do
+            python scripts/pull_props_history.py --postseason --market $m --seasons 2025 --max-credits 700 --reserve 1800 | tee -a lab/postseason_props_pull_log.txt
           done
       - name: Commit to the lab branch
         if: always()
