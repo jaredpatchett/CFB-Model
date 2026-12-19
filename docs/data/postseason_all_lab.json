@@ -1,0 +1,2466 @@
+{
+ "games": 214,
+ "cfp_games": 31,
+ "coverage": {
+  "m": 205,
+  "market_spread_home": 214,
+  "market_spread_open_home": 61,
+  "market_over_under": 206,
+  "market_over_under_open": 65,
+  "h_reg": 214,
+  "h_ap": 72,
+  "h_ats": 214
+ },
+ "openers_by_season": {
+  "2021": 0,
+  "2022": 0,
+  "2023": 42,
+  "2024": 12,
+  "2025": 7
+ },
+ "rules": {
+  "S01 model 1.9+ (close)": {
+   "all": {
+    "group": "S01 model 1.9+ (close)",
+    "n": 176,
+    "record": "81-91-4",
+    "hit_rate": 0.471,
+    "units": -17.36,
+    "roi": -0.099,
+    "z": -1.39,
+    "roi_by_period": {
+     "2021": -0.241,
+     "2022": 0.141,
+     "2023": -0.297,
+     "2024": 0.007,
+     "2025": -0.109
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 146,
+    "record": "67-75-4",
+    "hit_rate": 0.472,
+    "units": -14.09,
+    "roi": -0.097,
+    "z": -1.24,
+    "roi_by_period": {
+     "2021": -0.241,
+     "2022": 0.141,
+     "2023": -0.297,
+     "2024": 0.007
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 30,
+    "record": "14-16-0",
+    "hit_rate": 0.467,
+    "units": -3.27,
+    "roi": -0.109,
+    "z": -0.62,
+    "roi_by_period": {
+     "2025": -0.109
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 24,
+    "record": "13-11-0",
+    "hit_rate": 0.542,
+    "units": 0.82,
+    "roi": 0.034,
+    "z": 0.17,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2022": 0.909,
+     "2023": -0.364,
+     "2024": -0.455,
+     "2025": 0.273
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.162
+  },
+  "S02 model 1.9+ (open)": {
+   "all": {
+    "group": "S02 model 1.9+ (open)",
+    "n": 49,
+    "record": "20-27-2",
+    "hit_rate": 0.426,
+    "units": -8.82,
+    "roi": -0.18,
+    "z": -1.35,
+    "roi_by_period": {
+     "2023": -0.262,
+     "2024": 0.172,
+     "2025": -0.236
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 44,
+    "record": "18-24-2",
+    "hit_rate": 0.429,
+    "units": -7.64,
+    "roi": -0.174,
+    "z": -1.23,
+    "roi_by_period": {
+     "2023": -0.262,
+     "2024": 0.172
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 5,
+    "record": "2-3-0",
+    "hit_rate": 0.4,
+    "units": -1.18,
+    "roi": -0.236,
+    "z": -0.51,
+    "roi_by_period": {
+     "2025": -0.236
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 5,
+    "record": "1-4-0",
+    "hit_rate": 0.2,
+    "units": -3.09,
+    "roi": -0.618,
+    "z": -1.62,
+    "roi_by_period": {
+     "2023": -0.364,
+     "2024": -1.0,
+     "2025": -1.0
+    }
+   },
+   "opener_rule": true,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": null
+  },
+  "S03 card: top 10 edges per postseason (open)": {
+   "all": {
+    "group": "S03 card: top 10 edges per postseason (open)",
+    "n": 24,
+    "record": "9-13-2",
+    "hit_rate": 0.409,
+    "units": -4.82,
+    "roi": -0.201,
+    "z": -1.07,
+    "roi_by_period": {
+     "2023": -0.518,
+     "2024": 0.172,
+     "2025": -0.236
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 19,
+    "record": "7-10-2",
+    "hit_rate": 0.412,
+    "units": -3.64,
+    "roi": -0.191,
+    "z": -0.91,
+    "roi_by_period": {
+     "2023": -0.518,
+     "2024": 0.172
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 5,
+    "record": "2-3-0",
+    "hit_rate": 0.4,
+    "units": -1.18,
+    "roi": -0.236,
+    "z": -0.51,
+    "roi_by_period": {
+     "2025": -0.236
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 5,
+    "record": "1-4-0",
+    "hit_rate": 0.2,
+    "units": -3.09,
+    "roi": -0.618,
+    "z": -1.62,
+    "roi_by_period": {
+     "2023": -0.364,
+     "2024": -1.0,
+     "2025": -1.0
+    }
+   },
+   "opener_rule": true,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": null
+  },
+  "S04 model at open, pass if line moved away": {
+   "all": {
+    "group": "S04 model at open, pass if line moved away",
+    "n": 38,
+    "record": "17-19-2",
+    "hit_rate": 0.472,
+    "units": -3.55,
+    "roi": -0.093,
+    "z": -0.61,
+    "roi_by_period": {
+     "2023": -0.229,
+     "2024": 0.345,
+     "2025": 0.909
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 36,
+    "record": "15-19-2",
+    "hit_rate": 0.441,
+    "units": -5.36,
+    "roi": -0.149,
+    "z": -0.96,
+    "roi_by_period": {
+     "2023": -0.229,
+     "2024": 0.345
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 2,
+    "record": "2-0-0",
+    "hit_rate": 1.0,
+    "units": 1.82,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2025": 0.909
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 4,
+    "record": "1-3-0",
+    "hit_rate": 0.25,
+    "units": -2.09,
+    "roi": -0.523,
+    "z": -1.1,
+    "roi_by_period": {
+     "2023": -0.364,
+     "2024": -1.0
+    }
+   },
+   "opener_rule": true,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": null
+  },
+  "S05 model edge 1.9-5 (close)": {
+   "all": {
+    "group": "S05 model edge 1.9-5 (close)",
+    "n": 52,
+    "record": "20-32-0",
+    "hit_rate": 0.385,
+    "units": -13.82,
+    "roi": -0.266,
+    "z": -2.04,
+    "roi_by_period": {
+     "2021": -0.284,
+     "2022": -0.618,
+     "2023": -0.413,
+     "2024": -0.182,
+     "2025": -0.045
+    },
+    "seasons_up": 0
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 40,
+    "record": "14-26-0",
+    "hit_rate": 0.35,
+    "units": -13.27,
+    "roi": -0.332,
+    "z": -2.28,
+    "roi_by_period": {
+     "2021": -0.284,
+     "2022": -0.618,
+     "2023": -0.413,
+     "2024": -0.182
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 12,
+    "record": "6-6-0",
+    "hit_rate": 0.5,
+    "units": -0.55,
+    "roi": -0.045,
+    "z": -0.16,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 6,
+    "record": "3-3-0",
+    "hit_rate": 0.5,
+    "units": -0.27,
+    "roi": -0.045,
+    "z": -0.11,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2024": -1.0,
+     "2025": 0.273
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.22
+  },
+  "S06 model edge 5-10 (close)": {
+   "all": {
+    "group": "S06 model edge 5-10 (close)",
+    "n": 81,
+    "record": "39-40-2",
+    "hit_rate": 0.494,
+    "units": -4.55,
+    "roi": -0.056,
+    "z": -0.53,
+    "roi_by_period": {
+     "2021": -0.403,
+     "2022": 0.195,
+     "2023": -0.152,
+     "2024": 0.162,
+     "2025": -0.119
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 68,
+    "record": "33-33-2",
+    "hit_rate": 0.5,
+    "units": -3.0,
+    "roi": -0.044,
+    "z": -0.38,
+    "roi_by_period": {
+     "2021": -0.403,
+     "2022": 0.195,
+     "2023": -0.152,
+     "2024": 0.162
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 13,
+    "record": "6-7-0",
+    "hit_rate": 0.462,
+    "units": -1.55,
+    "roi": -0.119,
+    "z": -0.43,
+    "roi_by_period": {
+     "2025": -0.119
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 11,
+    "record": "7-4-0",
+    "hit_rate": 0.636,
+    "units": 2.36,
+    "roi": 0.215,
+    "z": 0.74,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": 0.909,
+     "2023": -0.045,
+     "2024": -0.045,
+     "2025": 0.432
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.215
+  },
+  "S07 model edge 10+ (close)": {
+   "all": {
+    "group": "S07 model edge 10+ (close)",
+    "n": 43,
+    "record": "22-19-2",
+    "hit_rate": 0.537,
+    "units": 1.0,
+    "roi": 0.023,
+    "z": 0.16,
+    "roi_by_period": {
+     "2021": 0.055,
+     "2022": 0.388,
+     "2023": -0.455,
+     "2024": 0.055,
+     "2025": -0.236
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 38,
+    "record": "20-16-2",
+    "hit_rate": 0.556,
+    "units": 2.18,
+    "roi": 0.057,
+    "z": 0.38,
+    "roi_by_period": {
+     "2021": 0.055,
+     "2022": 0.388,
+     "2023": -0.455,
+     "2024": 0.055
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 5,
+    "record": "2-3-0",
+    "hit_rate": 0.4,
+    "units": -1.18,
+    "roi": -0.236,
+    "z": -0.51,
+    "roi_by_period": {
+     "2025": -0.236
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 7,
+    "record": "3-4-0",
+    "hit_rate": 0.429,
+    "units": -1.27,
+    "roi": -0.182,
+    "z": -0.47,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2023": -1.0,
+     "2024": -0.364,
+     "2025": -0.045
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": true,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.283
+  },
+  "S08 fade the model 1.9+ (close)": {
+   "all": {
+    "group": "S08 fade the model 1.9+ (close)",
+    "n": 176,
+    "record": "91-81-4",
+    "hit_rate": 0.529,
+    "units": 1.73,
+    "roi": 0.01,
+    "z": 0.14,
+    "roi_by_period": {
+     "2021": 0.152,
+     "2022": -0.23,
+     "2023": 0.206,
+     "2024": -0.093,
+     "2025": 0.018
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 146,
+    "record": "75-67-4",
+    "hit_rate": 0.528,
+    "units": 1.18,
+    "roi": 0.008,
+    "z": 0.1,
+    "roi_by_period": {
+     "2021": 0.152,
+     "2022": -0.23,
+     "2023": 0.206,
+     "2024": -0.093
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 30,
+    "record": "16-14-0",
+    "hit_rate": 0.533,
+    "units": 0.55,
+    "roi": 0.018,
+    "z": 0.1,
+    "roi_by_period": {
+     "2025": 0.018
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 24,
+    "record": "11-13-0",
+    "hit_rate": 0.458,
+    "units": -3.0,
+    "roi": -0.125,
+    "z": -0.63,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": -1.0,
+     "2023": 0.273,
+     "2024": 0.364,
+     "2025": -0.364
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.162
+  },
+  "S09 model on the favorite (close)": {
+   "all": {
+    "group": "S09 model on the favorite (close)",
+    "n": 63,
+    "record": "29-31-3",
+    "hit_rate": 0.483,
+    "units": -4.64,
+    "roi": -0.074,
+    "z": -0.62,
+    "roi_by_period": {
+     "2021": 0.026,
+     "2022": 0.038,
+     "2023": -0.318,
+     "2024": 0.132,
+     "2025": -0.205
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 51,
+    "record": "24-24-3",
+    "hit_rate": 0.5,
+    "units": -2.18,
+    "roi": -0.043,
+    "z": -0.33,
+    "roi_by_period": {
+     "2021": 0.026,
+     "2022": 0.038,
+     "2023": -0.318,
+     "2024": 0.132
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 12,
+    "record": "5-7-0",
+    "hit_rate": 0.417,
+    "units": -2.45,
+    "roi": -0.205,
+    "z": -0.72,
+    "roi_by_period": {
+     "2025": -0.205
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 9,
+    "record": "6-3-0",
+    "hit_rate": 0.667,
+    "units": 2.45,
+    "roi": 0.273,
+    "z": 0.86,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2023": -0.045,
+     "2024": 0.909,
+     "2025": -0.045
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.211
+  },
+  "S10 model on the underdog (close)": {
+   "all": {
+    "group": "S10 model on the underdog (close)",
+    "n": 113,
+    "record": "52-60-1",
+    "hit_rate": 0.464,
+    "units": -12.73,
+    "roi": -0.113,
+    "z": -1.26,
+    "roi_by_period": {
+     "2021": -0.427,
+     "2022": 0.193,
+     "2023": -0.284,
+     "2024": -0.044,
+     "2025": -0.045
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 95,
+    "record": "43-51-1",
+    "hit_rate": 0.457,
+    "units": -11.91,
+    "roi": -0.125,
+    "z": -1.28,
+    "roi_by_period": {
+     "2021": -0.427,
+     "2022": 0.193,
+     "2023": -0.284,
+     "2024": -0.044
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 18,
+    "record": "9-9-0",
+    "hit_rate": 0.5,
+    "units": -0.82,
+    "roi": -0.045,
+    "z": -0.2,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 15,
+    "record": "7-8-0",
+    "hit_rate": 0.467,
+    "units": -1.64,
+    "roi": -0.109,
+    "z": -0.43,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": 0.909,
+     "2023": -1.0,
+     "2024": -0.682,
+     "2025": 0.527
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.172
+  },
+  "S11 big-dog watch: model on a 28-34.5 dog": {
+   "all": {
+    "group": "S11 big-dog watch: model on a 28-34.5 dog",
+    "n": 0,
+    "seasons_up": 0
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 0
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 0
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "S12 model, both QBs started (close)": {
+   "all": {
+    "group": "S12 model, both QBs started (close)",
+    "n": 95,
+    "record": "45-48-2",
+    "hit_rate": 0.484,
+    "units": -7.09,
+    "roi": -0.075,
+    "z": -0.77,
+    "roi_by_period": {
+     "2021": -0.12,
+     "2022": 0.182,
+     "2023": -0.364,
+     "2024": -0.186,
+     "2025": 0.011
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 78,
+    "record": "36-40-2",
+    "hit_rate": 0.474,
+    "units": -7.27,
+    "roi": -0.093,
+    "z": -0.87,
+    "roi_by_period": {
+     "2021": -0.12,
+     "2022": 0.182,
+     "2023": -0.364,
+     "2024": -0.186
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 17,
+    "record": "9-8-0",
+    "hit_rate": 0.529,
+    "units": 0.18,
+    "roi": 0.011,
+    "z": 0.04,
+    "roi_by_period": {
+     "2025": 0.011
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 24,
+    "record": "13-11-0",
+    "hit_rate": 0.542,
+    "units": 0.82,
+    "roi": 0.034,
+    "z": 0.17,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2022": 0.909,
+     "2023": -0.364,
+     "2024": -0.455,
+     "2025": 0.273
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.195
+  },
+  "S13 every favorite (close)": {
+   "all": {
+    "group": "S13 every favorite (close)",
+    "n": 214,
+    "record": "109-101-4",
+    "hit_rate": 0.519,
+    "units": -1.91,
+    "roi": -0.009,
+    "z": -0.14,
+    "roi_by_period": {
+     "2021": 0.132,
+     "2022": -0.113,
+     "2023": -0.045,
+     "2024": 0.04,
+     "2025": -0.045
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 168,
+    "record": "86-78-4",
+    "hit_rate": 0.524,
+    "units": 0.18,
+    "roi": 0.001,
+    "z": 0.01,
+    "roi_by_period": {
+     "2021": 0.132,
+     "2022": -0.113,
+     "2023": -0.045,
+     "2024": 0.04
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 46,
+    "record": "23-23-0",
+    "hit_rate": 0.5,
+    "units": -2.09,
+    "roi": -0.045,
+    "z": -0.32,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "19-12-0",
+    "hit_rate": 0.613,
+    "units": 5.27,
+    "roi": 0.17,
+    "z": 1.0,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": -0.364,
+     "2023": 0.273,
+     "2024": 0.562,
+     "2025": -0.306
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.136
+  },
+  "S14 every underdog (close)": {
+   "all": {
+    "group": "S14 every underdog (close)",
+    "n": 214,
+    "record": "101-109-4",
+    "hit_rate": 0.481,
+    "units": -17.18,
+    "roi": -0.08,
+    "z": -1.24,
+    "roi_by_period": {
+     "2021": -0.22,
+     "2022": 0.024,
+     "2023": -0.045,
+     "2024": -0.126,
+     "2025": -0.045
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 168,
+    "record": "78-86-4",
+    "hit_rate": 0.476,
+    "units": -15.09,
+    "roi": -0.09,
+    "z": -1.23,
+    "roi_by_period": {
+     "2021": -0.22,
+     "2022": 0.024,
+     "2023": -0.045,
+     "2024": -0.126
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 46,
+    "record": "23-23-0",
+    "hit_rate": 0.5,
+    "units": -2.09,
+    "roi": -0.045,
+    "z": -0.32,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "12-19-0",
+    "hit_rate": 0.387,
+    "units": -8.09,
+    "roi": -0.261,
+    "z": -1.54,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": 0.273,
+     "2023": -0.364,
+     "2024": -0.653,
+     "2025": 0.215
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.136
+  },
+  "S15 favorite, both teams ranked (close)": {
+   "all": {
+    "group": "S15 favorite, both teams ranked (close)",
+    "n": 57,
+    "record": "32-24-1",
+    "hit_rate": 0.571,
+    "units": 5.09,
+    "roi": 0.089,
+    "z": 0.71,
+    "roi_by_period": {
+     "2021": 0.384,
+     "2022": -0.236,
+     "2023": 0.336,
+     "2024": 0.227,
+     "2025": -0.182
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 43,
+    "record": "26-16-1",
+    "hit_rate": 0.619,
+    "units": 7.64,
+    "roi": 0.178,
+    "z": 1.26,
+    "roi_by_period": {
+     "2021": 0.384,
+     "2022": -0.236,
+     "2023": 0.336,
+     "2024": 0.227
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 14,
+    "record": "6-8-0",
+    "hit_rate": 0.429,
+    "units": -2.55,
+    "roi": -0.182,
+    "z": -0.69,
+    "roi_by_period": {
+     "2025": -0.182
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "19-12-0",
+    "hit_rate": 0.613,
+    "units": 5.27,
+    "roi": 0.17,
+    "z": 1.0,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": -0.364,
+     "2023": 0.273,
+     "2024": 0.562,
+     "2025": -0.306
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": true,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.149
+  },
+  "S16 starter gap 3+ (close)": {
+   "all": {
+    "group": "S16 starter gap 3+ (close)",
+    "n": 79,
+    "record": "50-26-3",
+    "hit_rate": 0.658,
+    "units": 19.45,
+    "roi": 0.246,
+    "z": 2.44,
+    "roi_by_period": {
+     "2021": 0.375,
+     "2022": -0.045,
+     "2023": 0.364,
+     "2024": 0.066,
+     "2025": 0.432
+    },
+    "seasons_up": 4
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 67,
+    "record": "41-23-3",
+    "hit_rate": 0.641,
+    "units": 14.27,
+    "roi": 0.213,
+    "z": 1.93,
+    "roi_by_period": {
+     "2021": 0.375,
+     "2022": -0.045,
+     "2023": 0.364,
+     "2024": 0.066
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 12,
+    "record": "9-3-0",
+    "hit_rate": 0.75,
+    "units": 5.18,
+    "roi": 0.432,
+    "z": 1.73,
+    "roi_by_period": {
+     "2025": 0.432
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2025": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": true,
+   "pass_hold": true,
+   "PASS": true,
+   "luck_dev_pass_rate": 0.183
+  },
+  "S17 starter gap 3+ (open)": {
+   "all": {
+    "group": "S17 starter gap 3+ (open)",
+    "n": 27,
+    "record": "21-6-0",
+    "hit_rate": 0.778,
+    "units": 13.09,
+    "roi": 0.485,
+    "z": 3.11,
+    "roi_by_period": {
+     "2023": 0.455,
+     "2024": 0.591
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 27,
+    "record": "21-6-0",
+    "hit_rate": 0.778,
+    "units": 13.09,
+    "roi": 0.485,
+    "z": 3.11,
+    "roi_by_period": {
+     "2023": 0.455,
+     "2024": 0.591
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 0
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": true,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": null
+  },
+  "S18 starter gap 3+ and model agrees": {
+   "all": {
+    "group": "S18 starter gap 3+ and model agrees",
+    "n": 27,
+    "record": "18-8-1",
+    "hit_rate": 0.692,
+    "units": 8.36,
+    "roi": 0.31,
+    "z": 1.82,
+    "roi_by_period": {
+     "2021": 0.591,
+     "2022": 0.145,
+     "2023": 0.193,
+     "2024": 0.234,
+     "2025": 0.909
+    },
+    "seasons_up": 5
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 26,
+    "record": "17-8-1",
+    "hit_rate": 0.68,
+    "units": 7.45,
+    "roi": 0.287,
+    "z": 1.64,
+    "roi_by_period": {
+     "2021": 0.591,
+     "2022": 0.145,
+     "2023": 0.193,
+     "2024": 0.234
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2025": 0.909
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2025": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "S19 starter gap 2+ (close)": {
+   "all": {
+    "group": "S19 starter gap 2+ (close)",
+    "n": 112,
+    "record": "65-44-3",
+    "hit_rate": 0.596,
+    "units": 15.09,
+    "roi": 0.135,
+    "z": 1.54,
+    "roi_by_period": {
+     "2021": 0.174,
+     "2022": -0.045,
+     "2023": 0.053,
+     "2024": 0.166,
+     "2025": 0.379
+    },
+    "seasons_up": 4
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 94,
+    "record": "52-39-3",
+    "hit_rate": 0.571,
+    "units": 8.27,
+    "roi": 0.088,
+    "z": 0.91,
+    "roi_by_period": {
+     "2021": 0.174,
+     "2022": -0.045,
+     "2023": 0.053,
+     "2024": 0.166
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 18,
+    "record": "13-5-0",
+    "hit_rate": 0.722,
+    "units": 6.82,
+    "roi": 0.379,
+    "z": 1.83,
+    "roi_by_period": {
+     "2025": 0.379
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 3,
+    "record": "2-1-0",
+    "hit_rate": 0.667,
+    "units": 0.82,
+    "roi": 0.273,
+    "z": 0.43,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2025": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": true,
+   "pass_hold": true,
+   "PASS": true,
+   "luck_dev_pass_rate": 0.16
+  },
+  "S20 back the team whose QB started vs one whose QB sat": {
+   "all": {
+    "group": "S20 back the team whose QB started vs one whose QB sat",
+    "n": 80,
+    "record": "45-33-2",
+    "hit_rate": 0.577,
+    "units": 7.91,
+    "roi": 0.099,
+    "z": 0.94,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.041,
+     "2023": 0.034,
+     "2024": 0.294,
+     "2025": 0.193
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 64,
+    "record": "35-27-2",
+    "hit_rate": 0.565,
+    "units": 4.82,
+    "roi": 0.075,
+    "z": 0.64,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.041,
+     "2023": 0.034,
+     "2024": 0.294
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 16,
+    "record": "10-6-0",
+    "hit_rate": 0.625,
+    "units": 3.09,
+    "roi": 0.193,
+    "z": 0.81,
+    "roi_by_period": {
+     "2025": 0.193
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2024": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.161
+  },
+  "S21 fade a coaching change (non-playoff)": {
+   "all": {
+    "group": "S21 fade a coaching change (non-playoff)",
+    "n": 51,
+    "record": "29-21-1",
+    "hit_rate": 0.58,
+    "units": 5.36,
+    "roi": 0.105,
+    "z": 0.8,
+    "roi_by_period": {
+     "2021": 0.336,
+     "2022": -0.182,
+     "2023": 0.336,
+     "2024": -0.253,
+     "2025": 0.145
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 36,
+    "record": "20-15-1",
+    "hit_rate": 0.571,
+    "units": 3.18,
+    "roi": 0.088,
+    "z": 0.56,
+    "roi_by_period": {
+     "2021": 0.336,
+     "2022": -0.182,
+     "2023": 0.336,
+     "2024": -0.253
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 15,
+    "record": "9-6-0",
+    "hit_rate": 0.6,
+    "units": 2.18,
+    "roi": 0.145,
+    "z": 0.58,
+    "roi_by_period": {
+     "2025": 0.145
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.171
+  },
+  "S22 fade preseason top-15 vs unranked (non-playoff)": {
+   "all": {
+    "group": "S22 fade preseason top-15 vs unranked (non-playoff)",
+    "n": 21,
+    "record": "13-8-0",
+    "hit_rate": 0.619,
+    "units": 3.82,
+    "roi": 0.182,
+    "z": 0.88,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": 0.273,
+     "2023": 0.145,
+     "2024": -1.0,
+     "2025": -0.045
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 19,
+    "record": "12-7-0",
+    "hit_rate": 0.632,
+    "units": 3.91,
+    "roi": 0.206,
+    "z": 0.95,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": 0.273,
+     "2023": 0.145,
+     "2024": -1.0
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 2,
+    "record": "1-1-0",
+    "hit_rate": 0.5,
+    "units": -0.09,
+    "roi": -0.045,
+    "z": -0.05,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "S23 fade a team off a 14+ ATS cover": {
+   "all": {
+    "group": "S23 fade a team off a 14+ ATS cover",
+    "n": 83,
+    "record": "43-37-3",
+    "hit_rate": 0.537,
+    "units": 2.09,
+    "roi": 0.025,
+    "z": 0.24,
+    "roi_by_period": {
+     "2021": -0.043,
+     "2022": -0.236,
+     "2023": 0.162,
+     "2024": 0.182,
+     "2025": -0.045
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 63,
+    "record": "33-27-3",
+    "hit_rate": 0.55,
+    "units": 3.0,
+    "roi": 0.048,
+    "z": 0.4,
+    "roi_by_period": {
+     "2021": -0.043,
+     "2022": -0.236,
+     "2023": 0.162,
+     "2024": 0.182
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 20,
+    "record": "10-10-0",
+    "hit_rate": 0.5,
+    "units": -0.91,
+    "roi": -0.045,
+    "z": -0.21,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 13,
+    "record": "7-6-0",
+    "hit_rate": 0.538,
+    "units": 0.36,
+    "roi": 0.028,
+    "z": 0.1,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2023": 0.909,
+     "2024": -0.045,
+     "2025": -0.182
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.174
+  },
+  "S24 back a team off a 14+ ATS loss": {
+   "all": {
+    "group": "S24 back a team off a 14+ ATS loss",
+    "n": 71,
+    "record": "38-29-4",
+    "hit_rate": 0.567,
+    "units": 5.55,
+    "roi": 0.078,
+    "z": 0.71,
+    "roi_by_period": {
+     "2021": 0.132,
+     "2022": 0.132,
+     "2023": 0.193,
+     "2024": 0.241,
+     "2025": -0.284
+    },
+    "seasons_up": 4
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 55,
+    "record": "32-19-4",
+    "hit_rate": 0.627,
+    "units": 10.09,
+    "roi": 0.183,
+    "z": 1.51,
+    "roi_by_period": {
+     "2021": 0.132,
+     "2022": 0.132,
+     "2023": 0.193,
+     "2024": 0.241
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 16,
+    "record": "6-10-0",
+    "hit_rate": 0.375,
+    "units": -4.55,
+    "roi": -0.284,
+    "z": -1.19,
+    "roi_by_period": {
+     "2025": -0.284
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 9,
+    "record": "8-1-0",
+    "hit_rate": 0.889,
+    "units": 6.27,
+    "roi": 0.697,
+    "z": 3.29,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": 0.909,
+     "2024": 0.909,
+     "2025": -0.045
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": true,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.186
+  },
+  "S25 fade a favored top-10 team": {
+   "all": {
+    "group": "S25 fade a favored top-10 team",
+    "n": 42,
+    "record": "18-24-0",
+    "hit_rate": 0.429,
+    "units": -7.64,
+    "roi": -0.182,
+    "z": -1.23,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": 0.091,
+     "2023": -0.182,
+     "2024": -0.653,
+     "2025": 0.215
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 31,
+    "record": "11-20-0",
+    "hit_rate": 0.355,
+    "units": -10.0,
+    "roi": -0.323,
+    "z": -1.93,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": 0.091,
+     "2023": -0.182,
+     "2024": -0.653
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 11,
+    "record": "7-4-0",
+    "hit_rate": 0.636,
+    "units": 2.36,
+    "roi": 0.215,
+    "z": 0.74,
+    "roi_by_period": {
+     "2025": 0.215
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "12-19-0",
+    "hit_rate": 0.387,
+    "units": -8.09,
+    "roi": -0.261,
+    "z": -1.54,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": 0.273,
+     "2023": -0.364,
+     "2024": -0.653,
+     "2025": 0.215
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.23
+  },
+  "S26 rest edge 6+ days": {
+   "all": {
+    "group": "S26 rest edge 6+ days",
+    "n": 25,
+    "record": "9-15-1",
+    "hit_rate": 0.375,
+    "units": -6.82,
+    "roi": -0.273,
+    "z": -1.47,
+    "roi_by_period": {
+     "2021": -0.523,
+     "2022": -1.0,
+     "2023": 0.909,
+     "2024": -0.253,
+     "2025": -0.364
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 16,
+    "record": "6-9-1",
+    "hit_rate": 0.4,
+    "units": -3.55,
+    "roi": -0.222,
+    "z": -0.95,
+    "roi_by_period": {
+     "2021": -0.523,
+     "2022": -1.0,
+     "2023": 0.909,
+     "2024": -0.253
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 9,
+    "record": "3-6-0",
+    "hit_rate": 0.333,
+    "units": -3.27,
+    "roi": -0.364,
+    "z": -1.14,
+    "roi_by_period": {
+     "2025": -0.364
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 11,
+    "record": "3-8-0",
+    "hit_rate": 0.273,
+    "units": -5.27,
+    "roi": -0.479,
+    "z": -1.78,
+    "roi_by_period": {
+     "2024": -0.523,
+     "2025": -0.455
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "S27 model + contrarian agree": {
+   "all": {
+    "group": "S27 model + contrarian agree",
+    "n": 56,
+    "record": "28-27-1",
+    "hit_rate": 0.509,
+    "units": -1.55,
+    "roi": -0.028,
+    "z": -0.22,
+    "roi_by_period": {
+     "2021": -0.119,
+     "2022": 0.485,
+     "2023": -0.413,
+     "2024": 0.08,
+     "2025": 0.028
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 43,
+    "record": "21-21-1",
+    "hit_rate": 0.5,
+    "units": -1.91,
+    "roi": -0.044,
+    "z": -0.3,
+    "roi_by_period": {
+     "2021": -0.119,
+     "2022": 0.485,
+     "2023": -0.413,
+     "2024": 0.08
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 13,
+    "record": "7-6-0",
+    "hit_rate": 0.538,
+    "units": 0.36,
+    "roi": 0.028,
+    "z": 0.1,
+    "roi_by_period": {
+     "2025": 0.028
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 12,
+    "record": "7-5-0",
+    "hit_rate": 0.583,
+    "units": 1.36,
+    "roi": 0.114,
+    "z": 0.4,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2022": 0.909,
+     "2023": -1.0,
+     "2024": -1.0,
+     "2025": 0.432
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.247
+  },
+  "T01 live totals rules (close)": {
+   "all": {
+    "group": "T01 live totals rules (close)",
+    "n": 51,
+    "record": "29-22-0",
+    "hit_rate": 0.569,
+    "units": 4.36,
+    "roi": 0.086,
+    "z": 0.64,
+    "roi_by_period": {
+     "2021": -0.152,
+     "2022": -0.045,
+     "2023": 0.562,
+     "2024": 0.061,
+     "2025": -0.045
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 41,
+    "record": "24-17-0",
+    "hit_rate": 0.585,
+    "units": 4.82,
+    "roi": 0.118,
+    "z": 0.79,
+    "roi_by_period": {
+     "2021": -0.152,
+     "2022": -0.045,
+     "2023": 0.562,
+     "2024": 0.061
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 10,
+    "record": "5-5-0",
+    "hit_rate": 0.5,
+    "units": -0.45,
+    "roi": -0.045,
+    "z": -0.14,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 7,
+    "record": "2-5-0",
+    "hit_rate": 0.286,
+    "units": -3.18,
+    "roi": -0.455,
+    "z": -1.29,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2023": -0.045,
+     "2024": -0.045,
+     "2025": -1.0
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.245
+  },
+  "T02 live totals rules (open)": {
+   "all": {
+    "group": "T02 live totals rules (open)",
+    "n": 15,
+    "record": "10-5-0",
+    "hit_rate": 0.667,
+    "units": 4.09,
+    "roi": 0.273,
+    "z": 1.13,
+    "roi_by_period": {
+     "2023": 0.336,
+     "2024": -0.045,
+     "2025": 0.273
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 12,
+    "record": "8-4-0",
+    "hit_rate": 0.667,
+    "units": 3.27,
+    "roi": 0.273,
+    "z": 1.01,
+    "roi_by_period": {
+     "2023": 0.336,
+     "2024": -0.045
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 3,
+    "record": "2-1-0",
+    "hit_rate": 0.667,
+    "units": 0.82,
+    "roi": 0.273,
+    "z": 0.43,
+    "roi_by_period": {
+     "2025": 0.273
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 2,
+    "record": "1-1-0",
+    "hit_rate": 0.5,
+    "units": -0.09,
+    "roi": -0.045,
+    "z": -0.05,
+    "roi_by_period": {
+     "2023": -0.045
+    }
+   },
+   "opener_rule": true,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": null
+  },
+  "T03 live totals: unders only": {
+   "all": {
+    "group": "T03 live totals: unders only",
+    "n": 27,
+    "record": "16-11-0",
+    "hit_rate": 0.593,
+    "units": 3.55,
+    "roi": 0.131,
+    "z": 0.71,
+    "roi_by_period": {
+     "2021": 0.145,
+     "2022": -0.152,
+     "2023": 0.432,
+     "2024": 0.432,
+     "2025": 0.145
+    },
+    "seasons_up": 4
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 22,
+    "record": "13-9-0",
+    "hit_rate": 0.591,
+    "units": 2.82,
+    "roi": 0.128,
+    "z": 0.63,
+    "roi_by_period": {
+     "2021": 0.145,
+     "2022": -0.152,
+     "2023": 0.432,
+     "2024": 0.432
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 5,
+    "record": "3-2-0",
+    "hit_rate": 0.6,
+    "units": 0.73,
+    "roi": 0.145,
+    "z": 0.31,
+    "roi_by_period": {
+     "2025": 0.145
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 3,
+    "record": "2-1-0",
+    "hit_rate": 0.667,
+    "units": 0.82,
+    "roi": 0.273,
+    "z": 0.43,
+    "roi_by_period": {
+     "2023": -0.045,
+     "2024": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "T04 live totals: overs only": {
+   "all": {
+    "group": "T04 live totals: overs only",
+    "n": 24,
+    "record": "13-11-0",
+    "hit_rate": 0.542,
+    "units": 0.82,
+    "roi": 0.034,
+    "z": 0.17,
+    "roi_by_period": {
+     "2021": -0.523,
+     "2022": 0.273,
+     "2023": 0.636,
+     "2024": -0.236,
+     "2025": -0.236
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 19,
+    "record": "11-8-0",
+    "hit_rate": 0.579,
+    "units": 2.0,
+    "roi": 0.105,
+    "z": 0.47,
+    "roi_by_period": {
+     "2021": -0.523,
+     "2022": 0.273,
+     "2023": 0.636,
+     "2024": -0.236
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 5,
+    "record": "2-3-0",
+    "hit_rate": 0.4,
+    "units": -1.18,
+    "roi": -0.236,
+    "z": -0.51,
+    "roi_by_period": {
+     "2025": -0.236
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 4,
+    "record": "0-4-0",
+    "hit_rate": 0.0,
+    "units": -4.0,
+    "roi": -1.0,
+    "z": 0.0,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2024": -1.0,
+     "2025": -1.0
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "T05 live totals: A-grade unders": {
+   "all": {
+    "group": "T05 live totals: A-grade unders",
+    "n": 12,
+    "record": "7-5-0",
+    "hit_rate": 0.583,
+    "units": 1.36,
+    "roi": 0.114,
+    "z": 0.4,
+    "roi_by_period": {
+     "2021": 0.432,
+     "2022": -0.045,
+     "2024": -1.0,
+     "2025": 0.909
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 11,
+    "record": "6-5-0",
+    "hit_rate": 0.545,
+    "units": 0.45,
+    "roi": 0.041,
+    "z": 0.14,
+    "roi_by_period": {
+     "2021": 0.432,
+     "2022": -0.045,
+     "2024": -1.0
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2025": 0.909
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.0
+  },
+  "T06 bowl-trained totals model": {
+   "all": {
+    "group": "T06 bowl-trained totals model",
+    "n": 70,
+    "record": "33-37-0",
+    "hit_rate": 0.471,
+    "units": -7.0,
+    "roi": -0.1,
+    "z": -0.87,
+    "roi_by_period": {
+     "2021": -0.761,
+     "2022": -0.236,
+     "2023": 0.114,
+     "2024": 0.018,
+     "2025": 0.145
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 55,
+    "record": "24-31-0",
+    "hit_rate": 0.436,
+    "units": -9.18,
+    "roi": -0.167,
+    "z": -1.3,
+    "roi_by_period": {
+     "2021": -0.761,
+     "2022": -0.236,
+     "2023": 0.114,
+     "2024": 0.018
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 15,
+    "record": "9-6-0",
+    "hit_rate": 0.6,
+    "units": 2.18,
+    "roi": 0.145,
+    "z": 0.58,
+    "roi_by_period": {
+     "2025": 0.145
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 13,
+    "record": "3-10-0",
+    "hit_rate": 0.231,
+    "units": -7.27,
+    "roi": -0.559,
+    "z": -2.41,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": -1.0,
+     "2023": -1.0,
+     "2024": -0.618,
+     "2025": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.184
+  },
+  "T07 every under": {
+   "all": {
+    "group": "T07 every under",
+    "n": 206,
+    "record": "104-101-1",
+    "hit_rate": 0.507,
+    "units": -6.45,
+    "roi": -0.031,
+    "z": -0.47,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.022,
+     "2023": -0.102,
+     "2024": -0.087,
+     "2025": 0.079
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 160,
+    "record": "78-81-1",
+    "hit_rate": 0.491,
+    "units": -10.09,
+    "roi": -0.063,
+    "z": -0.84,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.022,
+     "2023": -0.102,
+     "2024": -0.087
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 46,
+    "record": "26-20-0",
+    "hit_rate": 0.565,
+    "units": 3.64,
+    "roi": 0.079,
+    "z": 0.56,
+    "roi_by_period": {
+     "2025": 0.079
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "14-17-0",
+    "hit_rate": 0.452,
+    "units": -4.27,
+    "roi": -0.138,
+    "z": -0.79,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": -1.0,
+     "2023": -0.364,
+     "2024": -0.132,
+     "2025": -0.132
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.154
+  },
+  "T08 under, both teams ranked": {
+   "all": {
+    "group": "T08 under, both teams ranked",
+    "n": 57,
+    "record": "28-29-0",
+    "hit_rate": 0.491,
+    "units": -3.55,
+    "roi": -0.062,
+    "z": -0.49,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2022": -0.427,
+     "2023": -0.045,
+     "2024": -0.045,
+     "2025": -0.045
+    },
+    "seasons_up": 1
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 43,
+    "record": "21-22-0",
+    "hit_rate": 0.488,
+    "units": -2.91,
+    "roi": -0.068,
+    "z": -0.46,
+    "roi_by_period": {
+     "2021": 0.273,
+     "2022": -0.427,
+     "2023": -0.045,
+     "2024": -0.045
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 14,
+    "record": "7-7-0",
+    "hit_rate": 0.5,
+    "units": -0.64,
+    "roi": -0.045,
+    "z": -0.17,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 31,
+    "record": "14-17-0",
+    "hit_rate": 0.452,
+    "units": -4.27,
+    "roi": -0.138,
+    "z": -0.79,
+    "roi_by_period": {
+     "2021": 0.909,
+     "2022": -1.0,
+     "2023": -0.364,
+     "2024": -0.132,
+     "2025": -0.132
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.184
+  },
+  "T09 under, total 60+": {
+   "all": {
+    "group": "T09 under, total 60+",
+    "n": 40,
+    "record": "20-20-0",
+    "hit_rate": 0.5,
+    "units": -1.82,
+    "roi": -0.045,
+    "z": -0.3,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": -0.045,
+     "2023": 0.273,
+     "2024": -0.182,
+     "2025": 0.432
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 36,
+    "record": "17-19-0",
+    "hit_rate": 0.472,
+    "units": -3.55,
+    "roi": -0.098,
+    "z": -0.61,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": -0.045,
+     "2023": 0.273,
+     "2024": -0.182
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 4,
+    "record": "3-1-0",
+    "hit_rate": 0.75,
+    "units": 1.73,
+    "roi": 0.432,
+    "z": 0.9,
+    "roi_by_period": {
+     "2025": 0.432
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 3,
+    "record": "0-3-0",
+    "hit_rate": 0.0,
+    "units": -3.0,
+    "roi": -1.0,
+    "z": 0.0,
+    "roi_by_period": {
+     "2022": -1.0,
+     "2023": -1.0
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.205
+  },
+  "T10 over, indoor game": {
+   "all": {
+    "group": "T10 over, indoor game",
+    "n": 54,
+    "record": "28-26-0",
+    "hit_rate": 0.519,
+    "units": -0.55,
+    "roi": -0.01,
+    "z": -0.08,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.045,
+     "2023": 0.061,
+     "2024": 0.041,
+     "2025": -0.045
+    },
+    "seasons_up": 2
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 44,
+    "record": "23-21-0",
+    "hit_rate": 0.523,
+    "units": -0.09,
+    "roi": -0.002,
+    "z": -0.01,
+    "roi_by_period": {
+     "2021": -0.045,
+     "2022": -0.045,
+     "2023": 0.061,
+     "2024": 0.041
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 10,
+    "record": "5-5-0",
+    "hit_rate": 0.5,
+    "units": -0.45,
+    "roi": -0.045,
+    "z": -0.14,
+    "roi_by_period": {
+     "2025": -0.045
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 16,
+    "record": "9-7-0",
+    "hit_rate": 0.562,
+    "units": 1.18,
+    "roi": 0.074,
+    "z": 0.3,
+    "roi_by_period": {
+     "2021": -1.0,
+     "2022": 0.909,
+     "2023": -0.045,
+     "2024": -0.236,
+     "2025": 0.432
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.207
+  },
+  "T11 under, 3+ regulars out on offense+defense combined (6+)": {
+   "all": {
+    "group": "T11 under, 3+ regulars out on offense+defense combined (6+)",
+    "n": 83,
+    "record": "40-43-0",
+    "hit_rate": 0.482,
+    "units": -6.64,
+    "roi": -0.08,
+    "z": -0.76,
+    "roi_by_period": {
+     "2021": 0.018,
+     "2022": 0.074,
+     "2023": -0.455,
+     "2024": -0.0,
+     "2025": -0.102
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 66,
+    "record": "32-34-0",
+    "hit_rate": 0.485,
+    "units": -4.91,
+    "roi": -0.074,
+    "z": -0.63,
+    "roi_by_period": {
+     "2021": 0.018,
+     "2022": 0.074,
+     "2023": -0.455,
+     "2024": -0.0
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 17,
+    "record": "8-9-0",
+    "hit_rate": 0.471,
+    "units": -1.73,
+    "roi": -0.102,
+    "z": -0.43,
+    "roi_by_period": {
+     "2025": -0.102
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 0
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": false,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.196
+  },
+  "T12 under, a starting QB sat": {
+   "all": {
+    "group": "T12 under, a starting QB sat",
+    "n": 86,
+    "record": "44-42-0",
+    "hit_rate": 0.512,
+    "units": -2.0,
+    "roi": -0.023,
+    "z": -0.22,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": 0.193,
+     "2023": -0.045,
+     "2024": 0.005,
+     "2025": 0.011
+    },
+    "seasons_up": 3
+   },
+   "dev_2021_24": {
+    "group": "dev",
+    "n": 69,
+    "record": "35-34-0",
+    "hit_rate": 0.507,
+    "units": -2.18,
+    "roi": -0.032,
+    "z": -0.27,
+    "roi_by_period": {
+     "2021": -0.364,
+     "2022": 0.193,
+     "2023": -0.045,
+     "2024": 0.005
+    }
+   },
+   "hold_2025": {
+    "group": "2025",
+    "n": 17,
+    "record": "9-8-0",
+    "hit_rate": 0.529,
+    "units": 0.18,
+    "roi": 0.011,
+    "z": 0.04,
+    "roi_by_period": {
+     "2025": 0.011
+    }
+   },
+   "cfp": {
+    "group": "CFP",
+    "n": 1,
+    "record": "1-0-0",
+    "hit_rate": 1.0,
+    "units": 0.91,
+    "roi": 0.909,
+    "z": 0.0,
+    "roi_by_period": {
+     "2024": 0.909
+    }
+   },
+   "opener_rule": false,
+   "pass_dev": false,
+   "pass_hold": true,
+   "PASS": false,
+   "luck_dev_pass_rate": 0.184
+  }
+ },
+ "expected_dev_passes_by_luck": 5.1,
+ "dev_passes": [
+  "S07 model edge 10+ (close)",
+  "S15 favorite, both teams ranked (close)",
+  "S16 starter gap 3+ (close)",
+  "S19 starter gap 2+ (close)",
+  "S24 back a team off a 14+ ATS loss"
+ ],
+ "full_passes": [
+  "S16 starter gap 3+ (close)",
+  "S19 starter gap 2+ (close)"
+ ]
+}
