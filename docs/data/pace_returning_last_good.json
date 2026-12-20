@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-19T16:55:24.015663+00:00",
+"as_of": "2026-12-20T16:47:22.607696+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -55,7 +55,7 @@
 "returning_production": 0.602
 },
 "Boise State": {
-"pace": 6.539007092198582,
+"pace": 6.454545454545454,
 "returning_production": 0.663
 },
 "Boston College": {
@@ -171,7 +171,7 @@
 "returning_production": 0.166
 },
 "Iowa": {
-"pace": 5.857142857142857,
+"pace": 5.702702702702703,
 "returning_production": 0.342
 },
 "Iowa State": {
@@ -243,7 +243,7 @@
 "returning_production": 0.056
 },
 "Miami": {
-"pace": 6.381944444444445,
+"pace": 6.386075949367089,
 "returning_production": 0.369
 },
 "Miami (OH)": {
@@ -399,7 +399,7 @@
 "returning_production": 0.038
 },
 "South Alabama": {
-"pace": 6.134228187919463,
+"pace": 6.12751677852349,
 "returning_production": 0.786
 },
 "South Carolina": {
@@ -431,11 +431,11 @@
 "returning_production": 0.37
 },
 "Tennessee": {
-"pace": 5.66,
+"pace": 5.6871165644171775,
 "returning_production": 0.353
 },
 "Texas": {
-"pace": 5.671052631578948,
+"pace": 5.695121951219512,
 "returning_production": 0.721
 },
 "Texas A&M": {
@@ -447,7 +447,7 @@
 "returning_production": 0.76
 },
 "Texas Tech": {
-"pace": 5.272189349112426,
+"pace": 5.244565217391305,
 "returning_production": 0.534
 },
 "Toledo": {
