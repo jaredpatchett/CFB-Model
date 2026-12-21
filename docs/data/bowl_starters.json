@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T16:58:22.831763+00:00",
- "regulars_at": "2026-12-20T16:55:56.693485+00:00",
+ "updated": "2026-12-21T08:55:34.896210+00:00",
+ "regulars_at": "2026-12-21T08:54:49.238475+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -955,7 +955,7 @@
    },
    "gap": 1,
    "side": "home",
-   "line": 2.5,
+   "line": 1.5,
    "qualifies": false,
    "possible": 3
   },
@@ -8020,16 +8020,16 @@
       "as_of": null
      },
      {
-      "player": "Seuseu Alofaituli",
-      "pos": "G",
+      "player": "Cooper Barkate",
+      "pos": "WR",
       "unit": "off",
       "status": "in",
       "why": null,
       "as_of": null
      },
      {
-      "player": "Cooper Barkate",
-      "pos": "WR",
+      "player": "Seuseu Alofaituli",
+      "pos": "G",
       "unit": "off",
       "status": "in",
       "why": null,
@@ -8046,6 +8046,14 @@
      {
       "player": "Ben Congdon",
       "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Vandrevius Jacobs",
+      "pos": "WR",
       "unit": "off",
       "status": "in",
       "why": null,
@@ -8108,16 +8116,16 @@
       "as_of": null
      },
      {
-      "player": "Ahmad Moten Sr.",
-      "pos": "DI",
+      "player": "Xavier Lucas",
+      "pos": "CB",
       "unit": "def",
       "status": "in",
       "why": null,
       "as_of": null
      },
      {
-      "player": "Xavier Lucas",
-      "pos": "CB",
+      "player": "Ahmad Moten Sr.",
+      "pos": "DI",
       "unit": "def",
       "status": "in",
       "why": null,
@@ -8134,14 +8142,6 @@
      {
       "player": "Ethan O'Connor",
       "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Damon Wilson II",
-      "pos": "ED",
       "unit": "def",
       "status": "in",
       "why": null,
@@ -17015,13 +17015,13 @@
     "unit": "off"
    },
    {
-    "player": "Seuseu Alofaituli",
-    "pos": "G",
+    "player": "Cooper Barkate",
+    "pos": "WR",
     "unit": "off"
    },
    {
-    "player": "Cooper Barkate",
-    "pos": "WR",
+    "player": "Seuseu Alofaituli",
+    "pos": "G",
     "unit": "off"
    },
    {
@@ -17032,6 +17032,11 @@
    {
     "player": "Ben Congdon",
     "pos": "G",
+    "unit": "off"
+   },
+   {
+    "player": "Vandrevius Jacobs",
+    "pos": "WR",
     "unit": "off"
    },
    {
@@ -17070,13 +17075,13 @@
     "unit": "def"
    },
    {
-    "player": "Ahmad Moten Sr.",
-    "pos": "DI",
+    "player": "Xavier Lucas",
+    "pos": "CB",
     "unit": "def"
    },
    {
-    "player": "Xavier Lucas",
-    "pos": "CB",
+    "player": "Ahmad Moten Sr.",
+    "pos": "DI",
     "unit": "def"
    },
    {
@@ -17087,11 +17092,6 @@
    {
     "player": "Ethan O'Connor",
     "pos": "CB",
-    "unit": "def"
-   },
-   {
-    "player": "Damon Wilson II",
-    "pos": "ED",
     "unit": "def"
    }
   ],
