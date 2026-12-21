@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-21T08:45:22.983524+00:00",
+"as_of": "2026-12-21T21:13:11.266521+00:00",
 "note": "Last good CFBD pace (plays/drive) and returning production per school. Used only if the live CFBD call fails.",
 "teams": {
 "Air Force": {
@@ -15,7 +15,7 @@
 "returning_production": 0.264
 },
 "App State": {
-"pace": 5.613793103448276,
+"pace": 5.673076923076923,
 "returning_production": 0.379
 },
 "Arizona": {
@@ -259,7 +259,7 @@
 "returning_production": 0.209
 },
 "Middle Tennessee": {
-"pace": 5.482014388489208,
+"pace": 5.526666666666666,
 "returning_production": 0.325
 },
 "Minnesota": {
