@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:25:14.030758+00:00",
- "regulars_at": "2026-12-21T21:23:41.344892+00:00",
+ "updated": "2026-12-22T18:51:53.957505+00:00",
+ "regulars_at": "2026-12-22T18:51:21.976890+00:00",
  "portal_ok": true,
  "gap_needed": 3,
  "games": [
@@ -332,351 +332,6 @@
    "line": null,
    "qualifies": false,
    "possible": 8
-  },
-  {
-   "kickoff": "2026-12-22T18:30:00Z",
-   "bowl": "Sanders Grossman Law Puerto Rico Bowl",
-   "home": {
-    "school": "Miami (OH)",
-    "known": true,
-    "starters": [
-     {
-      "player": "Evan Malcore",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kris Manu",
-      "pos": "C",
-      "unit": "off",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-03"
-     },
-     {
-      "player": "Eric Smith",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jacob Schorsch",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Braylon Isom",
-      "pos": "WR",
-      "unit": "off",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-12"
-     },
-     {
-      "player": "Maleek Huggins",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Christian Ross",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Lynel Billups-Williams",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Malcolm McCain",
-      "pos": "LB",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-07"
-     },
-     {
-      "player": "Amariyun Knighten",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "CJ Young",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Mychal Yharbrough",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Blayne Myrick",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ben Minich",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Dillon Tatum",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Zhaiylen Scott",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Brach Rice",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Roosevelt Andrews III",
-      "pos": "DI",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-01"
-     },
-     {
-      "player": "Grant Lyons",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     }
-    ],
-    "out": 0,
-    "likely": 4
-   },
-   "away": {
-    "school": "Delaware",
-    "known": true,
-    "starters": [
-     {
-      "player": "Anthony Caccese",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Noah Rosahac",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Mustafa Kanneh",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Chandler Telfaire",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Sean Wilson",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Steven Demboski",
-      "pos": "C",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Donovan Lewis",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Bryson Graves",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Elijah Sessoms",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Gavin Moul",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jawarren Corbin",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Blake Matthews",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kahlil Ali",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Dominick Brogna",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Trace Scott III",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jaquise Alexander",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "George Mullins",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kshawn Cox Jr.",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Noah Matthews",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jamarion Kolagbodi",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kevin Moore",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     }
-    ],
-    "out": 0,
-    "likely": 0
-   },
-   "gap": 0,
-   "side": null,
-   "line": null,
-   "qualifies": false,
-   "possible": 4
   },
   {
    "kickoff": "2026-12-24T19:30:00Z",
@@ -1249,6 +904,335 @@
     ],
     "out": 0,
     "likely": 3
+   },
+   "gap": 0,
+   "side": null,
+   "line": null,
+   "qualifies": false,
+   "possible": 3
+  },
+  {
+   "kickoff": "2026-12-26T19:00:00Z",
+   "bowl": "Wasabi Fenway Bowl",
+   "home": {
+    "school": "Pittsburgh",
+    "known": true,
+    "starters": [
+     {
+      "player": "Kendall Stanley",
+      "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Ryan Baer",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "BJ Williams",
+      "pos": "G",
+      "unit": "off",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-14"
+     },
+     {
+      "player": "Netinho Olivieri",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Ryan Carretta",
+      "pos": "C",
+      "unit": "off",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-16"
+     },
+     {
+      "player": "Carson Kent",
+      "pos": "TE",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Censere Lee",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Cataurus Hicks",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Malik Knight",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Jeremiah Marcelin",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Braylan Lovelace",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Cruce Brookins",
+      "pos": "S",
+      "unit": "def",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-17"
+     },
+     {
+      "player": "Josh Guerrier",
+      "pos": "S",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Alex Sanford Jr.",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Nick James",
+      "pos": "DI",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Shawn Lee Jr.",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Isaiah Neal",
+      "pos": "ED",
+      "unit": "def",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-15"
+     },
+     {
+      "player": "Raion Strader",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Jimmy Scott",
+      "pos": "ED",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     }
+    ],
+    "out": 0,
+    "likely": 4
+   },
+   "away": {
+    "school": "James Madison",
+    "known": true,
+    "starters": [
+     {
+      "player": "Zach Greenberg",
+      "pos": "C",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Evan Bushong",
+      "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Tyler Brown",
+      "pos": "G",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Corey Scott",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Cole Keller",
+      "pos": "TE",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Deacon Rawls",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Seth Cromwell",
+      "pos": "HB",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Daniel Michel",
+      "pos": "T",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Braeden Wisloski",
+      "pos": "WR",
+      "unit": "off",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Seth Gathers",
+      "pos": "S",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Nakian Jackson",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "JT Hooten",
+      "pos": "LB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "KJ Flowe",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "TJ McGill",
+      "pos": "S",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "DJ Kelly",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Kells Bush",
+      "pos": "DI",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "LaRon Dues",
+      "pos": "CB",
+      "unit": "def",
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-17"
+     },
+     {
+      "player": "Ken Willis",
+      "pos": "CB",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     },
+     {
+      "player": "Amar Thomas",
+      "pos": "ED",
+      "unit": "def",
+      "status": "in",
+      "why": null,
+      "as_of": null
+     }
+    ],
+    "out": 0,
+    "likely": 1
    },
    "gap": 0,
    "side": null,
@@ -2173,9 +2157,9 @@
       "player": "Jalen Klemm",
       "pos": "T",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-21"
      },
      {
       "player": "Champ Westbrooks",
@@ -2221,9 +2205,9 @@
       "player": "Adrian Wilson",
       "pos": "S",
       "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-10"
      },
      {
       "player": "Kyan McDonald",
@@ -2275,7 +2259,7 @@
      }
     ],
     "out": 0,
-    "likely": 0
+    "likely": 2
    },
    "gap": 0,
    "side": null,
@@ -3945,335 +3929,6 @@
    "possible": null
   },
   {
-   "kickoff": "2026-12-26T19:00:00Z",
-   "bowl": "Wasabi Fenway Bowl",
-   "home": {
-    "school": "Pittsburgh",
-    "known": true,
-    "starters": [
-     {
-      "player": "Kendall Stanley",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ryan Baer",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "BJ Williams",
-      "pos": "G",
-      "unit": "off",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-14"
-     },
-     {
-      "player": "Netinho Olivieri",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Ryan Carretta",
-      "pos": "C",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Carson Kent",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Censere Lee",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Cataurus Hicks",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Malik Knight",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jeremiah Marcelin",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Braylan Lovelace",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Cruce Brookins",
-      "pos": "S",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-17"
-     },
-     {
-      "player": "Josh Guerrier",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Alex Sanford Jr.",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Nick James",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Shawn Lee Jr.",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Isaiah Neal",
-      "pos": "ED",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-15"
-     },
-     {
-      "player": "Raion Strader",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Jimmy Scott",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     }
-    ],
-    "out": 0,
-    "likely": 3
-   },
-   "away": {
-    "school": "James Madison",
-    "known": true,
-    "starters": [
-     {
-      "player": "Zach Greenberg",
-      "pos": "C",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Evan Bushong",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Tyler Brown",
-      "pos": "G",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Corey Scott",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Cole Keller",
-      "pos": "TE",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Deacon Rawls",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Seth Cromwell",
-      "pos": "HB",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Daniel Michel",
-      "pos": "T",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Braeden Wisloski",
-      "pos": "WR",
-      "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Seth Gathers",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Nakian Jackson",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "JT Hooten",
-      "pos": "LB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "KJ Flowe",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "TJ McGill",
-      "pos": "S",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "DJ Kelly",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Kells Bush",
-      "pos": "DI",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "LaRon Dues",
-      "pos": "CB",
-      "unit": "def",
-      "status": "likely",
-      "why": "Transfer portal",
-      "as_of": "2026-12-17"
-     },
-     {
-      "player": "Ken Willis",
-      "pos": "CB",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     },
-     {
-      "player": "Amar Thomas",
-      "pos": "ED",
-      "unit": "def",
-      "status": "in",
-      "why": null,
-      "as_of": null
-     }
-    ],
-    "out": 0,
-    "likely": 1
-   },
-   "gap": 0,
-   "side": null,
-   "line": null,
-   "qualifies": false,
-   "possible": null
-  },
-  {
    "kickoff": "2026-12-26T20:30:00Z",
    "bowl": "Duke's Mayo Bowl",
    "home": {
@@ -4621,9 +4276,9 @@
       "player": "Jacob Booth",
       "pos": "T",
       "unit": "off",
-      "status": "in",
-      "why": null,
-      "as_of": null
+      "status": "likely",
+      "why": "Transfer portal",
+      "as_of": "2026-12-21"
      },
      {
       "player": "Losini Maka",
@@ -4747,7 +4402,7 @@
      }
     ],
     "out": 0,
-    "likely": 1
+    "likely": 2
    },
    "away": {
     "school": "Marshall",
